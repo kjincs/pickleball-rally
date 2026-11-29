@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-29-142122-c694e4",
+  "date": "2026-11-29",
+  "created_at": "2026-11-29T14:21:22.824465+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Reviews favor meaningful tour developments and credible Chinese sources, while cautioning against generalizing from a single local activity. This edition combines the official MLP Asia finals field with China News Service's national youth-circuit finale report; the youth story is limited to the event and its reported entrants.",
+  "feedback_note_zh": "反馈希望关注有分量的巡回赛动态和可信中文来源，同时提醒不要从单一地方活动推断整体趋势。本期介绍 MLP Asia 决赛四强，以及中国新闻网对全国青少年巡回赛总决赛的报道；青少年赛事内容仅限于该赛事及其报道的参赛情况。",
+  "review_count": 18,
+  "stories": [
+    {
+      "title": "MLP Asia regular season ends with four teams in the Finals",
+      "title_zh": "MLP Asia 常规赛收官，四支球队晋级总决赛",
+      "summary": "Hong Kong Cannons beat Malayan Stripes 3–1 on the final night to finish atop MLP Asia’s regular-season standings with 11 points. THE DOTS TOKYO took the fourth and final Finals place on a tiebreaker, while Viet Panthers finished second and Dragon Warriors third. The four teams meet in Kuala Lumpur on December 11–12. The league report also records a 11–4 women’s doubles win by Cannons players Chao Yi Wang and Nok Yiu Tang.",
+      "summary_zh": "MLP Asia 常规赛最后一晚，香港 Cannons 以 3 比 1 击败 Malayan Stripes，最终以 11 分排名第一。THE DOTS TOKYO 通过平分规则获得最后一个总决赛席位；Viet Panthers 和 Dragon Warriors 分列第二、第三。四支球队将于 12 月 11 至 12 日在吉隆坡争夺冠军。联赛报道还记录了 Cannons 球员 Chao Yi Wang 与 Nok Yiu Tang 以 11 比 4 赢下女双比赛。",
+      "why": "The final standings set up the league’s first title weekend and show how women’s doubles contributes to a mixed-team pro format across Asian markets.",
+      "why_zh": "常规赛排名确定了联赛首个总决赛周末的对阵格局，也展现了女双如何参与亚洲混合职业队赛制。",
+      "category": "News",
+      "source": "MLP Asia",
+      "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket",
+      "published_at": "2026-11-28",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "id": "8b9672dc8c69"
+    },
+    {
+      "title": "China’s youth tour finale brings 300-plus players to Lushan West Sea",
+      "title_zh": "中国青少年巡回赛总决赛吸引 300 多名选手齐聚庐山西海",
+      "summary": "China News Service reports that the 2026 Li-Ning Cup China Pickleball Circuit youth finale opened on November 28 with 300-plus players from across China. Organized by the General Administration of Sport’s Tennis Sports Management Center and the Chinese Tennis Association, it has U10, U12, U14, U16, and U18 divisions. The outlet calls it the first national youth-circuit final held in a 5A scenic area; this event alone does not measure nationwide participation.",
+      "summary_zh": "中国新闻网报道，2026“李宁杯”中国匹克球巡回赛青少年总决赛于 11 月 28 日在庐山西海开赛，吸引全国各地 300 多名选手参赛。赛事由国家体育总局网球运动管理中心和中国网球协会主办，设 U10、U12、U14、U16、U18 五个组别。报道将其称为首场落地国家 5A 级景区的全国青少年匹克球总决赛；这只是单场赛事信息，不能代表全国参与人数。",
+      "why": "It gives readers a concrete look at China’s age-group competition pathway and a distinctive venue choice, without turning one event into a national participation claim.",
+      "why_zh": "这条报道让读者了解中国青少年分龄赛事体系和独特办赛地点，同时避免把单场赛事扩大解读为全国参与趋势。",
+      "category": "Community",
+      "source": "China News Service (中新网), reporter Xiong Jinyang",
+      "url": "https://www.chinanews.com/ty/2026/11-28/10739335.shtml",
+      "published_at": "2026-11-28",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "id": "9817eea9f8d2"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://mlp-asia.com/cannons-on-top-as-dots-grab-the-final-ticket/",
+      "checked_at": "2026-11-29",
+      "notes": "Read MLP Asia's original report dated Nov. 28. Verified Cannons' 3–1 win, 11-point first-place finish, THE DOTS TOKYO taking fourth on a tiebreaker, final standings, Dec. 11–12 Kuala Lumpur Finals, and the 11–4 women's doubles score reported for Chao Yi Wang and Nok Yiu Tang."
+    },
+    {
+      "url": "https://www.chinanews.com/ty/2026/11-28/10739335.shtml",
+      "checked_at": "2026-11-29",
+      "notes": "Read China News Service's original report dated Nov. 28 by Xiong Jinyang. Verified the CPC youth finale opened at Lushan West Sea with 300-plus players, organizers, U10–U18 age divisions, and the outlet's description of it as the first national youth final held in a 5A scenic area."
+    }
+  ]
+}
