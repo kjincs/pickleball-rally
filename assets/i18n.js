@@ -17,7 +17,7 @@ const interfaceZH = {
   'Original language':'原文语言','All languages':'全部语言','Reading type':'阅读类型','All types':'全部类型','Evergreen':'背景阅读',
   'A thoughtful edit.':'用心的精选。','A human point of view.':'以人为本的视角。',
   'We care about the people behind the paddles. This is a place for useful discoveries, welcoming communities, and stories that make you want to play.':'我们关心球拍背后的人。这里有实用的新发现、友善的社群，以及让你想上场的故事。',
-  'Read the edit':'阅读精选','Short original summaries, a reason to read, and a link to the publisher. Our illustrations are original artwork, not photos of reported events.':'原创简短摘要、推荐理由和原文链接。本站插画为原创作品，并非报道事件的照片。',
+  'Read the edit':'阅读精选','Short original summaries, a reason to read, and a link to the publisher. Pictures include credited, reusable photos and original illustrations. Context photos are labeled.':'原创简短摘要、推荐理由和原文链接。配图包括附署名、可再利用的照片与原创插画。主题配图均有标注。',
   'Leave your review':'留下反馈','Use your GitHub account to leave a comment in English or Chinese. A 1–5 score and more/less preference are optional. No invitation or username list is needed in this pilot. Feedback is public.':'使用 GitHub 账号以中文或英文留言，也可选择 1–5 分评分和内容偏好。试运行期间无需邀请。反馈公开可见。',
   'Shape the next search':'影响下一次选题','A scheduled Codex task reads public feedback alongside the editorial brief. It looks for new stories, removes repeats, and prepares the next edition.':'定时 Codex 任务结合公开反馈与编辑方针，寻找新故事、排除重复内容并准备下一期。',
   'Build a useful library':'积累实用文库','Previous editions remain available. Reader preferences guide selection; original sources and dates support the reporting.':'历期内容持续保留。读者偏好帮助选题，原始来源与日期为报道提供依据。',

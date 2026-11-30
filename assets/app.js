@@ -28,7 +28,26 @@ function routeURL(eid, sid, targetPage = 'edition') {
   return '#' + params;
 }
 function link(url,label,cls='textbtn') { return `<a class="${cls}" href="${escape(safeURL(url))}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`; }
-function visual(s) { return `<div aria-hidden="true">${art(s.category === 'Style' ? 'style' : s.category === 'Community' ? 'people' : s.category === 'Trends' ? 'trend' : 'club')}</div>`; }
+function visual(s, placement='card') {
+  const own=rallyStoryArt[s.id];
+  const fallback=own ? `<img src="${escape(own.src)}" alt="${escape(translated(own,'alt'))}" loading="lazy" decoding="async" width="720" height="450">` : art(s.category==='Style'?'style':s.category==='Community'?'people':s.category==='Trends'?'trend':'club');
+  const i=pictureForStory(s);
+  const local=value=>typeof value==='string' && /^assets\/photos\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/.test(value);
+  const usable=i && (local(i.src)||safeURL(i.src)!=='#process') && i.alt && i.alt_zh && i.creator && i.license && safeURL(i.source_url)!=='#process' && safeURL(i.license_url)!=='#process';
+  const original=text('Original Rally illustration','Rally 原创插画');
+  const credit=usable ? `${text('Photo: ','摄影：')}${link(i.source_url,i.creator,'image-source')} · ${link(i.license_url,i.license,'image-source')}<span>${i.contextual!==false ? text('Context photo · not the reported event','主题配图 · 非报道现场') : text('Source photo','来源照片')} · ${text('Resized / cropped to fit','已缩放／按版面裁切')}</span>` : original;
+  const picture=usable ? `<img data-source-photo src="${escape(i.src)}" alt="${escape(translated(i,'alt'))}" loading="${placement==='feature'?'eager':'lazy'}" decoding="async" width="1400" height="${i===rallyPictures.courts?'1050':'787'}"><div class="picture-fallback" hidden aria-hidden="true">${fallback}</div>` : `<div>${fallback}</div>`;
+  return `<figure class="story-picture picture-${placement}"><div class="picture-frame">${picture}</div><figcaption data-original="${escape(original)}">${credit}</figcaption></figure>`;
+}
+// A failed external image must not leave an empty card or an incorrect credit.
+document.addEventListener('error',event=> {
+  const img=event.target;
+  if(!img.matches?.('.story-picture img[data-source-photo]'))return;
+  img.hidden=true;
+  img.nextElementSibling.hidden=false;
+  const caption=img.closest('figure').querySelector('figcaption');
+  caption.textContent=caption.dataset.original;
+},true);
 function readableDate(value) {
   return new Intl.DateTimeFormat(language === 'zh' ? 'zh-CN' : 'en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
 }
@@ -55,14 +74,14 @@ function renderEdition() {
   $('#changes').hidden = !translated(edition,'feedback_note');
   $('#bottom-review').href = reviewURL();
   const s=edition.stories[0];
-  $('#hero').innerHTML = s ? `<div class="court">${visual(s)}<span class="artlabel">${text('ORIGINAL RALLY ILLUSTRATION','RALLY 原创插画')}</span></div><div class="feature-copy" id="story-${escape(s.id)}" tabindex="-1"><span class="tag">${text('THE FEATURE','本期精选')} · ${escape(category(s))}</span><h2>${escape(translated(s,'title'))}</h2><p>${escape(translated(s,'summary'))}</p><p class="why">${text('Why it matters: ','推荐理由：')}${escape(translated(s,'why'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div>${actions(s)}</div>` : `<p class="empty">${text('The next edition is on its way.','下一期正在准备中。')}</p>`;
+  $('#hero').innerHTML = s ? `${visual(s,'feature')}<div class="feature-copy" id="story-${escape(s.id)}" tabindex="-1"><span class="tag">${text('THE FEATURE','本期精选')} · ${escape(category(s))}</span><h2>${escape(translated(s,'title'))}</h2><p>${escape(translated(s,'summary'))}</p><p class="why">${text('Why it matters: ','推荐理由：')}${escape(translated(s,'why'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div>${actions(s)}</div>` : `<p class="empty">${text('The next edition is on its way.','下一期正在准备中。')}</p>`;
   renderCards();
   $('#notice').textContent = `${edition.seed ? text('FOUNDING EDIT · Source-linked starter collection','创刊精选 · 附原文链接') : text('THE DAILY EDIT · AI-assisted research','每日精选 · AI 辅助研究')} · ${edition.date}${edition.id !== editionIDs[0] ? text(' · You’re reading a previous edition',' · 你正在阅读往期内容') : ''}`;
 }
 function renderCards() {
   const q=$('#search').value.trim().toLowerCase(), filtered=filter!=='All' || !!q;
   const list=(filtered ? edition.stories : edition.stories.slice(1)).filter(s=>matches(s,q));
-  $('#stories').innerHTML=list.map(s=>`<article class="card" id="story-${escape(s.id)}" tabindex="-1"><div class="visual">${visual(s)}</div><span class="tag">${escape(category(s))}</span><h3>${escape(translated(s,'title'))}</h3><p>${escape(translated(s,'summary'))}</p><p class="story-why">${text('Why it matters: ','推荐理由：')}${escape(translated(s,'why'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div>${actions(s)}</article>`).join('') || (filtered ? `<p class="empty">${text('No matching stories. Try another topic or search.','没有符合条件的故事，请尝试其他主题或关键词。')}</p>` : '');
+  $('#stories').innerHTML=list.map(s=>`<article class="card" id="story-${escape(s.id)}" tabindex="-1">${visual(s)}<span class="tag">${escape(category(s))}</span><h3>${escape(translated(s,'title'))}</h3><p>${escape(translated(s,'summary'))}</p><p class="story-why">${text('Why it matters: ','推荐理由：')}${escape(translated(s,'why'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div>${actions(s)}</article>`).join('') || (filtered ? `<p class="empty">${text('No matching stories. Try another topic or search.','没有符合条件的故事，请尝试其他主题或关键词。')}</p>` : '');
   $('#stories').hidden = !filtered && !list.length;
   $('#hero').hidden=filtered;
   const featured=$('#hero .feature-copy');if(featured){if(filtered)featured.removeAttribute('id');else featured.id='story-'+edition.stories[0].id;}
@@ -77,7 +96,7 @@ function renderLibrary() {
     return searchable(s).includes(q) && (cat==='All'||s.category===cat) && (lang==='All'||s.source_language===lang) && (kind==='All'||s.kind===kind);
   });
   $('#library-count').textContent=text(`${list.length} source-linked stories across ${editions.length} editions`,`${editions.length} 期期刊，共 ${list.length} 篇附原文链接的故事`) + (libraryIncomplete ? text(' · Some editions could not load. Refresh to retry.',' · 部分期刊加载失败，请刷新重试。') : '');
-  $('#library-results').innerHTML=list.map(({s,e})=>`<article class="library-row"><span class="tag">${escape(category(s))}</span><div><h3>${escape(translated(s,'title'))}</h3><p>${escape(translated(s,'summary'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div><div class="actions">${link(s.url,text('Read the original ↗','阅读原文 ↗'))}<a class="textbtn" href="${routeURL(e.id,s.id)}">${text('View its edition','查看所属期刊')} · ${escape(e.date)}</a></div>${evidence(s,e)}</div></article>`).join('') || `<p class="empty">${text('No stories match these filters.','没有符合这些筛选条件的故事。')}</p>`;
+  $('#library-results').innerHTML=list.map(({s,e})=>`<article class="library-row">${visual(s,'library')}<div class="library-copy"><span class="tag">${escape(category(s))}</span><h3>${escape(translated(s,'title'))}</h3><p>${escape(translated(s,'summary'))}</p><div class="meta">${metadata(s)}</div><div class="source-kind">${sourceContext(s)}</div><div class="actions">${link(s.url,text('Read the original ↗','阅读原文 ↗'))}<a class="textbtn" href="${routeURL(e.id,s.id)}">${text('View its edition','查看所属期刊')} · ${escape(e.date)}</a></div>${evidence(s,e)}</div></article>`).join('') || `<p class="empty">${text('No stories match these filters.','没有符合这些筛选条件的故事。')}</p>`;
 }
 function showPage(next,focus=false) {
   page=next;

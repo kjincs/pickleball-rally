@@ -89,3 +89,22 @@ Every story links to its publisher and shows a publication date or explicit unkn
 Reader preference helps choose interesting content; it does not verify facts. Correct mistakes explicitly in the affected summary and commit a correction, rather than silently rewriting the historical record.
 
 The founding edition is a source-linked starter collection. Subsequent editions are researched through the signed-in Codex session. A short edition with solid sources is preferable to filling slots with weak or repetitive material.
+
+## Story pictures
+
+Every story has a picture in editions and the library. Contextual CC0 photos are
+credited to their photographer with source and license links; they are explicitly
+labeled as context, not images of the reported event. Every distinct story uses a different picture: two individually assigned CC0 photos
+and original, story-specific illustrations for the rest. Category-wide image reuse
+is not used. Each illustration reflects that story’s editorial theme. See
+`assets/photos/CREDITS.md` for verified provenance. Historical article text is unchanged.
+
+For a source-checked story-specific photo, include an optional `image` object in
+the story draft: `src`, `alt`, `alt_zh`, `creator`, `source_url`, `license`,
+`license_url`, and `contextual` (true for general context photos). `src` must be an
+HTTPS image URL or a file under `assets/photos/`. Verify reuse permission, the
+photographer, and what the picture actually depicts; citation alone is not reuse
+permission. Credits are displayed below images in both reading languages. Broken
+images fall back to a labeled original illustration. Avoid general portraits of
+people who are not subjects of the story. Photos are resized and may be cropped
+by the layout, which the credit notes.
