@@ -14,3 +14,7 @@ This project publishes to https://kjincs.github.io/pickleball-rally/ from kjincs
 8. Run `python3 scripts/generate.py --publish /tmp/rally-draft.json`, `python3 -m unittest discover -s tests -v`, and `python3 scripts/build.py`. Check that public files render sensibly. If any required check fails, do not push. Preserve historical editions; corrections must be explicit.
 9. Commit only new/changed files under data/ using a descriptive message and push main with the existing Git credential. GitHub’s Publish website workflow handles deployment. Check its result and the public edition. Never claim publication merely because a push succeeded. If authentication or approval is unavailable, report what remains instead of changing credentials or protections.
 10. Clean generated `_site/`, `__pycache__/`, and temporary preview screenshots from the project after verification. Keep useful code, data, tests, assets, and documentation. Do not commit temporary drafts or raw feedback snapshots.
+
+## Deploy workflow
+
+The Git token cannot push changes under `.github/workflows/`. Don't commit workflow edits; if the deploy workflow needs changes, report the proposed change to the owner instead.
