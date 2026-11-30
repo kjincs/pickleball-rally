@@ -93,6 +93,41 @@ class PipelineTests(unittest.TestCase):
     def test_social_homepage_is_not_a_story(self):
         s={'url':'https://example.com/','category':'Community','kind':'evergreen','source_type':'social','source_language':'en'}
         self.assertEqual(g.checked_stories([s],{s['url']},set(),date(2026,11,9),30),[])
+    def test_coverage_window_excludes_seed_future_and_old_editions(self):
+        story={'category':'Style','source_language':'zh','source_type':'reporting'}
+        editions=[{'date':day,'stories':[story], 'seed':seed} for day,seed in
+                  [('2026-11-16',False),('2026-11-29',False),('2026-11-15',False),
+                   ('2026-11-30',False),('2026-11-20',True)]]
+        result=g.coverage_summary(editions,date(2026,11,29))
+        self.assertEqual(result['edition_count'],2)
+        self.assertEqual(result['story_count'],2)
+        self.assertEqual(result['categories']['Style'],2)
+        self.assertEqual(result['categories']['Paddle knowledge'],0)
+        self.assertEqual(result['source_languages'],{'en':0,'zh':2})
+        self.assertEqual(result['source_types']['reporting'],2)
+
+    def test_build_archive_and_feed_keep_all_edition_links(self):
+        import build
+        from xml.etree import ElementTree as ET
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            for name in ['data','assets']:
+                shutil.copytree(g.ROOT/name,root/name)
+            for name in ['index.html','config.json']:
+                shutil.copy2(g.ROOT/name,root/name)
+            with patch.object(g,'ROOT',root),patch.object(build,'ROOT',root):
+                build.build_site()
+                index=g.load('data/index.json')['editions']
+                bundle=json.loads((root/'_site/data/library.json').read_text())
+                self.assertEqual([e['id'] for e in bundle['editions']],index)
+                items=ET.parse(root/'_site/feed.xml').findall('./channel/item')
+                self.assertEqual(len(items),len(index))
+                for item,eid in zip(items,index):
+                    self.assertIn('edition='+eid,item.findtext('link'))
+                    self.assertEqual(item.findtext('guid'),item.findtext('link'))
+                self.assertFalse((root/'_site/scripts').exists())
+                self.assertFalse((root/'_site/tests').exists())
+
     def test_repository_content_validates(self):
         g.validate_site()
 

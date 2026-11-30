@@ -2,7 +2,7 @@
 
 **Live website:** https://kjincs.github.io/pickleball-rally/
 
-Rally is a bilingual pickleball publication for women who play or are curious about the sport. Read concise, source-linked stories, leave comments using a GitHub account, and help shape the next edition. The story-language selector switches between English and Simplified Chinese. The library searches across languages and previous editions.
+Rally is a bilingual pickleball publication for women who play or are curious about the sport. Read concise, source-linked stories, leave comments using a GitHub account, and help shape the next edition. The language selector switches the interface and stories between English and Simplified Chinese and remembers the choice on this browser. Verification notes retain their original language. The library searches titles, summaries, topics, and sources across languages and previous editions, with topic, original-language, and reading-type filters. Edition and story links preserve the selected edition and language.
 
 ## Comment-only feedback
 
@@ -45,7 +45,7 @@ python3 scripts/build.py
 
 Open http://127.0.0.1:4173/. Use HTTP rather than opening index.html directly. There are no package installs or build dependencies; Python 3.9+ works locally, and GitHub uses Python 3.12.
 
-`build.py` packages public files into `_site/`. This directory is generated, ignored by Git, and can be removed after verification. The deployment does not include scripts, tests, drafts, or raw review snapshots.
+`build.py` packages public files into `_site/`, including a generated archive bundle (`data/library.json`) and an edition RSS feed (`feed.xml`). The latest edition loads first; the archive loads when the library is opened. Source-directory previews fall back to individual archive files and keep available editions readable if an archive request fails. This directory is generated, ignored by Git, and can be removed after verification. The deployment does not include scripts, tests, drafts, or raw review snapshots.
 
 ## Preparing an edition without a key
 
@@ -55,7 +55,7 @@ python3 scripts/generate.py --context /tmp/rally-context.json
 
 This reads the public GitHub issues with no key. The standard library HTTPS request may need network access in the local sandbox. An existing `GITHUB_TOKEN` can optionally be used for higher GitHub rate limits, but is not required. If feedback cannot be retrieved, do not pretend there were no reviews: resolve the fetch or retain the previous edition.
 
-Codex reads the snapshot, researches with its search tools, and writes `/tmp/rally-draft.json` using the schema in AGENTS.md. Source evidence records what was actually opened and checked. Then:
+The snapshot includes a 14-day coverage summary by category, original language, and source type to guide discovery without quotas. Codex reads the snapshot, researches with its search tools, and writes `/tmp/rally-draft.json` using the schema in AGENTS.md. Source evidence records what was actually opened and checked. Then:
 
 ```sh
 python3 scripts/generate.py --publish /tmp/rally-draft.json

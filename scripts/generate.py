@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Review collection, source checks, and publishing for Codex-prepared editions. No AI API key."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 import os
@@ -153,6 +154,21 @@ def checked_stories(candidates, cited, previous, today, max_age):
     return accepted
 
 
+def coverage_summary(editions, today, days=14):
+    """Describe recent coverage for research planning, without enforcing quotas."""
+    cutoff = today - timedelta(days=days - 1)
+    recent = [e for e in editions if not e.get('seed') and cutoff <= date.fromisoformat(e['date']) <= today]
+    stories = [story for edition in recent for story in edition['stories']]
+    def counts(key, values):
+        tally = Counter(story.get(key) for story in stories)
+        return {value: tally[value] for value in values}
+    return {'from': str(cutoff), 'through': str(today), 'edition_count': len(recent),
+            'story_count': len(stories), 'categories': counts('category', CATEGORIES),
+            'source_languages': counts('source_language', ['en', 'zh']),
+            'source_types': counts('source_type', SOURCE_TYPES),
+            'guidance': 'Use gaps to guide discovery, not quotas. Keep the women-focused brief; skip routine recaps and weak or inaccessible sources. Short editions are acceptable. Write feedback notes for readers, explaining the selection without exposing research instructions.'}
+
+
 def context_snapshot(config):
     index = load('data/index.json')
     editions = {eid: load(f'data/editions/{eid}.json') for eid in index['editions']}
@@ -160,6 +176,7 @@ def context_snapshot(config):
     now = datetime.now(timezone.utc)
     return {'collected_at': now.isoformat(), 'today': str(now.astimezone(ZoneInfo(config['timezone'])).date()),
             'config': config, 'preferences': load('data/preferences.json'), 'reviews': reviews,
+            'coverage_last_14_days': coverage_summary(editions.values(), now.astimezone(ZoneInfo(config['timezone'])).date()),
             'previous_stories': [{'title':s['title'],'url':s['url']} for e in editions.values() for s in e['stories']]}
 
 
