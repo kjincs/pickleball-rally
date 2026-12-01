@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-01-142225-97eabf",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T14:22:25.184945+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your feedback keeps practical court style in the mix. Today pairs a wardrobe-planning guide with USA Pickleball’s venue sound resources and a Chinese report on cross-border team play. The two guides are evergreen; the Guilin report is dated November 3.",
+  "feedback_note_zh": "根据读者反馈，本期继续保留实用球场穿搭，并搭配美国匹克球协会的场地降噪资源，以及一篇有关跨境团体赛的中文报道。两篇指南为背景阅读；桂林赛事报道发表于11月3日。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "A smaller court wardrobe starts with what you already wear",
+      "title_zh": "从现有衣物开始，整理更精简的球场衣橱",
+      "summary": "Victoria Radnothy’s 2024 guide suggests choosing comfortable pieces that mix easily, then coordinating shoes, tops and bottoms around a color scheme. Her examples include neutral court shoes or a brighter pair as an accent, plus tops suited to the weather. Read it as a way to sort your existing kit before adding anything new; the article also links to a retailer.",
+      "summary_zh": "Victoria Radnothy的2024年指南建议，先挑选舒适、易搭配的单品，再围绕一组配色组合球鞋、上衣和下装。她举例说，可以选中性色球鞋，也可以让亮色球鞋成为点缀，并按天气搭配不同上衣。可先用这套方法整理现有装备，再考虑添置；原文也含零售商链接。",
+      "why": "A practical closet audit can make outfit choices easier without requiring a new collection.",
+      "why_zh": "先整理衣橱，就能让上场搭配更省心，无需整套换新。",
+      "category": "Style",
+      "source": "Pickleball.com / Victoria Radnothy",
+      "url": "https://pickleball.com/fashion/a-guide-to-building-a-pickleball-capsule-wardrobe",
+      "published_at": "2024-08-17",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Clothing_hangers.jpg",
+        "alt": "Black clothes hangers in a closet; context for wardrobe planning",
+        "alt_zh": "衣柜中的黑色衣架；衣橱整理主题配图",
+        "creator": "GenZenny",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clothing_hangers.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "905c75284f87"
+    },
+    {
+      "title": "Quieter courts need more than a paddle swap",
+      "title_zh": "球场降噪，不只是换一支球拍",
+      "summary": "USA Pickleball’s acoustics hub brings together Quiet and Noise-Reduced equipment categories, acoustic fabrics and sound-absorbing panels, and venue design support. Its Facilities Program offers acoustic analysis and court-planning guidance. For clubs facing neighbor concerns, the useful starting point is a venue-wide discussion of equipment, materials and layout rather than assuming one purchase solves the problem.",
+      "summary_zh": "美国匹克球协会的声学资源页汇集了Quiet和Noise-Reduced器材类别、声学织物、吸声板及场地设计支持。其场地项目提供声学分析与球场规划指导。对面临邻里噪声问题的球会，可从器材、材料和布局的整体讨论入手，不宜假定买一件产品就能解决问题。",
+      "why": "An exploratory look at the infrastructure that helps communities keep playing together.",
+      "why_zh": "从场地设施这一探索角度，了解如何支持社区持续开展运动。",
+      "category": "Paddle knowledge",
+      "source": "USA Pickleball",
+      "url": "https://usapickleball.org/acoustics",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/A_pickleball_paddle_with_two_pickleballs.jpg",
+        "alt": "A pickleball paddle with blue and yellow balls; generic equipment, not a quiet-product endorsement",
+        "alt_zh": "球拍及蓝色、黄色匹克球；一般器材配图，不代表静音产品推荐",
+        "creator": "OvertAnalyzer; cropped by Ras67",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_pickleball_paddle_with_two_pickleballs.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "758efe0214ad"
+    },
+    {
+      "title": "Guilin’s China–ASEAN open builds women’s events into mixed-team play",
+      "title_zh": "桂林中国—东盟公开赛将女子项目纳入混合团体赛",
+      "summary": "China Sports Daily’s November 3 report, hosted by China’s sports administration, describes a Guilin mixed-team open with men’s and women’s singles, men’s and women’s doubles, and mixed doubles. The field allocated 32 team places: five ASEAN teams and 27 domestic teams. Cultural and food activities accompanied play. This is one example of cross-border event design, rather than evidence of a nationwide participation trend.",
+      "summary_zh": "国家体育总局网站转载的《中国体育报》11月3日报道介绍，桂林的中国—东盟匹克球公开赛采用混合团体赛制，包含男单、女单、男双、女双和混双。赛事共设32个参赛名额，其中东盟国家队伍5支、国内队伍27支，并配套文化与美食活动。这是一个跨境赛事设计案例，不能据此推断全国参与趋势。",
+      "why": "Women’s singles and doubles are explicit parts of the team format; the cultural program offers an event-planning idea.",
+      "why_zh": "团体赛明确包含女单、女双；文化配套也为活动组织提供了参考。",
+      "category": "Trends",
+      "source": "China Sports Daily via General Administration of Sport of China",
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c30146882/content.html",
+      "published_at": "2026-11-03",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pickleball_three_paddles1.jpg",
+        "alt": "Three pickleball paddles; context equipment photo, not the Guilin event",
+        "alt_zh": "三支匹克球拍；器材主题配图，非桂林赛事现场",
+        "creator": "Valenzuela400",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_three_paddles1.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "1cf2c3598e28"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pickleball.com/fashion/a-guide-to-building-a-pickleball-capsule-wardrobe",
+      "checked_at": "2026-12-01",
+      "notes": "Read original guide: byline and Aug. 17, 2024 date, simplicity/coordination/comfort principles, shoe colors and weather-dependent tops. Older guide, explicitly evergreen; retail links disclosed."
+    },
+    {
+      "url": "https://usapickleball.org/acoustics/",
+      "checked_at": "2026-12-01",
+      "notes": "Read original acoustics hub, including Quiet and Noise Reduced Play, acoustic fabrics/panels and Facilities Program acoustic analysis/design support. No publication date shown; evergreen. No decibel, product-performance or tournament-approval claim adopted."
+    },
+    {
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c30146882/content.html",
+      "checked_at": "2026-12-01",
+      "notes": "Read complete original-host report, including five disciplines, 32 team places (five ASEAN/27 domestic), cultural/food activities and explicit Nov. 3 China Sports Daily reprint attribution. Within 30 days. Not a match recap or national growth inference."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Clothing_hangers.jpg",
+      "checked_at": "2026-12-01",
+      "notes": "Read Commons file description, authorship/file history, original-file link and CC BY-SA 4.0 permission. Distinct context photo, not the reported event; attribution and license retained, layout resizing/cropping disclosed. Black clothes hangers in a closet; context for wardrobe planning"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_pickleball_paddle_with_two_pickleballs.jpg",
+      "checked_at": "2026-12-01",
+      "notes": "Read Commons file description, authorship/file history, original-file link and CC BY-SA 4.0 permission. Distinct context photo, not the reported event; attribution and license retained, layout resizing/cropping disclosed. A pickleball paddle with blue and yellow balls; generic equipment, not a quiet-product endorsement"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_three_paddles1.jpg",
+      "checked_at": "2026-12-01",
+      "notes": "Read Commons file description, authorship/file history, original-file link and CC BY-SA 4.0 permission. Distinct context photo, not the reported event; attribution and license retained, layout resizing/cropping disclosed. Three pickleball paddles; context equipment photo, not the Guilin event"
+    }
+  ]
+}
