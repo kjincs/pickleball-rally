@@ -1,0 +1,163 @@
+{
+  "id": "2026-11-30-011310-ea40d9",
+  "date": "2026-11-30",
+  "created_at": "2026-12-01T01:13:10.502001+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "You asked for more sportswear brand introductions and ideas to borrow for pickleball outfits. This edition compares Varley and Wilson, adds a Chinese-language fashion perspective, and keeps an official paddle-standards read. These are clearly dated or undated background reads, with brand views separated from Rally’s styling ideas. Each story has a different credited context photo.",
+  "feedback_note_zh": "根据大家希望增加运动时尚品牌介绍、分享可借鉴穿搭思路的留言，本期比较 Varley 与 Wilson，加入一篇中文时尚观察，并保留官方球拍标准内容。各篇均标为背景阅读，明确原文日期或日期未注明；品牌观点与 Rally 的搭配解读分开表达，每篇配有不同且注明出处的主题照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Varley’s court-to-club idea: one palette, several ways to wear it",
+      "title_zh": "从球场到日常：Varley 的同色系衣橱思路",
+      "summary": "In Varley’s own interview, founder Lara Mead describes a mix-and-match wardrobe for court and everyday life. Contrast trims, pleats and polo collars borrow from tennis and pickleball. Rally’s styling takeaway: repeat one trim color across a top and skort, then add a layer for after play. This is a brand design perspective, not an independent wear test.",
+      "summary_zh": "在 Varley 的品牌访谈中，创始人 Lara Mead 介绍了可在球场与日常之间切换的混搭衣橱。撞色饰边、百褶和 Polo 领借鉴网球与匹克球风格。Rally 的搭配启发：让上衣与裙裤呼应同一种饰边颜色，打完球再加一件外搭。这是品牌的设计观点，并非独立穿着测评。",
+      "why": "A useful brand introduction for readers who want coordinated outfits without buying a complete matching set.",
+      "why_zh": "为想穿得协调、又不想整套购买的读者提供品牌认识与搭配思路。",
+      "category": "Style",
+      "source": "Varley · founder Lara Mead interview",
+      "url": "https://eu.varley.com/blogs/well-said/the-club-collection-elevating-court-to-club-dressing",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/7648143/pexels-photo-7648143.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Context: a woman in a white polo holding a squash racket; not a Varley collection photograph.",
+        "alt_zh": "主题配图：一位穿白色 Polo 衫、手持壁球拍的女性；并非 Varley 系列照片。",
+        "creator": "Artem Podrez",
+        "source_url": "https://www.pexels.com/photo/a-woman-in-white-polo-shirt-holding-a-tennis-racket-7648143/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "872ad1b43fbe"
+    },
+    {
+      "title": "Wilson’s separates offer another way to build a court outfit",
+      "title_zh": "Wilson 的单品搭配：从裙装与上衣组合寻找球场穿搭灵感",
+      "summary": "Wilson’s women’s tennis collection pairs its Midtown skirt with Everyday and On The Daily brami tops, alongside the Tiebreaker Convertibles Dress. The brand’s approach mixes heritage court style with everyday silhouettes. For pickleball, Rally’s takeaway is to compare separate tops and bottoms before choosing a dress; assess fit and movement yourself rather than treating styling as a performance claim.",
+      "summary_zh": "Wilson 女子网球系列将 Midtown 运动裙与 Everyday、On The Daily brami 上衣搭配，也提供 Tiebreaker Convertibles 连衣裙。品牌把经典球场风格与日常轮廓结合。用于匹克球穿搭时，Rally 的启发是：先比较分体上衣与下装的组合，再决定是否选择连衣裙；合身度与活动空间需要亲自确认，不能把造型描述当成功能实测。",
+      "why": "A second brand reference lets readers compare a classic sportswear approach with Varley’s capsule-wardrobe idea.",
+      "why_zh": "把经典运动品牌的搭配思路与 Varley 的精简衣橱理念放在一起，便于比较。",
+      "category": "Style",
+      "source": "Wilson · women’s tennis collection",
+      "url": "https://www.wilson.com/en-us/collections/womens-tennis-collection",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/27809450/pexels-photo-27809450.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Context: a pickleball player in a pink top and pleated skirt; not a Wilson collection photograph.",
+        "alt_zh": "主题配图：身穿粉色上衣与百褶裙的匹克球玩家；并非 Wilson 系列照片。",
+        "creator": "Felix Young",
+        "source_url": "https://www.pexels.com/photo/a-woman-in-a-pink-top-and-skirt-holding-a-tennis-racket-27809450/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "a18061bc606b"
+    },
+    {
+      "title": "A Singapore fashion lens: let color connect your paddle and outfit",
+      "title_zh": "新加坡的时尚视角：用颜色连接球拍与穿搭",
+      "summary": "In a March feature, Lianhe Zaobao describes pickleball style through relaxed polos, pleated skirts, visors and bright colors, with examples from Arte and Terrae. Read it as a Singapore fashion perspective, not market-wide evidence. Rally’s practical interpretation: pick one accessory or paddle color to echo in an outfit you already own.",
+      "summary_zh": "《联合早报》3 月的一篇时尚特写，以宽松 Polo 衫、百褶裙、遮阳帽和明亮配色解读匹克球风格，并提到 Arte、Terrae 等品牌。这是新加坡媒体的时尚观察，并非整个市场的趋势数据。Rally 的实用解读：从球拍或配饰中选一种颜色，与已有衣物呼应。",
+      "why": "Adds an accessible Chinese original and a color-based idea that works beyond any single clothing brand.",
+      "why_zh": "补充可直接阅读的中文原文，也提供不局限于某个服装品牌的配色思路。",
+      "category": "Trends",
+      "source": "联合早报 · 李雅歌",
+      "url": "https://www.zaobao.com.sg/lifestyle/fashion-beauty/story20260313-8717669",
+      "published_at": "2026-03-13",
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/36513707/pexels-photo-36513707.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Context: colorful paddles, hats and yellow balls on a blue court; not Arte or Terrae products.",
+        "alt_zh": "主题配图：蓝色球场上的彩色球拍、帽子与黄色球；并非 Arte 或 Terrae 产品。",
+        "creator": "Kadir Avşar",
+        "source_url": "https://www.pexels.com/photo/vibrant-pickleball-equipment-on-court-36513707/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "07fe01ef388d"
+    },
+    {
+      "title": "Beyond paddle graphics: what USA Pickleball’s spin test measures",
+      "title_zh": "球拍不只看图案：USA Pickleball 的旋转测试测什么",
+      "summary": "USA Pickleball’s implementation notice sets a measured spin limit of 2,100 RPM for paddles submitted for certification from October 1, 2026. It describes a dual-camera system, with the former upper roughness and friction thresholds replaced by recorded measurements. The notice says paddles must meet the standards in effect when certified; it does not say all earlier paddles automatically lose approval.",
+      "summary_zh": "USA Pickleball 的实施说明规定：从 2026 年 10 月 1 日起，提交认证的球拍实测转速须不超过每分钟 2,100 转。测试使用双摄像机系统，原有表面粗糙度与摩擦系数上限改为记录测量值。说明同时指出，球拍应符合其认证时生效的标准，并没有说此前认证的球拍会自动全部失效。",
+      "why": "Balances the style edit with an official explanation of equipment certification; a photo or surface claim cannot establish approval.",
+      "why_zh": "在穿搭内容之外补充官方认证知识：外观照片或表面宣传不能证明球拍获得认证。",
+      "category": "Paddle knowledge",
+      "source": "USA Pickleball · equipment standards",
+      "url": "https://usapickleball.org/usap-news/equipment-news/update-regarding-the-usa-pickleball-spin-rate-test-and-implementation-timeline",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pickleball_balls_and_paddles.jpg",
+        "alt": "Context: two paddles and three balls on a wood surface; not spin-testing equipment or proof of certification.",
+        "alt_zh": "主题配图：木质表面上的两支球拍与三个球；并非旋转测试装置，也不能证明认证状态。",
+        "creator": "E is for Ian",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_balls_and_paddles.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "8eb2a499e994"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://eu.varley.com/blogs/well-said/the-club-collection-elevating-court-to-club-dressing",
+      "checked_at": "2026-11-30",
+      "notes": "Read the founder interview: Lara Mead, capsule wardrobe, contrast stripe trims, pleats and polo collars explicitly linked to tennis and pickleball. No publication date displayed. Styling takeaway is identified as Rally interpretation, not a tested product claim."
+    },
+    {
+      "url": "https://www.pexels.com/photo/a-woman-in-white-polo-shirt-holding-a-tennis-racket-7648143/",
+      "checked_at": "2026-11-30",
+      "notes": "Verified photographer Artem Podrez and Pexels License on original image page; downloaded and visually inspected the image (HTTP 200 JPEG). Unique contextual image for this story, not a photographed brand collection, event or certification. Displayed source/license links and bilingual context alt text; CSS may crop. Pexels license permits website use and modifications; no endorsement is claimed."
+    },
+    {
+      "url": "https://www.wilson.com/en-us/collections/womens-tennis-collection",
+      "checked_at": "2026-11-30",
+      "notes": "Read the official collection description naming Midtown skirt, Everyday / On The Daily Brami and Tiebreaker Convertibles Dress. No dated launch claim or independent product-performance claim. Styling comparison is Rally interpretation."
+    },
+    {
+      "url": "https://www.pexels.com/photo/a-woman-in-a-pink-top-and-skirt-holding-a-tennis-racket-27809450/",
+      "checked_at": "2026-11-30",
+      "notes": "Verified photographer Felix Young and Pexels License on original image page; downloaded and visually inspected the image (HTTP 200 JPEG). Unique contextual image for this story, not a photographed brand collection, event or certification. Displayed source/license links and bilingual context alt text; CSS may crop. Pexels license permits website use and modifications; no endorsement is claimed."
+    },
+    {
+      "url": "https://www.zaobao.com.sg/lifestyle/fashion-beauty/story20260313-8717669",
+      "checked_at": "2026-11-30",
+      "notes": "Read the accessible Chinese original dated 2026-03-13, by 李雅歌: relaxed court styling, bright palette, Arte paddle colors and Terrae bag. Used only the fashion passages; omitted unsupported origin/celebrity/general-market assertions. Older feature is labeled evergreen."
+    },
+    {
+      "url": "https://www.pexels.com/photo/vibrant-pickleball-equipment-on-court-36513707/",
+      "checked_at": "2026-11-30",
+      "notes": "Verified photographer Kadir Avşar and Pexels License on original image page; downloaded and visually inspected the image (HTTP 200 JPEG). Unique contextual image for this story, not a photographed brand collection, event or certification. Displayed source/license links and bilingual context alt text; CSS may crop. Pexels license permits website use and modifications; no endorsement is claimed."
+    },
+    {
+      "url": "https://usapickleball.org/usap-news/equipment-news/update-regarding-the-usa-pickleball-spin-rate-test-and-implementation-timeline/",
+      "checked_at": "2026-11-30",
+      "notes": "Read the official implementation notice: October 1, 2026, 2,100 RPM, dual-camera method, roughness/friction recording, and certification-time standards. No page publication date visible, so null; presented as background, not new news or a blanket recall."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_balls_and_paddles.jpg",
+      "checked_at": "2026-11-30",
+      "notes": "Verified photographer E is for Ian and CC BY-SA 4.0 on original image page; downloaded and visually inspected the image (HTTP 200 JPEG). Unique contextual image for this story, not a photographed brand collection, event or certification. Displayed source/license links and bilingual context alt text; CSS may crop. CC BY-SA 4.0 image remains under its original license."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-11-30",
+      "notes": "Read license: free website use and modification permitted; credit optional but provided. No resale of unaltered copies or implied endorsement. Photographs are context, not the brands or people reported."
+    }
+  ]
+}
