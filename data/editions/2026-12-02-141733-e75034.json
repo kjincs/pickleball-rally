@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-02-141733-e75034",
+  "date": "2026-12-02",
+  "created_at": "2026-12-02T14:17:33.322996+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your requests for practical brand styling inform today’s gingham court edit. Alongside it: paddle certification guidance and a Chinese perspective on lasting participation. All three are evergreen reads, with distinct credited context photos.",
+  "feedback_note_zh": "回应大家对具体品牌与穿搭思路的期待，本期从格纹球裙聊起，同时关注球拍认证与匹克球长期发展的中文观点。三篇均为常青阅读，分别配有独立署名的背景照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Vuori’s gingham court skirt: a pattern to build an outfit around",
+      "title_zh": "Vuori格纹球裙：用一种图案串起球场穿搭",
+      "summary": "Vuori describes its Baseline Gingham Skirt as a court-to-everyday piece with built-in shorts, rubber trim and separate phone and tennis-ball pockets. Rally’s styling idea: borrow the small-check pattern as the focal point, then pair it with a plain black or white top for pickleball. These are brand-listed features, not an independent wear test.",
+      "summary_zh": "Vuori将Baseline Gingham球裙定位为兼顾球场与日常的单品，品牌列出的细节包括内置短裤、防滑胶边，以及分别放手机和网球的口袋。Rally的穿搭建议：把小格纹作为视觉重点，打匹克球时搭配纯黑或纯白上衣。以上功能信息来自品牌，并非独立穿着测试。",
+      "why": "A concrete way to borrow tennis style for pickleball: repeat a color from the skirt and keep the rest simple. Check fit and pocket placement for your own play.",
+      "why_zh": "把网球风格带到匹克球场的具体思路：上衣呼应裙子中的一种颜色，其余从简。试穿时留意合身程度和口袋位置是否适合自己打球。",
+      "category": "Style",
+      "source": "Vuori (brand product page)",
+      "url": "https://vuoriclothing.com/products/womens-baseline-gingham-skirt-black",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Greengingham.jpg",
+        "alt": "Green and white gingham fabric; pattern context, not the Vuori skirt",
+        "alt_zh": "绿白格纹布料；图案示意，并非Vuori球裙",
+        "creator": "Kent Wang",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greengingham.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "contextual": true
+      },
+      "id": "69292c1541fd"
+    },
+    {
+      "title": "UPA-A’s FAQ separates pro paddle certification from amateur eligibility",
+      "title_zh": "UPA-A问答：职业球拍认证与业余参赛资格有何区别",
+      "summary": "UPA-A’s official FAQ says its certification is required in specified PPA divisions, including professional qualifying and main draws, Senior Open and PPA Juniors. It also says USAP-approved paddles remain permitted at its amateur events. The FAQ describes direct spin measurements and repeat testing after accelerated break-in. Check your event’s division rules before replacing a paddle.",
+      "summary_zh": "UPA-A官方问答称，PPA职业资格赛及正赛、Senior Open和PPA Juniors等指定组别要求使用其认证球拍；其业余赛事仍允许使用USAP认可的球拍。问答还介绍了直接测量旋转、加速磨合后重新测试的做法。决定换拍前，应先核对所报赛事与组别的规定。",
+      "why": "Certification names can look interchangeable when shopping. The organizer and division determine which approval matters; this is the certifier’s own explanation.",
+      "why_zh": "选购时，不同认证名称容易混淆。应以主办方和参赛组别要求为准；这里呈现的是认证机构自身的说明。",
+      "category": "Paddle knowledge",
+      "source": "United Pickleball Association of America (UPA-A)",
+      "url": "https://upaa.unitedpickleball.com/about-us",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Pickleball_colored_paddle5.jpg",
+        "alt": "A colorful pickleball paddle; equipment context, no certification implied",
+        "alt_zh": "一支彩色匹克球拍；器材配图，不表示已获任何认证",
+        "creator": "Valenzuela400",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_colored_paddle5.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "ef82047d115a"
+    },
+    {
+      "title": "Beyond the buzz: a Chinese editorial asks what makes pickleball last",
+      "title_zh": "热度之后：中国体育报评论关注匹克球如何长久扎根",
+      "summary": "A China Sports Daily editorial, republished by China’s General Administration of Sport, argues that lasting participation needs clear standards, accessible courts, a coherent competition system and a healthy consumer market. Read it as an industry viewpoint rather than a new participation survey. For a local club, the useful question is whether people can return affordably and regularly after their first game.",
+      "summary_zh": "国家体育总局网站转载的《中国体育报》评论认为，匹克球要长期普及，需要清晰标准、充足场地、完善赛事体系和良性消费生态。这是一篇行业观点文章，并非新的参与人数调查。对本地俱乐部而言，一个值得追问的问题是：初次体验之后，人们能否以可负担的成本持续回来打球？",
+      "why": "An exploratory Chinese perspective on the infrastructure behind the trend, useful when assessing whether a new venue serves repeat players.",
+      "why_zh": "从中文行业视角探索热潮背后的基础建设，也为判断新场馆是否支持长期参与提供思路。",
+      "category": "Trends",
+      "source": "China Sports Daily / General Administration of Sport of China",
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c29747801/content.html",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Guangzhou_Metro_Pickleball_Center%2C_Pazhou_Station%2C_Guangzhou_Metro_20251002.jpg",
+        "alt": "Guangzhou Metro Pickleball Center at Pazhou station in October 2025; venue context",
+        "alt_zh": "2025年10月的广州地铁琶洲站匹克球中心；场地背景配图",
+        "creator": "Jasonjiang.1998",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Metro_Pickleball_Center,_Pazhou_Station,_Guangzhou_Metro_20251002.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "b762077f1dc0"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vuoriclothing.com/products/womens-baseline-gingham-skirt-black",
+      "checked_at": "2026-12-02",
+      "notes": "Read original product details, fit and feature list; verified gingham, shorts, rubber trim and phone/tennis-ball pockets. Undated brand page; evergreen. Styling is explicitly Rally’s suggestion; no performance testing claimed."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Greengingham.jpg",
+      "checked_at": "2026-12-02",
+      "notes": "Opened Commons file description; verified depicted subject, creator Kent Wang, and CC BY-SA 2.0 reuse terms. Context only; not a product/event photograph. Display may resize/crop under the same license; credit and license link included."
+    },
+    {
+      "url": "https://upaa.unitedpickleball.com/about-us/",
+      "checked_at": "2026-12-02",
+      "notes": "Read official FAQ on division eligibility, USAP-approved amateur paddles, direct RPM testing and accelerated break-in. Undated reference; evergreen, not a new policy announcement."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_colored_paddle5.jpg",
+      "checked_at": "2026-12-02",
+      "notes": "Opened Commons file description; verified depicted subject, creator Valenzuela400, and CC BY-SA 4.0 reuse terms. Context only; not a product/event photograph. Display may resize/crop under the same license; credit and license link included."
+    },
+    {
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c29747801/content.html",
+      "checked_at": "2026-12-02",
+      "notes": "Read full Chinese editorial, including its July 7 China Sports Daily attribution. Page does not establish a complete publication date here; left published_at null. Evergreen attributed analysis, not a survey or new event."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Metro_Pickleball_Center,_Pazhou_Station,_Guangzhou_Metro_20251002.jpg",
+      "checked_at": "2026-12-02",
+      "notes": "Opened Commons file description; verified depicted subject, creator Jasonjiang.1998, and CC BY-SA 4.0 reuse terms. Context only; not a product/event photograph. Display may resize/crop under the same license; credit and license link included."
+    }
+  ]
+}
