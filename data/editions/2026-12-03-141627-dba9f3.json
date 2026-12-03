@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-03-141627-dba9f3",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03T14:16:27.402362+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your interest in sportswear design shapes today’s Lacoste styling read. Alongside it are two business background pieces: the ownership links behind PPA and MLP, and a Chinese equipment-manufacturing case study. All three are evergreen, with separately credited context photos.",
+  "feedback_note_zh": "回应大家对运动品牌设计与穿搭的兴趣，本期从Lacoste的褶裥与配色聊起，再回看PPA、MLP背后的所有权关系，探索中国装备制造案例。三篇均为常青阅读，各配有独立署名的背景照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Lacoste’s court style pairs rear pleats with a simple white-and-green palette",
+      "title_zh": "Lacoste球场风格：后片褶裥与简洁绿白配色",
+      "summary": "Lacoste’s tennis skirt pairs vintage-style back pleats with front branding and integrated shorts; its white-and-green option offers a restrained color cue. Rally’s pickleball styling idea: echo the green in a plain polo or tank and let the pleats provide movement in the silhouette. The details come from the brand’s product page, not a Rally wear test.",
+      "summary_zh": "Lacoste这款网球裙把复古后片褶裥、前片品牌标识与内置短裤结合，绿白款提供了克制的配色参考。Rally的匹克球穿搭建议：用纯色Polo衫或背心呼应绿色，让褶裥成为造型中的动态细节。产品细节来自品牌页面，并非Rally的穿着测试。",
+      "why": "Borrow the design language without buying a full outfit: a limited palette and one textured element can connect pieces you already own.",
+      "why_zh": "不必购入整套服装也能借鉴：限制配色，再选一个有肌理的元素，把已有单品串起来。",
+      "category": "Style",
+      "source": "Lacoste (brand product page)",
+      "url": "https://www.lacoste.com/us/lacoste/women/clothing/shorts-skirts/JF1035-51.html?color=PI2",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vintage_90%27s_Lacoste_Polo_Shirt.jpg",
+        "alt": "Vintage Lacoste polo shirt; brand-style context, not the featured skirt",
+        "alt_zh": "复古Lacoste Polo衫；品牌风格背景配图，并非文中球裙",
+        "creator": "Quercus acuta",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_90%27s_Lacoste_Polo_Shirt.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "483f66444e60"
+    },
+    {
+      "title": "An ownership explainer: why PPA, MLP and retail sit under Pickleball Inc.",
+      "title_zh": "读懂产业版图：PPA、MLP与零售业务为何同属Pickleball Inc.",
+      "summary": "For readers following pickleball’s business, MLP’s May 1 announcement is useful background: a $225 million structured investment led by Apollo Sports Capital accompanied the combination under Pickleball Inc. The release groups PPA and MLP with retail, tournament software and court construction, and says Tom Dundon and the Pardoe family would remain majority shareholders. This is a look back at the deal, not a new funding announcement.",
+      "summary_zh": "关注匹克球商业版图的读者，可以回看MLP在5月1日的公告：由Apollo Sports Capital领投的2.25亿美元结构性投资，伴随多项业务整合至Pickleball Inc.。公告把PPA、MLP与零售、赛事软件和球场建设业务纳入同一平台，并称Tom Dundon与Pardoe家族将继续持有多数股权。这是交易背景回顾，并非新融资消息。",
+      "why": "Shared ownership helps explain links between the tours, shopping and event services players encounter. The release describes the parties’ plans, not independently proven benefits.",
+      "why_zh": "了解共同所有权，有助于看懂巡回赛、购物与赛事服务之间的联系。公告描述的是交易各方的规划，不能视为收益已获独立证实。",
+      "category": "News",
+      "source": "Major League Pickleball (official announcement)",
+      "url": "https://majorleaguepickleball.co/news/apollo-sports-capital-leads-landmark-225-million-investment-in-pickleball-inc-new-parent-company-of-ppa-tour-and-major-league-pickleball",
+      "published_at": "2026-05-01",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Solow_Building_New_York_August_2012.jpg",
+        "alt": "Solow Building in New York, photographed in 2012; Apollo headquarters context, not a deal event",
+        "alt_zh": "2012年拍摄的纽约索罗大厦；Apollo总部背景配图，并非交易活动现场",
+        "creator": "King of Hearts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Solow_Building_New_York_August_2012.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "contextual": true
+      },
+      "id": "7105368f43d5"
+    },
+    {
+      "title": "Behind the paddle shelf: a Chinese report traces Hebi’s manufacturing chain",
+      "title_zh": "球拍货架背后：中文报道观察鹤壁制造链",
+      "summary": "Henan Economic Daily reporter Shi Xinqi’s report looks beyond tournaments to Hebi’s equipment supply chain, linking local chemical materials such as polypropylene with manufacturing. It profiles Henan Geili Sports, which the report says shifted into pickleball equipment in 2024 and covers paddles, nets and balls. Read this as a local industry case study, not proof of a nationwide trend or product quality.",
+      "summary_zh": "河南经济报记者史新旗的报道把视线从赛事转向鹤壁装备供应链，介绍当地如何将聚丙烯等化工原料与制造业衔接。文中以河南给力体育为例，称该企业于2024年转向匹克球装备，产品覆盖球拍、球网和用球。这是一篇地方产业案例，不代表全国趋势，也不能证明产品质量。",
+      "why": "An exploratory look at the suppliers behind the sport. A manufacturing story explains where equipment comes from; performance and certification still require separate evidence.",
+      "why_zh": "探索运动背后的供应端。制造报道帮助理解器材从何而来；性能与认证仍需另外核实。",
+      "category": "Trends",
+      "source": "Shi Xinqi / Henan Economic Daily · 中原经济网",
+      "url": "https://www.zyjjw.cn/article/20260827/178780051833143.html",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg",
+        "alt": "Polypropylene pellets from the Science History Institute collection; materials context, not a Hebi factory",
+        "alt_zh": "科学史研究所馆藏的聚丙烯颗粒照片；原料背景配图，并非鹤壁工厂",
+        "creator": "Quantum Chemical Corporation / Science History Institute",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "contextual": true
+      },
+      "id": "f57ce7fc2512"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.lacoste.com/us/lacoste/women/clothing/shorts-skirts/JF1035-51.html?color=PI2",
+      "checked_at": "2026-12-03",
+      "notes": "Read original product description and composition: rear pleats, front branding, integrated shorts and white/green option verified. No complete publication date shown; evergreen. Outfit advice is Rally’s interpretation, no performance endorsement."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Vintage_90%27s_Lacoste_Polo_Shirt.jpg",
+      "checked_at": "2026-12-03",
+      "notes": "Opened Commons file page and checked depicted subject, creator and linked CC BY-SA 4.0 reuse terms. Context only as bilingual alt text specifies; no event/product depiction implied. Display may resize/crop; credit and license links supplied."
+    },
+    {
+      "url": "https://majorleaguepickleball.co/news/apollo-sports-capital-leads-landmark-225-million-investment-in-pickleball-inc-new-parent-company-of-ppa-tour-and-major-league-pickleball/",
+      "checked_at": "2026-12-03",
+      "notes": "Read May 1, 2026 official announcement, financing amount, majority shareholders and business verticals. Classified evergreen explicitly as transaction background, outside the news age window. No salary, market-share or investment-return claims adopted."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Solow_Building_New_York_August_2012.jpg",
+      "checked_at": "2026-12-03",
+      "notes": "Opened Commons file page and checked depicted subject, creator and linked CC BY-SA 3.0 reuse terms. Context only as bilingual alt text specifies; no event/product depiction implied. Display may resize/crop; credit and license links supplied."
+    },
+    {
+      "url": "https://www.zyjjw.cn/article/20260827/178780051833143.html",
+      "checked_at": "2026-12-03",
+      "notes": "Read original Chinese report, byline and supply-chain/Geili paragraphs. Polypropylene, 2024 business transition and paddle/net/ball product line verified as attributed reporting. No complete date displayed in extracted article; URL date not treated as proof, published_at null. Omitted forecasts, health and smart-paddle performance claims."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg",
+      "checked_at": "2026-12-03",
+      "notes": "Opened Commons file page and checked depicted subject, creator and linked CC BY 4.0 reuse terms. Context only as bilingual alt text specifies; no event/product depiction implied. Display may resize/crop; credit and license links supplied."
+    },
+    {
+      "url": "https://www.apollo.com/institutional/aboutus/our-locations",
+      "checked_at": "2026-12-03",
+      "notes": "Read official New York global-headquarters address, 9 West 57th Street, to verify the Solow Building context-photo connection."
+    }
+  ]
+}
