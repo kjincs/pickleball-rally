@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-04-142049-eaf802",
+  "date": "2026-12-04",
+  "created_at": "2026-12-04T14:20:49.066098+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your requests for more sportswear design detail shape today’s Tory Sport edit. We also follow the teaching capacity behind China’s campus growth and explore how to handle worn-out balls. Three focused stories, with brand claims and project guidance clearly attributed.",
+  "feedback_note_zh": "回应大家希望多了解运动品牌设计的反馈，今天拆解 Tory Sport 的球场风格；也关注中国高校匹克球热背后的师资供给，并探索旧球的回收去向。本期精选三篇，明确区分品牌描述、新闻报道与项目方建议。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Tory Sport’s retro court style uses the waistband as a focal point",
+      "title_zh": "Tory Sport 的复古球场风格：让腰头成为视觉重点",
+      "summary": "Tory Sport describes its tennis line as 1970s-influenced. Its navy Tech Twill Logo Tape skirt pairs pleats with a patterned knit waistband, a hidden side zip and inner shorts with a ball pocket. Rally styling idea: echo that waistband with one detail on a plain top or visor for pickleball. The construction details come from the brand; this is design inspiration, with fit and pocket access still worth checking in motion.",
+      "summary_zh": "Tory Sport 将网球系列定位为受20世纪70年代风格启发。其海军蓝 Tech Twill Logo Tape 短裙把褶裥、图案针织腰头、隐藏式侧拉链和带球袋的内置短裤结合起来。Rally 的匹克球搭配想法：用素色上衣或遮阳帽上的一个细节呼应腰头。结构信息来自品牌；这里提供设计灵感，穿着活动时仍应检查合身度与取球是否顺手。",
+      "why": "A useful styling principle is to repeat one trim detail across an outfit. You can try it with pieces you own, without buying a full matching set.",
+      "why_zh": "可借鉴的搭配方法是让一处饰边细节在全身重复呼应。用已有单品也能尝试，无需购入整套同款。",
+      "category": "Style",
+      "source": "Tory Burch / Tory Sport",
+      "url": "https://www.toryburch.com/en-us/clothing/bottoms/tech-twill-logo-tape-tennis-skirt/159592.html?color=410",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tory_Burch_Shops_at_Merrick_Park_Coral_Gables_%2853994301236%29.jpg",
+        "alt": "Tory Burch storefront at Shops at Merrick Park, Coral Gables; context photo, not the featured tennis skirt",
+        "alt_zh": "科勒尔盖布尔斯 Merrick Park 的 Tory Burch 店面；背景配图，并非文中网球裙",
+        "creator": "Phillip Pessar; layout may crop / 版面可能裁切",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tory_Burch_Shops_at_Merrick_Park_Coral_Gables_(53994301236).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "contextual": true
+      },
+      "id": "2d57ee3c7b37"
+    },
+    {
+      "title": "China’s campus pickleball growth puts teacher training in the spotlight",
+      "title_zh": "中国高校匹克球升温，师资培训成为关键配套",
+      "summary": "China Youth Daily reporter Ci Xin reports that 120 universities and 1,291 players joined November’s national collegiate championships. Sichuan University teacher Wang Wenbo says its pickleball teaching staff grew from one to four since 2024, but demand still exceeds supply. Organizers plan regional qualifiers plus a national final from 2027. The report highlights teacher training as a constraint on further campus growth.",
+      "summary_zh": "据《中国青年报》记者慈鑫报道，11月全国大学生匹克球锦标赛有120所高校、1291人参赛。四川大学教师汪纹波介绍，自2024年开课以来，授课教师由她一人增至四人，但课程仍供不应求。赛事负责人表示，计划从2027年起采用大区赛加总决赛的模式。报道将师资培训列为高校匹克球继续发展的重要瓶颈。",
+      "why": "Beyond participation totals, this shows the people and training needed to sustain access—and a woman educator helping build that capacity.",
+      "why_zh": "除了参赛人数，更值得关注的是长期参与所需的教师与培训，以及女性教育工作者在其中的建设作用。",
+      "category": "Trends",
+      "source": "China Youth Daily / Ci Xin (中国青年报·慈鑫)",
+      "url": "https://news.youth.cn/jsxw/202612/t20261201_16991881.htm",
+      "published_at": "2026-12-01",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/SichuanUniversitygate.jpg",
+        "alt": "An entrance gate at Sichuan University; campus context, not a pickleball class or championship photo",
+        "alt_zh": "四川大学一处校门；校园背景配图，并非匹克球课堂或锦标赛现场",
+        "creator": "WhisperToMe; layout may crop / 版面可能裁切",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SichuanUniversitygate.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "cca6c0359989"
+    },
+    {
+      "title": "Before recycling worn-out pickleballs, check who will actually accept them",
+      "title_zh": "旧匹克球想回收，先确认谁能真正接收",
+      "summary": "The RePickle Project’s FAQ says balls it has studied use polyethylene or polypropylene, but household recycling systems may reject sporting goods as contamination. Its advice is to save old balls and check collection options; it asks people to contact the project before mailing them. This is an undated guide from a recycling nonprofit, not proof that every local collection route is available or that all balls become new balls.",
+      "summary_zh": "RePickle Project 的常见问答称，其研究过的匹克球采用聚乙烯或聚丙烯，但生活垃圾回收系统可能把运动用品当作混杂物剔除。项目方建议先留存旧球、查询接收渠道；寄球前应先联系项目方。这是回收公益组织的无日期指南，并不证明各地都有接收点，也不意味着所有旧球都能再制成新球。",
+      "why": "For a club or weekly group, confirming a recipient is the first practical step before setting up a collection box.",
+      "why_zh": "球会或每周约球小组若想设立旧球收集箱，先确认接收方，是更实际的第一步。",
+      "category": "Community",
+      "source": "The RePickle Project",
+      "url": "https://therepickleproject.org/faqs",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pickleballs.jpg",
+        "alt": "Green and yellow pickleballs in light and shade on a blue court; context photo, not a RePickle collection",
+        "alt_zh": "蓝色球场上光影中的绿、黄色匹克球；背景配图，并非 RePickle 回收现场",
+        "creator": "Stephen James Hall; layout may crop / 版面可能裁切",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleballs.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "18bf3abc2d3a"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.toryburch.com/en-us/clothing/bottoms/tech-twill-logo-tape-tennis-skirt/159592.html?color=410",
+      "checked_at": "2026-12-04",
+      "notes": "Opened official product page and read description/details: deep navy, pleats, Double T knit waistband, concealed side zip, built-in shorts and ball pocket. No publication date shown; evergreen. No independent performance endorsement; outfit suggestion is Rally editorial interpretation."
+    },
+    {
+      "url": "https://www.toryburch.com/en-us/sport/shop-by-sport/tennis//",
+      "checked_at": "2026-12-04",
+      "notes": "Opened brand tennis collection page: Court Classics describes 1970s influence. Used as supporting style context; no launch date inferred."
+    },
+    {
+      "url": "https://news.youth.cn/jsxw/202612/t20261201_16991881.htm",
+      "checked_at": "2026-12-04",
+      "notes": "Opened and read full Chinese original credited to China Youth Daily reporter Ci Xin, timestamp December 1 2026 06:50 and newspaper December 1 page 08. Checked 120 universities/1291 players, Wang Wenbo teaching since 2024 and staff rising from one to four, shortage and regional-plus-final format planned for 2027. Plans kept conditional; no unsupported medical claims reused. Also read the full EEO republication before locating this original."
+    },
+    {
+      "url": "https://therepickleproject.org/faqs",
+      "checked_at": "2026-12-04",
+      "notes": "Opened and read full nonprofit FAQ: PE/PP based on project data so far; household systems designed for packaging may reject sporting goods; save balls, check options and contact project about mailing. Undated and treated evergreen. Omitted unverified scale claims; no universal collection or closed-loop claim."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Tory_Burch_Shops_at_Merrick_Park_Coral_Gables_(53994301236).jpg",
+      "checked_at": "2026-12-04",
+      "notes": "Opened Commons file description, source and license: storefront at Merrick Park Coral Gables, photographer Phillip Pessar, September 13 2024, CC BY 2.0, Flickr license review recorded. Use only as brand context, not featured garment; bilingual alt and possible layout-crop credit supplied."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SichuanUniversitygate.jpg",
+      "checked_at": "2026-12-04",
+      "notes": "Opened Commons file description and license: Sichuan University gate, own work by WhisperToMe, June 13 2015, CC0 1.0. Campus context only, not class/event; bilingual alt and possible crop notice supplied."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleballs.jpg",
+      "checked_at": "2026-12-04",
+      "notes": "Opened Commons file description and license: green/yellow pickleballs on blue court, Stephen James Hall, February 20 2016, CC0 1.0. Different file from historical Pickleballs_on_Court.jpg. Context only, not recycling project documentation; bilingual alt and possible crop notice supplied."
+    }
+  ]
+}
