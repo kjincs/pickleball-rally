@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-05-142410-45fd68",
+  "date": "2026-12-05",
+  "created_at": "2026-12-05T14:24:10.787844+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your requests for practical style details and useful variety guide today’s four reads: a court-dress design reference, a forum perspective on welcoming play, a Chinese organizer’s social-session notice, and a closer look at paddle-care instructions. Brand guidance and personal experience are clearly labeled.",
+  "feedback_note_zh": "根据大家对实用穿搭细节与内容多样性的反馈，本期带来四篇短读：球场连衣裙的设计参考、关于友好候场的论坛视角、中文主办方的联谊球局公告，以及球拍清洁说明中的细节差异。品牌信息与个人经历均明确标注。",
+  "review_count": 19,
+  "stories": [
+    {
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "title": "Athleta’s court dress puts the useful details underneath",
+      "title_zh": "Athleta球场连衣裙：实用细节藏在裙装里面",
+      "summary": "Athleta’s Ace Advantage Dress combines a semi-fitted shape with an internal shelf bra, removable pads and built-in bike shorts with side pockets. For a pickleball outfit, borrow the clean one-piece silhouette and check what the inner layers can hold. These are brand-listed design details; the checked page showed this dress out of stock.",
+      "summary_zh": "Athleta的Ace Advantage连衣裙采用半修身廓形，内置胸部支撑层、可拆卸胸垫，以及带侧袋的骑行短裤。用于匹克球穿搭时，可以借鉴简洁的一体式轮廓，并留意内层口袋能收纳什么。这些是品牌页面列出的设计细节；查阅时该款显示缺货。",
+      "why": "A design reference for players who prefer a dress: look beyond the outer silhouette to pockets and inner layers.",
+      "why_zh": "给偏爱连衣裙的球友一个设计参考：除了外部廓形，也看看口袋与内层结构。",
+      "category": "Style",
+      "source": "Athleta · brand product description",
+      "source_type": "brand",
+      "url": "https://athleta.gap.com/browse/product.do?pid=5882700020001",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Athleta_storefront_on_M_Street_in_Georgetown%2C_Washington%2C_DC.jpg",
+        "alt": "Athleta storefront on M Street in Georgetown, Washington, DC; context photo, not the featured dress",
+        "alt_zh": "华盛顿乔治敦M街的Athleta门店；主题配图，非文中连衣裙",
+        "creator": "Aashaa",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Athleta_storefront_on_M_Street_in_Georgetown%2C_Washington%2C_DC.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "d21162c43fd6"
+    },
+    {
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "title": "Forum perspective: a paddle in the queue should mean an invitation to play",
+      "title_zh": "论坛视角：球拍排进队列，也应等到上场邀请",
+      "summary": "Reddit author u/phoenixunikorn describes an older woman leaving public courts after groups repeatedly bypassed her queued paddle. The author asks players to be kinder; this is an unverified firsthand account, not evidence of a wider trend. Rally’s takeaway: check who is waiting alone, explain the local rotation and invite them into the next suitable game.",
+      "summary_zh": "Reddit用户u/phoenixunikorn描述，一位年长女性把球拍放入公共球场的候场队列，却屡次被其他球友跳过，最终离开。作者呼吁多一点善意；这是一则未经独立核实的亲历叙述，不能据此判断整体趋势。Rally的建议是：留意独自候场的人，说明本地轮换方式，并邀请对方加入下一场合适的对局。",
+      "why": "Welcoming play depends on what happens at the queue as well as on court. Follow the venue’s own rotation rules.",
+      "why_zh": "友好的打球环境也体现在候场时刻。轮换方式应以所在场地的规定为准。",
+      "category": "Community",
+      "source": "Reddit · u/phoenixunikorn · forum perspective",
+      "source_type": "forum",
+      "url": "https://www.reddit.com/r/Pickleball/comments/1y4mnu1/elder_lady_left_bc_no_one_wanted_to_play_with_her",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Headpickleballracket.jpg",
+        "alt": "A Head Extreme Elite pickleball paddle; context photo, not a paddle from the Reddit account",
+        "alt_zh": "一支Head Extreme Elite匹克球拍；主题配图，非论坛叙述中的球拍",
+        "creator": "Helloheart",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Headpickleballracket.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "e5676c694eb2"
+    },
+    {
+      "published_at": "2026-11-06",
+      "kind": "news",
+      "source_language": "zh",
+      "title": "Yuen Long’s December social play spells out what a session includes",
+      "title_zh": "元朗12月联谊球局：先看清活动包含什么",
+      "summary": "Hong Kong’s Yuen Long District Sports Association advertises December pickleball sessions with self-arranged singles or doubles, self-officiating and games to 21. It explicitly says there is no coach, host or referee and prohibits teaching or training during the social session. Check its member system for schedules, fees and remaining places; this notice does not confirm availability.",
+      "summary_zh": "香港元朗区体育会的12月匹克球球局公告列明：自由配对进行单打或双打、自行裁决，每局先得21分者胜。公告明确表示没有教练、主持或裁判，并禁止在联谊球局中进行教学或训练。具体时段、费用及余位需查阅其会员系统；这份公告本身不代表仍有名额。",
+      "why": "A useful distinction when choosing a session: social play and coached practice offer different experiences.",
+      "why_zh": "选择活动时值得分清：联谊球局与有教练的练习课，提供的是不同体验。",
+      "category": "Community",
+      "source": "元朗區體育會 / Yuen Long District Sports Association",
+      "source_type": "official",
+      "url": "https://www.yldsal.org.hk/課程資訊/匹克球球局（2026年12月）",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Yuen_Long_Tai_Yuk_Road_in_September_2022.jpg",
+        "alt": "Tai Yuk Road in Yuen Long in September 2022; neighborhood context, not the December pickleball session",
+        "alt_zh": "2022年9月的元朗体育路；街区主题配图，非12月匹克球活动现场",
+        "creator": "姒姓賢寧",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yuen_Long_Tai_Yuk_Road_in_September_2022.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "afccffb8b5ca"
+    },
+    {
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "title": "Paddle cleaning: read the model instructions before copying a generic recipe",
+      "title_zh": "清洁球拍前，先核对具体型号的说明",
+      "summary": "Selkirk’s general care guide recommends water and a lint-free cloth and warns against household cleaners. Its separate SLK ERA Power and Infinigrit pages describe mild-detergent mixtures. The difference is a reason to check guidance for your exact paddle and surface, rather than assume every cleaning recipe applies. These are manufacturer instructions, not an independent performance test.",
+      "summary_zh": "Selkirk通用养护指南建议用水和无绒布，并提醒避免家用清洁剂；而SLK ERA Power及Infinigrit的独立页面则介绍了温和洗涤剂混合液。这种差异提醒我们，应核对具体球拍型号与表面材质的说明，不要默认所有清洁配方都通用。这里引用的是厂商说明，并非独立性能测试。",
+      "why": "A small care detail worth checking before applying a cleaner or cleaning block to a different paddle surface.",
+      "why_zh": "在不同拍面上使用清洁液或清洁块之前，值得先核对这个养护细节。",
+      "category": "Paddle knowledge",
+      "source": "Selkirk Sport · manufacturer care guidance",
+      "source_type": "brand",
+      "url": "https://labs.selkirk.com/pages/paddle-care-guide",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Pickleball_brown_dotted_paddle4.jpg",
+        "alt": "A brown patterned pickleball paddle; context photo, not a verified Selkirk model",
+        "alt_zh": "一支棕色点纹匹克球拍；主题配图，未核实为Selkirk型号",
+        "creator": "Valenzuela400",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_brown_dotted_paddle4.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "2c27d6c49297"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://athleta.gap.com/browse/product.do?pid=5882700020001",
+      "checked_at": "2026-12-05",
+      "notes": "Read original product details, fit and availability sections: semi-fitted, shelf bra/removable pads, built-in bike shorts/side stash pockets; checked page says out of stock. Undated evergreen design reference, no price or performance claim."
+    },
+    {
+      "url": "https://www.reddit.com/r/Pickleball/comments/1y4mnu1/elder_lady_left_bc_no_one_wanted_to_play_with_her/",
+      "checked_at": "2026-12-05",
+      "notes": "Opened publicly accessible Reddit original, read author u/phoenixunikorn and full opening post plus discussion. Attributed alleged queue bypass to author only; no independent corroboration. Search date and rendered relative age differ, so exact publication date left null and treated as evergreen discussion."
+    },
+    {
+      "url": "https://www.sandyspringsga.gov/pickleball-open-play-rules/",
+      "checked_at": "2026-12-05",
+      "notes": "Read official city rotation/etiquette page, updated Dec 13 2024: designated racks, one paddle each, all four off, next group in rack; local advanced and beginner systems differ. Supporting context only; not claimed to govern the Reddit location."
+    },
+    {
+      "url": "https://www.yldsal.org.hk/課程資訊/匹克球球局（2026年12月）/",
+      "checked_at": "2026-12-05",
+      "notes": "Read Chinese original dated November 6 2026: December social sessions, free pairing, no coach/host/referee, self-officiating, first to 21, no teaching/training. Registration via poster, counter or member system. No transaction/login or remaining-place check; do not assert availability, fees or exact sessions."
+    },
+    {
+      "url": "https://labs.selkirk.com/pages/paddle-care-guide",
+      "checked_at": "2026-12-05",
+      "notes": "Read original general care guide sections: water/lint-free cloth, avoid household cleaners, raw-carbon cleaning block, grip care, storage/no submersion. Compared with separately opened model-specific pages; did not repeat longevity or performance claims."
+    },
+    {
+      "url": "https://www.selkirk.com/blogs/selkirk-university/how-to-clean-your-slk-era-power-or-any-raw-carbon-pickleball-paddle",
+      "checked_at": "2026-12-05",
+      "notes": "Read SLK ERA Power original: describes mild detergent/water and microfiber cloth plus carbon cleaning blocks. Manufacturer advice differs from general guide; not generalized to other manufacturers or surfaces."
+    },
+    {
+      "url": "https://www.selkirk.com/blogs/selkirk-university/how-to-clean-a-pickleball-paddle-with-infinigrit",
+      "checked_at": "2026-12-05",
+      "notes": "Read Infinigrit original: describes water/mild-detergent spray and microfiber cloth; alcohol wipes also mentioned. Summary only notes different guidance, gives no universal cleaning formula or restored-spin claim."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Athleta_storefront_on_M_Street_in_Georgetown%2C_Washington%2C_DC.jpg",
+      "checked_at": "2026-12-05",
+      "notes": "Opened original Commons file page and read description, author and licensing. Own-work photo by Aashaa; CC BY-SA 4.0. New image assignment, checked against all historical photo source URLs. Remote original linked with bilingual context alt, photographer/source/license links and existing crop notice; photo and layout crop remain under CC BY-SA 4.0. Not the reported event or named product."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Headpickleballracket.jpg",
+      "checked_at": "2026-12-05",
+      "notes": "Opened original Commons file page and read description, author and licensing. Own-work photo by Helloheart; CC BY-SA 4.0. New image assignment, checked against all historical photo source URLs. Remote original linked with bilingual context alt, photographer/source/license links and existing crop notice; photo and layout crop remain under CC BY-SA 4.0. Not the reported event or named product."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_brown_dotted_paddle4.jpg",
+      "checked_at": "2026-12-05",
+      "notes": "Opened original Commons file page and read description, author and licensing. Own-work photo by Valenzuela400; CC BY-SA 4.0. New image assignment, checked against all historical photo source URLs. Remote original linked with bilingual context alt, photographer/source/license links and existing crop notice; photo and layout crop remain under CC BY-SA 4.0. Not the reported event or named product."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Yuen_Long_Tai_Yuk_Road_in_September_2022.jpg",
+      "checked_at": "2026-12-05",
+      "notes": "Opened original Commons file page and read description, author and licensing. Own-work photo by 姒姓賢寧; CC BY-SA 4.0. New image assignment, checked against all historical photo source URLs. Remote original linked with bilingual context alt, photographer/source/license links and existing crop notice; photo and layout crop remain under CC BY-SA 4.0. Not the reported event or named product."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-05",
+      "notes": "Read license deed: reuse/adaptation permitted with attribution, license link, change indication and share-alike. Photo credits retain this license; existing interface identifies resizing/cropping."
+    }
+  ]
+}
