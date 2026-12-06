@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-06-141607-15a302",
+  "date": "2026-12-06",
+  "created_at": "2026-12-06T14:16:07.936283+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your 19 reviews keep women’s style and useful equipment detail in view. Today’s mix adds a Chinese profile of retired doubles partners and one clearly attributed league perspective. Brand descriptions and personal experiences carry source labels so you can judge them in context.",
+  "feedback_note_zh": "19条有效反馈继续引导我们关注女性穿搭和实用装备细节。本期加入一篇退休女双搭档的中文报道，以及一则明确署名的联赛体验。品牌资料与个人经历均标注来源，方便结合语境阅读。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "lululemon’s tennis skirt makes the liner part of the outfit plan",
+      "title_zh": "lululemon 网球裙：搭配之外，也看内衬设计",
+      "summary": "lululemon lists a continuous drawcord, liner pockets and a 3.5-inch liner on its Lightweight High-Rise Tennis Skirt. The black version suggests a simple pickleball outfit: a colored top and a matching light layer. That pairing is Rally’s styling idea; the construction details come from the brand, without independent wear testing.",
+      "summary_zh": "lululemon 的 Lightweight High-Rise Tennis Skirt 产品页列有连续抽绳、内衬口袋和 3.5 英寸长的内衬短裤。黑色款可为匹克球穿搭提供一个思路：搭配彩色上衣，再加同色系薄外套。搭配建议来自 Rally；结构细节来自品牌资料，未经独立穿着测试。",
+      "why": "When trying a court skirt, check its liner length and pocket access as well as the outer silhouette. The page gives size-dependent skirt lengths.",
+      "why_zh": "试穿球裙时，除了外部廓形，也可留意内衬长度和取用口袋是否顺手。页面按尺码列出不同裙长。",
+      "category": "Style",
+      "source": "lululemon — product page",
+      "url": "https://shop.lululemon.com/p/lightweight-high-rise-tennis-skirt/hd4wmf9u2b?color=0001&locale=en_US",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lululemon_Athletica_Toronto_Eaton_Centre.jpg",
+        "alt": "Context: lululemon storefront at Toronto Eaton Centre, not the featured skirt",
+        "alt_zh": "主题配图：多伦多伊顿中心的 lululemon 门店，非文中裙款",
+        "creator": "Rowanlovescars",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_Toronto_Eaton_Centre.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "contextual": true
+      },
+      "id": "bce08588c7ed"
+    },
+    {
+      "title": "Two retired doubles partners describe a more demanding local circuit",
+      "title_zh": "两位退休女双搭档：比赛多了，夺冠也更难了",
+      "summary": "Sichuan Online profiles Yang Luhua, 51, and Li Wei, 61, retired Chongqing teammates who first competed together in September. Both had years of ball-sport experience. After winning the senior women’s doubles at the Sichuan Open finals, they told the reporter that more frequent events and stronger opponents were making titles harder to earn. This is their local experience.",
+      "summary_zh": "四川在线报道了重庆退休球友杨璐华（51岁）和李伟（61岁）。两人此前都有多年球类运动经历，今年9月首次搭档参赛。在四川省匹克球公开赛总决赛夺得女子双打常青组冠军后，她们告诉记者，赛事更密集、对手水平提高，夺冠也比以前更难。这是两位球友的本地参赛体验。",
+      "why": "Their story gives later-life competition a human face, while keeping a local account separate from claims about nationwide participation.",
+      "why_zh": "这段经历呈现了退休后继续参赛的具体人物，也把本地感受与全国参与趋势的判断区分开来。",
+      "category": "Community",
+      "source": "四川在线 — 记者昙昊 / Sichuan Online",
+      "url": "https://sichuan.scol.com.cn/ggxw/202612/83369245.html",
+      "published_at": "2026-12-05",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%C3%9Ct%C5%91k_%C3%A9s_labda.jpg",
+        "alt": "Context: pickleball paddles and balls in Hungary, not the Chongqing partners’ equipment",
+        "alt_zh": "主题配图：匈牙利的匹克球拍与球，并非重庆两位搭档的装备",
+        "creator": "Bananajoe42",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Ct%C5%91k_%C3%A9s_labda.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "contextual": true
+      },
+      "id": "d0bdd520af8f"
+    },
+    {
+      "title": "Forum perspective: a league rating cannot describe every playing pattern",
+      "title_zh": "球友视角：联赛等级无法概括所有打法",
+      "summary": "On r/Pickleball, u/LifeBirdbyBird describes being surprised by unconventional shots in a women’s 2.5–3.2 league despite identifying as a 3.0 player. The post also recounts confusion over middle-ball coverage and a partner’s call for a lob, while praising opponents’ sportsmanship. It is one player’s unverified account, not evidence about women’s leagues generally.",
+      "summary_zh": "在 Reddit 的 r/Pickleball，u/LifeBirdbyBird 自称为3.0级球员，却在女子2.5–3.2级联赛中被不常见的击球方式打乱节奏。帖子还谈到中路球分工和搭档要求挑高球时的沟通困惑，同时肯定对手的体育精神。这是一位球友未经独立核实的经历，不代表女子联赛的普遍情况。",
+      "why": "A useful conversation starter before league play: discuss what each partner expects on middle balls and how to communicate during points.",
+      "why_zh": "可把它当作联赛前的沟通话题：双方怎样判断中路球归属，又希望在回合中如何提醒彼此。",
+      "category": "Trends",
+      "source": "Reddit r/Pickleball — u/LifeBirdbyBird",
+      "url": "https://www.reddit.com/r/Pickleball/comments/1x0setm/struggling_in_a_womens_league_2532",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "forum",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Outdoor_blue_pickleball_court_brown_nets3.jpg",
+        "alt": "Context: blue pickleball court and net in the Philippines, not the described women’s league",
+        "alt_zh": "主题配图：菲律宾的蓝色匹克球场与球网，非帖子所述女子联赛",
+        "creator": "Valenzuela400",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Outdoor_blue_pickleball_court_brown_nets3.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "contextual": true
+      },
+      "id": "ccd0bf0e6cc4"
+    },
+    {
+      "title": "The scale gives one paddle number; swinging and twisting give two more",
+      "title_zh": "球拍重量之外，还要分清挥重与扭重",
+      "summary": "Selkirk’s lab explainer separates static weight, measured on a scale, from swing weight, resistance to swinging, and twist weight, resistance to twisting on off-center hits. Its engineers use motion-based tests for the latter two. The useful takeaway is to compare all three concepts instead of treating a weight in ounces as the complete description. This is a manufacturer’s explanation.",
+      "summary_zh": "Selkirk 的实验室文章把秤上测得的静态重量、挥动时的阻力（挥重）以及偏心击球时抵抗扭转的能力（扭重）区分开来，后两项由工程师通过运动测试测量。实用启发是同时理解这三个概念，而不是把盎司数当作球拍的完整描述。本文依据厂商的解释。",
+      "why": "Use the terminology to ask clearer questions when comparing paddles; this article does not independently rank products or establish an ideal number for you.",
+      "why_zh": "比较球拍时，这些术语能帮助你提出更具体的问题；这篇文章不提供独立产品排名，也不能确定适合你的理想数值。",
+      "category": "Paddle knowledge",
+      "source": "Selkirk Sport — Brynn Grissom",
+      "url": "https://www.selkirk.com/blogs/paddles-and-product-education/inside-the-selkirk-lab-how-measuring-swing-weight-and-twist-weight-help-pickleball-paddle-performance",
+      "published_at": "2026-08-01",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Kitchenscale.jpg",
+        "alt": "Context: electronic kitchen scale; it illustrates static weighing, not a swing-weight test",
+        "alt_zh": "主题配图：电子厨房秤，用于说明静态称重，并非挥重测试仪器",
+        "creator": "Sarcyn — Kitchenscale.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kitchenscale.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "contextual": true
+      },
+      "id": "f08e5a6f338a"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_Toronto_Eaton_Centre.jpg",
+      "checked_at": "2026-12-06",
+      "notes": "Opened original Commons file description and checked subject, own-work provenance, photographer and selected CC BY-SA 4.0 license; original file URL checked with Commons imageinfo. Context image, not reported people/event/product. Layout resizes/crops; photo remains under linked license."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%9Ct%C5%91k_%C3%A9s_labda.jpg",
+      "checked_at": "2026-12-06",
+      "notes": "Opened original Commons file description and checked subject, own-work provenance, photographer and selected CC BY-SA 4.0 license; original file URL checked with Commons imageinfo. Context image, not reported people/event/product. Layout resizes/crops; photo remains under linked license."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Outdoor_blue_pickleball_court_brown_nets3.jpg",
+      "checked_at": "2026-12-06",
+      "notes": "Opened original Commons file description and checked subject, own-work provenance, photographer and selected CC BY-SA 4.0 license; original file URL checked with Commons imageinfo. Context image, not reported people/event/product. Layout resizes/crops; photo remains under linked license."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kitchenscale.jpg",
+      "checked_at": "2026-12-06",
+      "notes": "Opened original Commons file description and checked subject, own-work provenance, photographer and selected CC BY-SA 3.0 license; original file URL checked with Commons imageinfo. Context image, not reported people/event/product. Layout resizes/crops; photo remains under linked license."
+    },
+    {
+      "url": "https://shop.lululemon.com/p/lightweight-high-rise-tennis-skirt/hd4wmf9u2b?color=0001&locale=en_US",
+      "checked_at": "2026-12-06",
+      "notes": "Read original US product page Details/Fit/Product Features: high rise, continuous drawcord, drop-in liner pockets, 3.5-inch liner, variable front skirt lengths by size; selected black color. No verified publication date. Styling suggestion explicitly Rally’s; omitted prices, stock and performance promises."
+    },
+    {
+      "url": "https://sichuan.scol.com.cn/ggxw/202612/83369245.html",
+      "checked_at": "2026-12-06",
+      "notes": "Read original article HTML directly (web reader returned an error), including reporter byline, visible timestamp 2026-12-05 20:45:40 and datePublished +08:00. Verified names, ages (Yang 51, Li 61), retired Chongqing teammates, prior ball-sport experience, September first pairing, senior women’s doubles title and their quoted observations. Omitted uncorroborated national participation counts; local experience only."
+    },
+    {
+      "url": "https://www.reddit.com/r/Pickleball/comments/1x0setm/struggling_in_a_womens_league_2532/",
+      "checked_at": "2026-12-06",
+      "notes": "Opened and read original public post and displayed discussion; identifiable author u/LifeBirdbyBird; self-described 3.0 in women’s 2.5–3.2 league, unusual shots, middle-ball/lob communication and praise for sportsmanship. No login used. Rendered age says 1d while search indexing dates differ, so exact date unverified: null/evergreen. Do not treat ratings, events or replies as independently established coaching facts."
+    },
+    {
+      "url": "https://www.selkirk.com/blogs/paddles-and-product-education/inside-the-selkirk-lab-how-measuring-swing-weight-and-twist-weight-help-pickleball-paddle-performance",
+      "checked_at": "2026-12-06",
+      "notes": "Opened original brand article; byline Brynn Grissom, visible August 01 2026. Read static-weight, swing-weight and twist-weight explanations and engineering measurement descriptions. Used as evergreen educational terminology, not a product test; omitted universal performance promises and numerical targets."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_at": "2026-12-06",
+      "notes": "Read license deed: commercial sharing/adaptation allowed subject to attribution, license link, change notices and ShareAlike. Four unique image sources selected; bilingual alt, context label and layout crop notice supplied; selected license retained."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-06",
+      "notes": "Read license deed: commercial sharing/adaptation allowed subject to attribution, license link, change notices and ShareAlike. Four unique image sources selected; bilingual alt, context label and layout crop notice supplied; selected license retained."
+    }
+  ]
+}
