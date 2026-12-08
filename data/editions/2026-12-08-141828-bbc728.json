@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-08-141828-bbc728",
+  "date": "2026-12-08",
+  "created_at": "2026-12-08T14:18:28.912374+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your requests for specific style details and meaningful industry coverage guide this edit: relaxed activewear proportions, a larger TV window for China’s finals, women-led community building and paddle testing background. Brand and organizer accounts are labeled; each story has a different credited context photo.",
+  "feedback_note_zh": "本期延续大家对具体穿搭细节与重要行业进展的关注：宽松运动服的比例、中国总决赛增加的电视直播时段、女性创办的社群，以及球拍测试背景知识。品牌与主办方自述均明确标注，每篇配有不同且注明来源的背景照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "FP Movement’s running shorts offer a relaxed alternative for a court outfit",
+      "title_zh": "FP Movement 跑步短裤：球场穿搭也可以走宽松路线",
+      "summary": "FP Movement’s Way Home Run Shorts combine a wide smocked high waist, relaxed legs and curved, split hems. The brand lists built-in briefs and a back key pocket. Rally’s styling idea: balance that loose shape with a simple fitted tank you already own. This is a running garment used as design inspiration; a key pocket does not establish that it can hold a pickleball.",
+      "summary_zh": "FP Movement 的 Way Home Run Shorts 采用宽幅褶皱松紧高腰、宽松裤腿和弧形开衩裤脚。品牌页面列有内置三角内衬及后侧钥匙袋。Rally 的搭配想法是，用已有的简洁修身背心平衡宽松轮廓。这是以跑步服装为灵感的设计观察；钥匙袋并不意味着能装下匹克球。",
+      "why": "A way to borrow an activewear brand’s proportions without rebuilding your wardrobe. Check coverage and pocket needs when trying a similar shape.",
+      "why_zh": "借鉴运动品牌的轮廓比例，无须重买整套衣橱。试穿类似款时，可留意包覆程度及口袋是否符合自己的需要。",
+      "category": "Style",
+      "source": "FP Movement / Free People",
+      "url": "https://www.freepeople.com/fpmovement/shop/the-way-home-run-shorts",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Free_People_Store_Covent_Garden_2022-01-27.jpg/1280px-Free_People_Store_Covent_Garden_2022-01-27.jpg",
+        "alt": "Context photo: Free People’s Covent Garden storefront in London; not the shorts described.",
+        "alt_zh": "背景照片：伦敦考文特花园的 Free People 门店，并非文中短裤。",
+        "creator": "Roy Katzenberg · Free People Store Covent Garden 2022-01-27",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Free_People_Store_Covent_Garden_2022-01-27.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "contextual": true
+      },
+      "id": "ee9dd4b852e9"
+    },
+    {
+      "title": "China’s tour finals give women’s and men’s doubles a longer television window",
+      "title_zh": "中国巡回赛总决赛：女双与男双决赛获得更长电视直播时段",
+      "summary": "Jingbao Sports reports that CCTV5+ carried 90 minutes of the women’s and men’s doubles finals at the China Pickleball Circuit finale in Yanqing, more than twice the 2025 finals’ duration. The event ended December 6 with 763 athletes and 32 city-challenge teams. The coverage also reached Guizhou cable TV and online platforms. These are distribution and event figures; the report gives no audience total.",
+      "summary_zh": "据京报体育报道，延庆举行的中国匹克球巡回赛总决赛中，CCTV5+ 对女双与男双决赛直播90分钟，时长较2025年总决赛翻了一倍多。赛事12月6日收官，共有763名运动员及32支城市挑战赛队伍参加。报道还提到贵州有线电视及网络平台的转播。这些是赛事规模与播出渠道信息，文中未给出观众总数。",
+      "why": "The useful development is more broadcast space for the sport, including women’s doubles. Broadcast minutes alone cannot show how many people watched.",
+      "why_zh": "值得关注的是匹克球获得更多播出空间，其中包括女双；直播分钟数本身不能说明实际收视人数。",
+      "category": "News",
+      "source": "京报体育 / 北京日报客户端",
+      "url": "https://news.bjd.com.cn/2026/12/07/12058054.shtml",
+      "published_at": "2026-12-07",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/TVCamera-Sideline.jpg/1280px-TVCamera-Sideline.jpg",
+        "alt": "Context photo: a sideline television camera at a 2007 US college football game, not the Yanqing broadcast.",
+        "alt_zh": "背景照片：2007年美国大学橄榄球赛场边的电视摄像机，并非延庆赛事直播设备。",
+        "creator": "J. Glover, Atlanta, Georgia · TVCamera-Sideline",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TVCamera-Sideline.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "contextual": true
+      },
+      "id": "7cf2d091db71"
+    },
+    {
+      "title": "Game ChangeHER connects women’s play with leadership and senior pro visibility",
+      "title_zh": "Game ChangeHER：把女性打球、领导力交流与资深职业选手联系起来",
+      "summary": "Angela Farmer and senior pro Lee Whitwell co-founded Game ChangeHER to create inclusive pickleball spaces, with particular attention to women over 40 and senior women pros. Its own mission pairs events and clinics with leadership networking, women-led brands and visibility for senior female athletes. Although women are central to that mission, the company says everyone is welcome. This is an organizer profile, not an independently measured impact report.",
+      "summary_zh": "Angela Farmer 与资深职业选手 Lee Whitwell 共同创立 Game ChangeHER，旨在提供包容的匹克球空间，尤其关注40岁以上女性及资深女性职业选手。其自述使命把活动、训练营与领导力交流、女性创办品牌及资深女选手的曝光机会相连。虽然以女性为核心，公司表示欢迎所有人。这是依据主办方介绍撰写的组织画像，并非独立的成效评估。",
+      "why": "An exploratory look at a community model that treats women as players, leaders and business owners. Check each event’s audience, format and cost before booking.",
+      "why_zh": "本期探索一种把女性同时视为球员、领导者与创业者的社群模式。报名具体活动前，可核对适合人群、形式及费用。",
+      "category": "Community",
+      "source": "Game ChangeHER Events",
+      "url": "https://www.gamechangeherevents.com/about",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pickleball_court_at_Salinas_Park.jpg/1280px-Pickleball_court_at_Salinas_Park.jpg",
+        "alt": "Context photo: an empty pickleball court at Salinas Park, Florida; not a Game ChangeHER venue or event.",
+        "alt_zh": "背景照片：佛罗里达州 Salinas Park 的空匹克球场，并非 Game ChangeHER 场地或活动。",
+        "creator": "The Bushranger · Pickleball court at Salinas Park",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_court_at_Salinas_Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "d38039e25376"
+    },
+    {
+      "title": "PBCoR explains paddle rebound; approval also depends on ongoing compliance",
+      "title_zh": "PBCoR 看球拍反弹表现；认证还要求持续符合标准",
+      "summary": "USA Pickleball’s 2024 PBCoR explainer describes a ratio of rebound speed to incoming speed used to quantify paddle power. Its equipment FAQ adds that certified production paddles must match the approved specifications and comply throughout their lifecycle; market samples are inspected. Read this as testing background, not a new rule announcement. For a particular paddle, check the current approved-equipment database and your event’s requirements.",
+      "summary_zh": "USA Pickleball 的2024年 PBCoR 说明以反弹速度与入射速度之比解释这项量化球拍力量表现的测试。其装备问答还指出，量产球拍须与认证规格一致，并在整个使用周期持续合规；协会会抽查市场样品。这是测试背景知识，并非新规则公告。具体球拍能否参赛，应查当前认证装备数据库及赛事要求。",
+      "why": "A useful distinction when reading power claims: a lab measure describes one property, while certification also requires continuing conformity.",
+      "why_zh": "阅读力量宣传时可区分两件事：实验室指标描述一种特性，认证还要求产品持续符合规定。",
+      "category": "Paddle knowledge",
+      "source": "USA Pickleball",
+      "url": "https://usapickleball.org/usap-news/equipment-news/advanced-equipment-testing-with-new-coefficient-of-restitution-pbcor-launching-in-q4-2024",
+      "published_at": "2024-08-22",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pickleball_one_paddle3.jpg/1280px-Pickleball_one_paddle3.jpg",
+        "alt": "Context photo: a pickleball paddle, photographed in January 2025; not a PBCoR test or evidence of this model’s certification.",
+        "alt_zh": "背景照片：2025年1月拍摄的匹克球拍，并非 PBCoR 测试，也不能证明该型号认证状态。",
+        "creator": "Valenzuela400 · Pickleball one paddle3",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "ab1c203c17bb"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.freepeople.com/fpmovement/shop/the-way-home-run-shorts/",
+      "checked_at": "2026-12-08",
+      "notes": "Read original product page Details, Fit and highlights: style 55752372; smocked high waist, relaxed lower shape, curved/split hem, back key pocket, built-in briefs. No publication date shown. Evergreen brand design perspective. Styling suggestion is Rally interpretation; no price/stock, performance or ball-capacity claims."
+    },
+    {
+      "url": "https://news.bjd.com.cn/2026/12/07/12058054.shtml",
+      "checked_at": "2026-12-08",
+      "notes": "Read full Chinese original; visible publication 2026-12-07 15:17, source 京报体育. December 6 completion; 763 athletes, 32 teams; CCTV5+ 90 minutes women’s/men’s doubles, over twice 2025; Guizhou cable and online platforms. No audience total supplied. Focus is broadcast distribution rather than match recap; not previously covered event."
+    },
+    {
+      "url": "https://www.gamechangeherevents.com/about",
+      "checked_at": "2026-12-08",
+      "notes": "Read original about page, including full public HTML via urllib when web reader excerpt was incomplete. Founders Angela Farmer and Lee Whitwell; emphasis women over 40, senior women pros, mission includes events, clinics, leadership networking, women-led brands, athlete visibility; explicitly all welcome. Undated organizer self-description; no measured outcomes or active-event availability inferred."
+    },
+    {
+      "url": "https://usapickleball.org/usap-news/equipment-news/advanced-equipment-testing-with-new-coefficient-of-restitution-pbcor-launching-in-q4-2024/",
+      "checked_at": "2026-12-08",
+      "notes": "Read original dated August 22, 2024. Defines PBCoR as rebound/incident speed to quantify paddle power; labeled evergreen historical explanation. No current numerical limit or model approval asserted."
+    },
+    {
+      "url": "https://equipment.usapickleball.org/equipment-submission-faq/",
+      "checked_at": "2026-12-08",
+      "notes": "Read official FAQ sections on market compliance, lifecycle compliance and current equipment database. Manufacturers must keep production to approved specs; USAP inspects market samples. No new decertification or current model eligibility inferred."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Free_People_Store_Covent_Garden_2022-01-27.jpg",
+      "checked_at": "2026-12-08",
+      "notes": "Read Commons original file description/history and imageinfo metadata; verified depicted subject, photographer and CC BY 2.0 reuse license. Context photo: Free People’s Covent Garden storefront in London; not the shorts described. Individually assigned unused image; bilingual context alt and source/license credit supplied. Layout may crop/resize; license retained."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TVCamera-Sideline.jpg",
+      "checked_at": "2026-12-08",
+      "notes": "Read Commons original file description/history and imageinfo metadata; verified depicted subject, photographer and CC BY-SA 3.0 reuse license. Context photo: a sideline television camera at a 2007 US college football game, not the Yanqing broadcast. Individually assigned unused image; bilingual context alt and source/license credit supplied. Layout may crop/resize; license retained."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_court_at_Salinas_Park.jpg",
+      "checked_at": "2026-12-08",
+      "notes": "Read Commons original file description/history and imageinfo metadata; verified depicted subject, photographer and CC BY-SA 4.0 reuse license. Context photo: an empty pickleball court at Salinas Park, Florida; not a Game ChangeHER venue or event. Individually assigned unused image; bilingual context alt and source/license credit supplied. Layout may crop/resize; license retained."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
+      "checked_at": "2026-12-08",
+      "notes": "Read Commons original file description/history and imageinfo metadata; verified depicted subject, photographer and CC BY-SA 4.0 reuse license. Context photo: a pickleball paddle, photographed in January 2025; not a PBCoR test or evidence of this model’s certification. Individually assigned unused image; bilingual context alt and source/license credit supplied. Layout may crop/resize; license retained."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_at": "2026-12-08",
+      "notes": "Read Creative Commons deed: redistribution and adaptation permitted with attribution, license link and change indication; ShareAlike applies where specified."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-08",
+      "notes": "Read Creative Commons deed: redistribution and adaptation permitted with attribution, license link and change indication; ShareAlike applies where specified."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "checked_at": "2026-12-08",
+      "notes": "Read Creative Commons deed: redistribution and adaptation permitted with attribution, license link and change indication; ShareAlike applies where specified."
+    }
+  ]
+}
