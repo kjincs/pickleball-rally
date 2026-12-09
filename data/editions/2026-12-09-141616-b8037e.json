@@ -1,0 +1,173 @@
+{
+  "id": "2026-12-09-141616-b8037e",
+  "date": "2026-12-09",
+  "created_at": "2026-12-09T14:16:16.527487+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your interest in concrete style details and meaningful developments shapes this edit: hidden skort storage, public sports investment, a club with an explicit welcome, and paddle-grip fit. Brand and organizer perspectives are labeled. Each story has its own credited context photo.",
+  "feedback_note_zh": "本期延续大家对具体穿搭细节与重要进展的关注：裙裤隐藏收纳、公共运动设施投入、欢迎对象明确的社群，以及球拍握把适配。品牌与主办方观点均已标注，每篇配有不同且注明来源的背景照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Girlfriend Collective’s skort pairs a simple silhouette with hidden storage",
+      "title_zh": "Girlfriend Collective 裙裤：简洁轮廓之下藏着收纳细节",
+      "summary": "Girlfriend Collective’s Sport Skort has a high waist, side slits and built-in compressive shorts. The brand lists two mesh pockets on the inner shorts, a small back pocket and sizes XXS–6XL. Rally’s styling idea: pair its clean shape with an existing contrasting tank, letting texture do more than extra trim. This is a brand design profile; the page does not establish pickleball capacity for the pockets.",
+      "summary_zh": "Girlfriend Collective 的 Sport Skort 采用高腰、侧开衩及内置压缩短裤。品牌列出内衬短裤两侧网眼口袋、后侧小口袋，以及 XXS 至 6XL 尺码。Rally 的搭配想法是，用已有的对比色背心呼应简洁轮廓，让面料质感代替更多装饰。这是品牌设计观察；页面没有证明口袋能装下匹克球。",
+      "why": "A practical style reference for a clean court outfit. Compare the size chart and inner-short length, and test the pockets with what you carry.",
+      "why_zh": "为简洁球场穿搭提供一个具体参考。可核对尺码表与内衬裤长，并用自己的随身物品试试口袋。",
+      "category": "Style",
+      "source": "Girlfriend Collective",
+      "url": "https://girlfriend.com/collections/redeemable/products/terrace-sport-skort",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/MoistureTransferringFabric.jpg/1280px-MoistureTransferringFabric.jpg",
+        "alt": "Context photo: the reverse of a moisture-transferring garment, showing fabric structure; not Girlfriend Collective’s skort.",
+        "alt_zh": "背景照片：一件导湿服装的反面面料结构，并非 Girlfriend Collective 裙裤。",
+        "creator": "Thermos · MoistureTransferringFabric",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MoistureTransferringFabric.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "contextual": true
+      },
+      "id": "8b360fe1a23b"
+    },
+    {
+      "title": "Taiwan’s expanded sports-facility plan includes pickleball and gender-friendly spaces",
+      "title_zh": "台湾扩大全民运动设施计划：纳入匹克球与性别友善空间",
+      "summary": "CNA reports that Taiwan’s cabinet approved an expanded sports-facility plan on November 26, extending it to 2029 with NT$28.367 billion in total funding. Pickleball is among the facilities covered. The report also describes requirements for gender-friendly venues, operating plans, community clubs and regular classes. The funding covers the wider sports program; it is not a pickleball-only allocation or a count of new courts.",
+      "summary_zh": "中央社报道，台湾行政院11月26日通过扩大的运动设施计划，执行期延至2029年，总经费为新台币283.67亿元，建设项目包括匹克球场地。报道还提到性别友善场馆、经营方案、社区运动俱乐部及常态课程等要求。这笔经费属于整体运动计划，并非匹克球专项拨款，也不代表新增球场数量。",
+      "why": "The useful signal is the link between construction and ongoing access. Follow local project and program announcements for actual places to play.",
+      "why_zh": "值得关注的是把硬件建设与持续使用联系起来。实际去哪里打球，仍需跟进地方项目与课程公告。",
+      "category": "News",
+      "source": "中央社 CNA / 谢怡璇",
+      "url": "https://www.cna.com.tw/news/aipl/202611260107.aspx",
+      "published_at": "2026-11-26",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Taipei_Wenshan_Sports_Center.jpg/1280px-Taipei_Wenshan_Sports_Center.jpg",
+        "alt": "Context photo: Taipei Wenshan Sports Center in March 2022; not a newly funded project or a pictured pickleball court.",
+        "alt_zh": "背景照片：2022年3月的台北文山运动中心，并非本次新增拨款项目，也未展示匹克球场。",
+        "creator": "玄 史生 / f999999_key · Taipei Wenshan Sports Center",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Wenshan_Sports_Center.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "f5a912f8b6cf"
+    },
+    {
+      "title": "Toronto’s Queer Pickleball Club began with a clear invitation and free park sessions",
+      "title_zh": "多伦多 Queer Pickleball Club：从明确的邀请与免费公园球局开始",
+      "summary": "Founder Melanie Hider says she started Queer Pickleball Club in May 2023 after discovering the game at McCormick’s drop-ins. The club began with free Monday evenings in Trinity Bellwoods for queer women, trans and non-binary people, then adapted its format to community feedback. Its own account describes working with the City of Toronto on a drop-in program. This is an organizer profile, not a current timetable or independent impact study.",
+      "summary_zh": "创始人 Melanie Hider 自述，在 McCormick 的开放球局接触匹克球后，于2023年5月创办 Queer Pickleball Club。社群最初在 Trinity Bellwoods 举行免费周一晚球局，面向酷儿女性、跨性别及非二元性别人群，随后根据社群反馈调整形式。其介绍还提到与多伦多市合作开展开放球局。这是主办方自述的组织画像，并非当前课表或独立成效评估。",
+      "why": "Today’s exploratory subject: an explicit welcome can shape a club’s format and partnerships. Check current session details and eligibility before visiting.",
+      "why_zh": "本期探索：明确欢迎哪些人，可以影响社群的活动形式与合作方式。到访前应核对现行场次与参加条件。",
+      "category": "Community",
+      "source": "Queer Pickleball Club / Melanie Hider",
+      "url": "https://queerpickleballclub.ca/team",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Trinity_Bellwoods_Park_2022.jpg/1280px-Trinity_Bellwoods_Park_2022.jpg",
+        "alt": "Context photo: Trinity Bellwoods Park in 2022, before the club’s founding; not a club session.",
+        "alt_zh": "背景照片：2022年的 Trinity Bellwoods 公园，拍摄时社群尚未成立，并非社群球局。",
+        "creator": "Canmenwalker · Trinity Bellwoods Park 2022",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trinity_Bellwoods_Park_2022.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "contextual": true
+      },
+      "id": "8f0b22c77ad8"
+    },
+    {
+      "title": "Grip sizing: use the measurement as a starting point, then try the paddle",
+      "title_zh": "握把尺寸：先量作参考，再实际试打",
+      "summary": "Selkirk’s guide separates grip circumference from surface texture. It describes measuring from a palm crease to the ring-finger tip, calls height-based sizing less accurate, and emphasizes trying paddles in play. An overgrip increases circumference, so adding one also changes fit. Read this as a manufacturer’s fitting approach, not a guaranteed match for every hand or evidence that a grip prevents injury.",
+      "summary_zh": "Selkirk 的指南把握把周长与表面触感分开讨论，介绍从手掌横纹量至无名指尖的方法，指出按身高选尺寸较不准确，并强调实际试打。加缠手胶会增大周长，因此也会改变握持尺寸。这是厂商提供的适配方法，不能保证适合每一只手，也不能证明某种握把可预防伤病。",
+      "why": "When comparing otherwise similar paddles, record the grip circumference and any extra wrap. Court feel is part of the comparison, beyond the catalog number.",
+      "why_zh": "比较其他条件相近的球拍时，可记录握把周长及额外手胶层数；实际握持感也是比较的一部分，不能只看目录数字。",
+      "category": "Paddle knowledge",
+      "source": "Selkirk Sport / Jaclyn Brandt",
+      "url": "https://www.selkirk.com/blogs/pickleball-education/how-do-i-know-my-pickleball-grip-size",
+      "published_at": "2023-08-07",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/US_Ruler.JPG/1280px-US_Ruler.JPG",
+        "alt": "Context photo: a ruler marked in inches and centimeters; not a demonstration of the hand-measurement method.",
+        "alt_zh": "背景照片：标有英寸与厘米的直尺，并非手掌测量方法示范。",
+        "creator": "Thespaceface · US Ruler",
+        "source_url": "https://commons.wikimedia.org/wiki/File:US_Ruler.JPG",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "4883845276e3"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://girlfriend.com/collections/redeemable/products/terrace-sport-skort",
+      "checked_at": "2026-12-09",
+      "notes": "Read original product description, fabric, fit and sizing chart: high rise, side slits, compressive liner, two mesh liner pockets, small back pocket, XXS–6XL. No publication date. Evergreen brand account; no price, availability, independent performance, or pickleball pocket-capacity claims. Styling is Rally interpretation."
+    },
+    {
+      "url": "https://www.cna.com.tw/news/aipl/202611260107.aspx",
+      "checked_at": "2026-12-09",
+      "notes": "Read full Chinese CNA original by 谢怡璇. Visible publication November 26 2026 12:35; update 16:59. Cabinet plan through ROC118/2029, NT$283.67亿元 across all sports; includes pickleball, gender-friendly design, operation strategies, clubs/classes. No pickleball-specific budget or new-court count inferred. Distinct policy not previously covered."
+    },
+    {
+      "url": "https://queerpickleballclub.ca/team/",
+      "checked_at": "2026-12-09",
+      "notes": "Read original team page: Melanie Hider, May 2023 founding; McCormick drop-ins; initial free Monday sessions in Trinity Bellwoods; queer women, trans and non-binary audience; community-feedback adaptation and City of Toronto collaboration. Undated organizer self-description; no current schedule or exclusive citywide status claimed."
+    },
+    {
+      "url": "https://www.selkirk.com/blogs/pickleball-education/how-do-i-know-my-pickleball-grip-size",
+      "checked_at": "2026-12-09",
+      "notes": "Read original article by Jaclyn Brandt, August 7 2023, including circumference/texture, ruler method, less-accurate height chart, overgrip enlargement and actual play trials. Evergreen manufacturer fitting perspective; no injury prevention, universal numeric sizing, spin/power benefit or current rules claim reproduced."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:MoistureTransferringFabric.jpg",
+      "checked_at": "2026-12-09",
+      "notes": "Read original Commons description, licensing and file history; verified photographer, depicted subject and reuse terms (CC BY-SA 3.0). Context photo: the reverse of a moisture-transferring garment, showing fabric structure; not Girlfriend Collective’s skort. Individually assigned image absent from earlier edition metadata. Bilingual alt, title/creator, source and license supplied; layout labels resizing/cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Taipei_Wenshan_Sports_Center.jpg",
+      "checked_at": "2026-12-09",
+      "notes": "Read original Commons description, licensing and file history; verified photographer, depicted subject and reuse terms (CC0 1.0). Context photo: Taipei Wenshan Sports Center in March 2022; not a newly funded project or a pictured pickleball court. Individually assigned image absent from earlier edition metadata. Bilingual alt, title/creator, source and license supplied; layout labels resizing/cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Trinity_Bellwoods_Park_2022.jpg",
+      "checked_at": "2026-12-09",
+      "notes": "Read original Commons description, licensing and file history; verified photographer, depicted subject and reuse terms (CC BY 4.0). Context photo: Trinity Bellwoods Park in 2022, before the club’s founding; not a club session. Individually assigned image absent from earlier edition metadata. Bilingual alt, title/creator, source and license supplied; layout labels resizing/cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:US_Ruler.JPG",
+      "checked_at": "2026-12-09",
+      "notes": "Read original Commons description, licensing and file history; verified photographer, depicted subject and reuse terms (CC0 1.0). Context photo: a ruler marked in inches and centimeters; not a demonstration of the hand-measurement method. Individually assigned image absent from earlier edition metadata. Bilingual alt, title/creator, source and license supplied; layout labels resizing/cropping."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_at": "2026-12-09",
+      "notes": "Read Creative Commons deed. Reuse and adaptation permitted; attribution/license/change indication and ShareAlike observed where required; CC0 permits reuse without conditions."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked_at": "2026-12-09",
+      "notes": "Read Creative Commons deed. Reuse and adaptation permitted; attribution/license/change indication and ShareAlike observed where required; CC0 permits reuse without conditions."
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-09",
+      "notes": "Read Creative Commons deed. Reuse and adaptation permitted; attribution/license/change indication and ShareAlike observed where required; CC0 permits reuse without conditions."
+    }
+  ]
+}
