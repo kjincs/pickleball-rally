@@ -4,8 +4,8 @@
   "created_at": "2026-12-10T14:24:39.080819+00:00",
   "seed": false,
   "research_method": "codex",
-  "feedback_note": "Your interest in useful style details and women’s communities continues here: winter outfit proportions, the work behind a league, a Chinese school’s weekly teaching model, and paddle-shape comparisons. Organizer and brand accounts are labeled; each story has its own credited context photo.",
-  "feedback_note_zh": "本期延续大家对实用穿搭细节和女性社群的关注：冬日叠穿比例、女子联赛幕后分工、中文报道中的学校常态课程，以及球拍拍形比较。主办方与品牌观点均有标注，每篇配有不同且注明来源的背景照片。",
+  "feedback_note": "Your interest in useful style details and women’s communities continues here: winter outfit proportions, the work behind a league, a Chinese school’s weekly teaching model, and paddle-shape comparisons. Organizer and brand accounts are labeled; each story has its own credited context photo. Picture correction (Dec 10): a reused paddle photo was replaced; story text is unchanged.",
+  "feedback_note_zh": "本期延续大家对实用穿搭细节和女性社群的关注：冬日叠穿比例、女子联赛幕后分工、中文报道中的学校常态课程，以及球拍拍形比较。主办方与品牌观点均有标注，每篇配有不同且注明来源的背景照片。 配图更正（12月10日）：已替换误用的重复球拍照片，故事文字未改。",
   "review_count": 19,
   "stories": [
     {
@@ -101,11 +101,11 @@
       "source_language": "en",
       "source_type": "brand",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pickleball_one_paddle3.jpg",
-        "alt": "Context photo: a single pickleball paddle photographed in January 2025; not an ERA Power model comparison.",
-        "alt_zh": "背景照片：2025年1月拍摄的一支匹克球拍，并非 ERA Power 型号对比图。",
-        "creator": "Valenzuela400 · Pickleball one paddle3",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ProKennex_Ovation_Flight_2022.png",
+        "alt": "Context photo: a ProKennex Ovation Flight 2022 paddle photographed in February 2023, showing an oval face; not either Selkirk shape discussed.",
+        "alt_zh": "背景照片：2023年2月拍摄的 ProKennex Ovation Flight 2022 球拍，展示椭圆拍面，并非文中讨论的两种 Selkirk 拍形。",
+        "creator": "Peterwchen · ProKennex Ovation Flight 2022; rotation by SteinsplitterBot",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ProKennex_Ovation_Flight_2022.png",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "contextual": true
@@ -157,12 +157,17 @@
     {
       "url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
       "checked_at": "2026-12-10",
-      "notes": "Read original Commons description, author, licensing and file history. Context photo: a single pickleball paddle photographed in January 2025; not an ERA Power model comparison. Reuse verified: CC BY-SA 4.0. Distinct photo not used in previous editions; creator/source/license and bilingual alt supplied. Layout indicates resizing/cropping; original prior crop credited for The Villages. School original read via public HTML after web-reader error."
+      "notes": "Correction December 10: initial selection reused the Dec 8 image at a different resolution; replaced with ProKennex Ovation Flight 2022 photo. Initial claim of image uniqueness was incorrect. Earlier edition remains unchanged."
     },
     {
       "url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "checked_at": "2026-12-10",
       "notes": "Read CC BY-SA 4.0 deed: reuse/adaptation permitted with attribution, source/license links, changes indicated and ShareAlike. Three images remain linked to originals; layout resizing/cropping disclosed under same license."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ProKennex_Ovation_Flight_2022.png",
+      "checked_at": "2026-12-10",
+      "notes": "Read original Commons summary, photographer and license/file history. Peterwchen own photo, February 5 2023; CC BY-SA 4.0. ProKennex Ovation Flight 2022 belonging to Sharon Chen; bot rotation retained in attribution. Oval face context only, not Selkirk ERA Power. Bilingual alt explicitly distinguishes model; source/license and crop disclosure supplied. Canonical source filename absent from every previous edition."
     }
   ]
 }
