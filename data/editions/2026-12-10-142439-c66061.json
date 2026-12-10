@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-10-142439-c66061",
+  "date": "2026-12-10",
+  "created_at": "2026-12-10T14:24:39.080819+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your interest in useful style details and women’s communities continues here: winter outfit proportions, the work behind a league, a Chinese school’s weekly teaching model, and paddle-shape comparisons. Organizer and brand accounts are labeled; each story has its own credited context photo.",
+  "feedback_note_zh": "本期延续大家对实用穿搭细节和女性社群的关注：冬日叠穿比例、女子联赛幕后分工、中文报道中的学校常态课程，以及球拍拍形比较。主办方与品牌观点均有标注，每篇配有不同且注明来源的背景照片。",
+  "review_count": 19,
+  "stories": [
+    {
+      "title": "Winter court style: repeat a color, then balance the layers",
+      "title_zh": "冬日球场穿搭：呼应配色，再平衡叠穿轮廓",
+      "summary": "In her winter style column, Victoria Radnothy suggests keeping to one or two colors, using removable layers and balancing a roomier top with fitted bottoms, or the reverse. Vuori and FP Movement appear as visual references. Treat this as outfit inspiration: try a jacket and leggings you already own, with shoes providing a single accent color.",
+      "summary_zh": "Victoria Radnothy 的冬季穿搭专栏建议把配色控制在一至两种，用方便穿脱的衣物叠搭，并让宽松上装与贴身下装形成平衡，反之亦然。文中以 Vuori 和 FP Movement 作为视觉参考。可以把它当作搭配灵感：先用已有的外套和紧身裤组合，再让球鞋成为一个亮色点。",
+      "why": "Plan silhouette and color before adding another item to your wardrobe. The column offers styling ideas you can adapt to the layers you already wear.",
+      "why_zh": "添置新衣之前，先安排轮廓与配色。可以把专栏中的搭配想法，用到自己已有的叠穿衣物上。",
+      "category": "Style",
+      "source": "Pickleball.com / Victoria Radnothy",
+      "url": "https://pickleball.com/fashion/playing-pickleball-in-the-cold-3-ways-to-look-cute-and-stay-warm",
+      "published_at": "2026-01-12",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Fleecejacke_3.jpg",
+        "alt": "Context photo: a red fleece jacket detail, photographed in 2014; not a garment shown in Radnothy’s column.",
+        "alt_zh": "背景照片：2014年拍摄的红色摇粒绒外套细节，并非 Radnothy 专栏展示的服装。",
+        "creator": "Ryj · Fleecejacke 3",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fleecejacke_3.jpg",
+        "license": "Public domain · PD-self",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Fleecejacke_3.jpg#Licensing",
+        "contextual": true
+      },
+      "id": "1ae7b5fca4c5"
+    },
+    {
+      "title": "A Beijing school puts weekly pickleball lessons across three school stages",
+      "title_zh": "北京一所学校把每周匹克球普修课排进小学、初中和高中课表",
+      "summary": "Beijing Daily reports that Beijing 101 Middle School’s Future Science City school added pickleball to its curriculum in September 2026. Each class now has a weekly lesson across primary, junior and senior school. Teacher Chen Jin describes a progression from playful introduction to skills and school teams. This is a specific teaching model, not evidence of a nationwide rollout.",
+      "summary_zh": "北京日报报道，北京市第一零一中学未来科学城学校于2026年9月把匹克球纳入体育课程，小学、初中和高中各学段每班每周安排一节普修课。体育教师陈锦介绍，教学从小学趣味启蒙，逐步过渡到初中竞技技能和高中精英队伍建设。这是一个具体学校的课程模式，不代表全国已统一推行。",
+      "why": "Today’s exploratory subject: recurring lessons show a different route into the game from one-off events, with teaching adjusted to each school stage.",
+      "why_zh": "本期探索：常态课程展示了不同于一次性活动的入门路径，并根据学段调整教学重点。",
+      "category": "Trends",
+      "source": "北京日报 / 牛伟坤、李祺瑶",
+      "url": "https://xinwen.bjd.com.cn/content/5b16573ae4b02a9fe2d558f9/s6b1935f1e4b0e42f8f03f257.html",
+      "published_at": "2026-12-09",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Beijing_101_Middle_School%2C_Future_Science_City_%2820231109151635%29.jpg/1280px-Beijing_101_Middle_School%2C_Future_Science_City_%2820231109151635%29.jpg",
+        "alt": "Context photo: Beijing 101 Middle School’s Future Science City school in November 2023, before the reported curriculum change; not a pickleball lesson.",
+        "alt_zh": "背景照片：2023年11月的北京一零一中未来科学城学校，早于报道中的课程调整，并非匹克球课堂。",
+        "creator": "N509FZ · Beijing 101 Middle School, Future Science City (20231109151635)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_101_Middle_School,_Future_Science_City_(20231109151635).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "987df54fc1a2"
+    },
+    {
+      "title": "Behind a women’s league: captains, communication and a clear purpose",
+      "title_zh": "女子联赛的幕后：队长、沟通与明确的组织目标",
+      "summary": "The Pickleball Community Volunteer Group in The Villages, Florida, describes its women’s 3.5 league as competitive play with camaraderie and sportsmanship. Its fall format lists 12 teams of eight, led by commissioner Diane Fuleky and women captains. The volunteer page identifies the work behind play: communications, statistics and socials. Residents must turn 50 by year-end and meet the league’s rating rules.",
+      "summary_zh": "佛罗里达 The Villages 的 Pickleball Community Volunteer Group 把女子3.5联赛定位为兼顾竞赛、队友情谊和体育精神的活动。秋季赛制列出12支八人队，由负责人 Diane Fuleky 及女性队长组织。志愿者页面则展示球局背后的沟通、统计和社交活动筹备。居民须在报名当年年满50岁，并符合联赛评分条件。",
+      "why": "An organizer’s account of the work that keeps women playing regularly. Use it as a club-planning example; it is not an open invitation to visitors.",
+      "why_zh": "主办方展示了支持女性持续打球的组织工作。可把它作为社群规划参考；这并非面向游客的开放邀请。",
+      "category": "Community",
+      "source": "Pickleball Community Volunteer Group",
+      "url": "https://www.pickleballcommunity.com/leagues/women-s/3-5-league",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Aerial_Pickleball_Courts.jpg",
+        "alt": "Context photo: aerial view of pickleball courts in The Villages in 2016; not the women’s league session or its named venues.",
+        "alt_zh": "背景照片：2016年 The Villages 匹克球场航拍，并非女子联赛现场，也未确认是该联赛所列场地。",
+        "creator": "TheVillagesFL · Aerial Pickleball Courts; cropped by OvertAnalyzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_Pickleball_Courts.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "c9ac8d4618d5"
+    },
+    {
+      "title": "Paddle shape: compare face width and handle space, beyond the label",
+      "title_zh": "球拍形状：除了名称，还要比较拍面宽度与握柄空间",
+      "summary": "Selkirk’s ERA Power shape explainer presents widebody as the wider-face option and elongated as the longer profile. Both designs include longer handles for two-handed play. The brand associates width with stability and length with reach; those are manufacturer claims, not independent test results. Rally’s takeaway: compare actual dimensions and try your backhand grip rather than choosing by the shape name alone.",
+      "summary_zh": "Selkirk 的 ERA Power 拍形说明把 widebody 介绍为较宽拍面，把 elongated 介绍为较长轮廓，两种设计都采用便于双手击球的加长握柄。品牌把宽度与稳定性、长度与触及范围联系起来；这些是厂商主张，并非独立测试结论。Rally 的建议是比较实际尺寸，并试握双手反拍，而不只凭拍形名称选择。",
+      "why": "The same shape label can hide the detail you care about: how much space your hands have and how the face is proportioned. Treat the guide as brand-specific background.",
+      "why_zh": "同一拍形名称可能掩盖真正关心的细节：双手握持空间与拍面比例。宜把这份说明作为特定品牌的背景阅读。",
+      "category": "Paddle knowledge",
+      "source": "Selkirk Sport / Selkirk University",
+      "url": "https://www.selkirk.com/blogs/selkirk-university/introducing-selkirks-new-pickleball-paddle-shapes-widebody-and-elongated",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pickleball_one_paddle3.jpg",
+        "alt": "Context photo: a single pickleball paddle photographed in January 2025; not an ERA Power model comparison.",
+        "alt_zh": "背景照片：2025年1月拍摄的一支匹克球拍，并非 ERA Power 型号对比图。",
+        "creator": "Valenzuela400 · Pickleball one paddle3",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "b2605bf85b56"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pickleball.com/fashion/playing-pickleball-in-the-cold-3-ways-to-look-cute-and-stay-warm",
+      "checked_at": "2026-12-10",
+      "notes": "Read original full fashion column by Victoria Radnothy; visible date January 12 2026 11:30 AM ET. Color cohesion, removable layering, fitted/roomy balance and Vuori/FP Movement visual references checked. Evergreen styling only; no insulation, medical, price or availability claims. Existing-wardrobe example is Rally interpretation. Arizona related link checked but September date makes it unsuitable as current news."
+    },
+    {
+      "url": "https://xinwen.bjd.com.cn/content/5b16573ae4b02a9fe2d558f9/s6b1935f1e4b0e42f8f03f257.html",
+      "checked_at": "2026-12-10",
+      "notes": "Read full Beijing Daily original, 牛伟坤/李祺瑶, visible December 9 2026 19:05. Confirmed September 2026 curriculum entry, weekly class across three stages and Chen Jin’s progression. Omitted untested health claims; no nationwide extrapolation. Distinct school/program from previous Dec 4 national teacher-training story."
+    },
+    {
+      "url": "https://www.pickleballcommunity.com/leagues/women-s/3-5-league",
+      "checked_at": "2026-12-10",
+      "notes": "Read original organizer league page: mission, 12 eight-player fall teams, commissioner Diane Fuleky, named women captains, resident/50+/rating restrictions. Undated evergreen organizational example; no founder invented or season enrollment promise. Header and body differ on September start date, so omitted it. Companion volunteer page supports communication/stats/social roles."
+    },
+    {
+      "url": "https://www.selkirk.com/blogs/selkirk-university/introducing-selkirks-new-pickleball-paddle-shapes-widebody-and-elongated",
+      "checked_at": "2026-12-10",
+      "notes": "Read full original Selkirk University explainer: widebody wider face, elongated longer profile, both longer handles; legacy shape comparisons and brand performance framing checked. No visible article date: evergreen, not a new launch announcement. Stability/reach framed as manufacturer statements; no independent measured benefit claimed."
+    },
+    {
+      "url": "https://www.pickleballcommunity.com/about-us/volunteer",
+      "checked_at": "2026-12-10",
+      "notes": "Read organizer original: league captain, communication, website/stat updates and social planning are volunteer roles. Also read homepage identifying The Villages, Florida. No founding date or independent impact count asserted."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fleecejacke_3.jpg",
+      "checked_at": "2026-12-10",
+      "notes": "Read original Commons description, author, licensing and file history. Context photo: a red fleece jacket detail, photographed in 2014; not a garment shown in Radnothy’s column. Reuse verified: Public domain · PD-self. Distinct photo not used in previous editions; creator/source/license and bilingual alt supplied. Layout indicates resizing/cropping; original prior crop credited for The Villages. School original read via public HTML after web-reader error."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Beijing_101_Middle_School,_Future_Science_City_(20231109151635).jpg",
+      "checked_at": "2026-12-10",
+      "notes": "Read original Commons description, author, licensing and file history. Context photo: Beijing 101 Middle School’s Future Science City school in November 2023, before the reported curriculum change; not a pickleball lesson. Reuse verified: CC BY-SA 4.0. Distinct photo not used in previous editions; creator/source/license and bilingual alt supplied. Layout indicates resizing/cropping; original prior crop credited for The Villages. School original read via public HTML after web-reader error."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_Pickleball_Courts.jpg",
+      "checked_at": "2026-12-10",
+      "notes": "Read original Commons description, author, licensing and file history. Context photo: aerial view of pickleball courts in The Villages in 2016; not the women’s league session or its named venues. Reuse verified: CC BY-SA 4.0. Distinct photo not used in previous editions; creator/source/license and bilingual alt supplied. Layout indicates resizing/cropping; original prior crop credited for The Villages. School original read via public HTML after web-reader error."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_one_paddle3.jpg",
+      "checked_at": "2026-12-10",
+      "notes": "Read original Commons description, author, licensing and file history. Context photo: a single pickleball paddle photographed in January 2025; not an ERA Power model comparison. Reuse verified: CC BY-SA 4.0. Distinct photo not used in previous editions; creator/source/license and bilingual alt supplied. Layout indicates resizing/cropping; original prior crop credited for The Villages. School original read via public HTML after web-reader error."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-10",
+      "notes": "Read CC BY-SA 4.0 deed: reuse/adaptation permitted with attribution, source/license links, changes indicated and ShareAlike. Three images remain linked to originals; layout resizing/cropping disclosed under same license."
+    }
+  ]
+}
