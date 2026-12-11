@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-11-142211-ded99e",
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T14:22:11.451895+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your latest reviews favor policy and major-brand paddle developments over local league profiles. Today’s shorter edit pairs court style with a Chinese venue experiment and a careful look at JOOLA’s foam language. Brand promises are labeled; the Shanghai example is kept local.",
+  "feedback_note_zh": "最新反馈更关注政策与头部品牌球拍演进，较少关注地方联赛介绍。本期精简为三篇：球场穿搭、中国文化场馆的办赛实验，以及对JOOLA泡沫结构表述的辨析。品牌主张明确标注，上海案例仅按当地实践呈现。",
+  "review_count": 22,
+  "stories": [
+    {
+      "title": "adidas’s bubble skirt brings a rounded hem to court style",
+      "title_zh": "adidas泡泡裙：用圆弧裙摆改变球场穿搭轮廓",
+      "summary": "The Tennis Climacool Bubble Skirt Pro appears in adidas’s women’s pickleball skort edit. Its official photos show a broad black waistband, gathered fabric and a rounded, tucked-under hem. Rally’s styling idea: pair that volume with a simple close-fitting top and repeat the black in court shoes. This is a design reference, not a wear test; Climacool’s cooling claims come from the brand.",
+      "summary_zh": "adidas在女子匹克球裙裤专题中收录了Tennis Climacool Bubble Skirt Pro。官方图片展示了黑色宽腰头、抽褶裙身和向内收拢的圆弧裙摆。Rally的搭配建议是：用简洁合身的上衣平衡裙身蓬度，再以黑色球场鞋呼应。这是一份设计参考，并非穿着实测；Climacool的凉爽性能说法来自品牌。",
+      "why": "Try a different silhouette without replacing the whole outfit. Check the liner and movement in person before choosing a skirt for play.",
+      "why_zh": "无需更换整套衣服，也能尝试不同轮廓。选择实战裙装前，亲自检查内衬与活动空间。",
+      "category": "Style",
+      "source": "adidas · official product page",
+      "url": "https://www.adidas.com/us/tennis-climacool-bubble-skirt-pro/KS7083.html",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Adidas_Store_-_panoramio.jpg/960px-Adidas_Store_-_panoramio.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adidas_Store_-_panoramio.jpg",
+        "creator": "Weixi Zeng · Adidas Store - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Context photo: adidas storefront in Beijing, photographed in 2012; not the featured skirt.",
+        "alt_zh": "主题配图：2012年拍摄的北京adidas店面，并非文中裙款。",
+        "contextual": true
+      },
+      "id": "6602e3d4d85e"
+    },
+    {
+      "title": "Shanghai puts pickleball on a theater stage, with neighborhood routes into the final",
+      "title_zh": "从街道选拔到剧场舞台：上海大世界的匹克球实验",
+      "summary": "People’s Daily Overseas Edition reports that the Chinese Tennis Association’s Shanghai community-games final took place at the Great World. Four neighborhood qualifiers led to an eight-team final; the full series involved 64 teams and over 640 players. Theater performers and spectators tried the sport, while local shops offered linked promotions and neighborhood broadcasts extended its reach. This is one documented format, not proof of a nationwide trend.",
+      "summary_zh": "《人民日报海外版》报道，中国网球协会匹克球社区运动会上海站总决赛在大世界举行。赛事经过4站街道选拔，8支队伍晋级决赛；整个赛程共有64支队伍、640余名选手参与。剧场演员与观众共同体验匹克球，周边商户推出联动优惠，并通过面向各街镇的直播扩大触达。这是一个有报道依据的办赛模式，并不能据此断言全国趋势。",
+      "why": "An exploratory look at how a familiar cultural venue can introduce pickleball to people who did not arrive as sports spectators.",
+      "why_zh": "本期探索：熟悉的文化场所，如何让原本并非来看比赛的人接触匹克球。",
+      "category": "Trends",
+      "source": "人民日报海外版 · 立风 / People’s Daily Overseas Edition",
+      "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/09/content_30195538.html",
+      "published_at": "2026-12-09",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_Great_World_%28Shanghai%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_World_(Shanghai).jpg",
+        "creator": "Legolas1024 · The Great World (Shanghai).jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Context photo: an elevated view of Shanghai’s Great World in February 2014, not the 2026 pickleball final.",
+        "alt_zh": "主题配图：2014年2月俯瞰上海大世界，并非2026年匹克球决赛现场。",
+        "contextual": true
+      },
+      "id": "e79c8facf710"
+    },
+    {
+      "title": "JOOLA’s foam direction: separate the material change from the performance promise",
+      "title_zh": "看懂JOOLA的泡沫路线：区分材料变化与性能承诺",
+      "summary": "In its September POWER FX announcement, JOOLA describes a 16mm paddle using foam within its Propulsion Core construction. The brand calls it its first paddle built with foam construction, while its product director says earlier generations already used foam. Read that distinction carefully: a new construction is different from foam appearing for the first time. The company’s power and feel claims remain brand claims, not independent comparison results.",
+      "summary_zh": "JOOLA在9月的POWER FX公告中，介绍了将泡沫材料用于Propulsion Core结构的16毫米球拍。品牌称其为首款采用泡沫结构的球拍，但产品总监同时表示，前几代产品已使用泡沫。需要读清这一区别：新的结构方案，并不等于品牌首次使用泡沫。公告中的力量与手感说法属于品牌主张，并非独立对比测试结果。",
+      "why": "When comparing paddle generations, ask where the foam sits and what changed. A material label alone does not establish power, durability or fit.",
+      "why_zh": "比较球拍代际时，先问泡沫位于何处、结构改变了什么。单凭材料标签，无法确定力量、耐用性或是否适合自己。",
+      "category": "Paddle knowledge",
+      "source": "JOOLA · Team JOOLA",
+      "url": "https://joola.com/blogs/blog/joola-introduces-power-fx-built-to-provide-effortless-power-for-every-player",
+      "published_at": "2026-09-21",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Solid-polymeric-foam.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Solid-polymeric-foam.jpg",
+        "creator": "Giovanna Canu, Eva Santini · Solid-polymeric-foam.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Context photo: polymer packaging foam detail; not JOOLA material, a paddle core or a performance test.",
+        "alt_zh": "主题配图：聚合物包装泡沫细节，并非JOOLA材料、球拍内芯或性能测试。",
+        "contextual": true
+      },
+      "id": "90a59c049f45"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.adidas.com/us/tennis-climacool-bubble-skirt-pro/KS7083.html",
+      "checked_at": "2026-12-11",
+      "notes": "Read official product page: product name, black color and Climacool claim. Inspected official front model photo: broad waistband, gathers and tucked rounded hem. No liner specification or independent wear test available in read text. Undated evergreen design reference; prices/availability omitted. Styling is Rally interpretation."
+    },
+    {
+      "url": "https://www.adidas.com/us/women-skorts-pickleball",
+      "checked_at": "2026-12-11",
+      "notes": "Read adidas women’s pickleball skort category and followed its Bubble Skirt Pro product link. Confirms brand places this tennis-labeled piece within its pickleball edit; no inference of pickleball-specific engineering."
+    },
+    {
+      "url": "https://assets.adidas.com/images/w_500%2Cf_auto%2Cq_auto/509509ea7eaa4549a27a5f0418bf54b3_9366/Tennis_Climacool_Bubble_Skirt_Pro_Black_KS7083_21_model.jpg",
+      "checked_at": "2026-12-11",
+      "notes": "Opened official product-image link; web reader failed, then fetched original via curl and visually inspected locally. Image used only for research, not reproduced; no reuse license verified."
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/09/content_30195538.html",
+      "checked_at": "2026-12-11",
+      "notes": "Read original December 9 2026 newspaper article, page 09, by 立风: CTA organizer; Great World and Shanghai Duoduodong co-organizers; four street qualifiers, eight finalists, total64 teams/640+ players; performers/spectators, nearby merchant offers and neighborhood digital broadcasts. Publication date verified; no exact event date inferred."
+    },
+    {
+      "url": "https://joola.com/blogs/blog/joola-introduces-power-fx-built-to-provide-effortless-power-for-every-player",
+      "checked_at": "2026-12-11",
+      "notes": "Read original Team JOOLA September21 2026 announcement including highlights and Austin Kim product-director quote.16mm, foam in Propulsion Core, first paddle built with foam construction versus prior foam use. Older than30days: evergreen construction/marketing literacy, not launch news. No independent performance or durability conclusions."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Adidas_Store_-_panoramio.jpg",
+      "checked_at": "2026-12-11",
+      "notes": "Read original Commons description, source, permission and history: Weixi Zeng, July23 2012, Beijing; CC BY-SA3.0; Panoramio license review recorded Jan9 2017. Store context, not skirt. Title/author/license credit, bilingual alt, contextual and resizing/cropping labels included."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_Great_World_(Shanghai).jpg",
+      "checked_at": "2026-12-11",
+      "notes": "Read original Commons description/license/history: Legolas1024 own work, Feb15 2014, elevated Great World view; CC BY-SA3.0. Actual venue, long before event. Title/author/license and context/date labels supplied."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Solid-polymeric-foam.jpg",
+      "checked_at": "2026-12-11",
+      "notes": "Read original Commons description/license/history: own work credited to Giovanna Canu and Eva Santini, polymer packaging foam, CC BY4.0. Caption/date metadata differ, so no exact photo date claimed. Not JOOLA chemistry/core. Title/author/license and explicit bilingual context supplied."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked_at": "2026-12-11",
+      "notes": "Read license deed: commercial sharing/adaptation permitted with attribution, source/license links, change indication and ShareAlike. Photos keep license; existing site credit marks resized/cropped layout."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked_at": "2026-12-11",
+      "notes": "Read license deed: sharing/adaptation permitted with attribution, source/license links and changes indicated. Foam photo keeps CC BY4.0 credit."
+    }
+  ]
+}
