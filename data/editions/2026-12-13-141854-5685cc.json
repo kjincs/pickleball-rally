@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-13-141854-5685cc",
+  "date": "2026-12-13",
+  "created_at": "2026-12-13T14:18:54.986472+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your feedback keeps fresh industry developments and paddle coverage in focus. Today pairs a national-center agreement with a regional paddle-export report, then explores a coordinated women’s courtwear wardrobe. Figures retain their geographic limits; the style feature is a brand perspective.",
+  "feedback_note_zh": "根据大家的反馈，本期继续关注新近行业进展与球拍：美国匹克球协会的国家中心合作、黄埔海关辖区的球拍出口数据，以及女性球场服饰的成套搭配思路。出口数字保留地域范围；穿搭内容明确标注品牌观点。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "USA Pickleball names a San Diego national center under a multiyear agreement",
+      "title_zh": "美国匹克球协会签署多年协议，在圣地亚哥设立国家中心",
+      "summary": "USA Pickleball’s Dec. 10 announcement designates the pickleball facility at Barnes Tennis Center an official national center through an agreement with Youth Tennis San Diego. It also sets the 2027 Nationals for Oct. 16–24 there. Infrastructure investment and youth access are opportunities outlined in the partnership; registration and program details are still to come.",
+      "summary_zh": "美国匹克球协会12月10日宣布，与圣地亚哥青少年网球组织达成多年协议，将巴恩斯网球中心的匹克球设施列为官方国家中心。2027年全国锦标赛也定于10月16日至24日在此举行。设施投资与青少年参与是合作提出的方向；报名及具体活动安排仍待公布。",
+      "why": "A major governing-body commitment links national competition with a continuing venue and community access. Watch for the practical program details.",
+      "why_zh": "这项主要管理机构的合作把全国赛事、长期场地与社区参与联系起来，后续值得关注具体开放与活动安排。",
+      "category": "News",
+      "source": "USA Pickleball",
+      "url": "https://usapickleball.org/usap-news/usa-pickleball-announces-barnes-tennis-center-as-an-official-usa-pickleball-national-center",
+      "published_at": "2026-12-10",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/San_Diego_Skyline_Image_%28cropped%29.jpg",
+        "alt": "San Diego skyline across the bay, photographed in May 2025; city context, not Barnes Tennis Center or the announcement.",
+        "alt_zh": "2025年5月拍摄的圣地亚哥海湾天际线；城市主题配图，并非巴恩斯网球中心或此次公告现场。",
+        "creator": "Eric youtse; crop by LivinAWestLife",
+        "source_url": "https://commons.wikimedia.org/wiki/File:San_Diego_Skyline_Image_(cropped).jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "7fc4ca3abf76"
+    },
+    {
+      "title": "Huangpu Customs reports 31% growth in the value of paddle exports it supervises",
+      "title_zh": "黄埔海关：前11个月监管出口匹克球拍货值增长31%",
+      "summary": "China News Service reports that Huangpu Customs supervised RMB 210 million in pickleball-paddle exports in January–November 2026, up 31% year over year. Fenggang Customs describes a shift from large contract-manufacturing batches toward smaller, more frequent shipments and own brands. These are regional customs figures and an attributed operational observation, not a worldwide sales total.",
+      "summary_zh": "中新网报道，2026年1至11月，黄埔海关监管出口匹克球拍货值2.1亿元，同比增长31%。其所属凤岗海关表示，东莞相关出口正从大批量代工向小批量、多批次、自主品牌方向演变。这是特定海关辖区的数据与海关对业务变化的观察，不能当作全球销售总额。",
+      "why": "An exploratory look behind the paddle shelf: production and shipping patterns add context to brand news, while the data’s regional scope matters.",
+      "why_zh": "从球拍货架回看生产与物流，为品牌新闻补充供应链视角；解读增长时，应保留数据的地域范围。",
+      "category": "Trends",
+      "source": "China News Service / Xu Qingqing, Xuan Leqing",
+      "url": "https://www.chinanews.com/cj/2026/12-11/10747220.shtml",
+      "published_at": "2026-12-11",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Huangpu_Customs_Building.jpg",
+        "alt": "Huangpu Customs Building photographed in January 2024; institutional context, not a 2026 paddle shipment or inspection.",
+        "alt_zh": "2024年1月拍摄的黄埔海关大楼；机构主题配图，并非2026年球拍出口或查验现场。",
+        "creator": "中少",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huangpu_Customs_Building.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "9d0ef51a3c8a"
+    },
+    {
+      "title": "Third Shot’s HER MOVE edit builds court style through coordinated colors and silhouettes",
+      "title_zh": "Third Shot 的 HER MOVE 系列：用同色搭配与廓形组织球场衣橱",
+      "summary": "Brand perspective, evergreen: Third Shot’s HER MOVE collection groups court dresses, skirts, tops and layers into a coordinated wardrobe. Its Merlot flared skirt lists inner shorts with pockets; the Matcha Green crop uses a crossed front hem. Rally’s styling idea: repeat one color between a skirt and jacket, then keep the top simple. Product descriptions do not establish fit or on-court performance.",
+      "summary_zh": "品牌观点／背景阅读：Third Shot 的 HER MOVE 系列将球场连衣裙、半裙、上衣与外搭组织为可协调的衣橱。Merlot 酒红色伞裙标注内置短裤及口袋；Matcha Green 抹茶绿色短上衣采用交叉前下摆。Rally 的搭配思路：让半裙与外套呼应同一颜色，上衣保持简洁。商品描述不能证明实际合身度或场上表现。",
+      "why": "A wardrobe idea to borrow from the brand: use color repetition and contrasting lengths to connect court pieces with clothes you already own.",
+      "why_zh": "可借鉴的是品牌的衣橱组织方式：用色彩呼应和长短比例，把球场单品与已有衣服连接起来。",
+      "category": "Style",
+      "source": "Third Shot / HER MOVE",
+      "url": "https://www.thirdshot.uk/collections/her-move",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fabric_swatches.jpg/960px-Fabric_swatches.jpg",
+        "alt": "Colored and patterned fabric swatches used as a palette-planning context photo; these are not Third Shot fabrics or products.",
+        "alt_zh": "多种颜色与图案的布料色样，用于说明配色思路的主题配图；并非 Third Shot 的面料或商品。",
+        "creator": "Thegreatmutata",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fabric_swatches.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "f780133e852a"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://usapickleball.org/usap-news/usa-pickleball-announces-barnes-tennis-center-as-an-official-usa-pickleball-national-center/",
+      "checked_at": "2026-12-13",
+      "notes": "Read dated Dec10 official announcement: multiyear Youth Tennis San Diego agreement; Barnes pickleball facility named official national center; Oct16–24 2027 Nationals. Investment/access described as opportunities; program and registration details pending. Not previously covered."
+    },
+    {
+      "url": "https://www.chinanews.com/cj/2026/12-11/10747220.shtml",
+      "checked_at": "2026-12-13",
+      "notes": "Read Dec11 original CNS report and byline 许青青、禤乐晴. RMB210m Jan–Nov supervised exports, +31% year/year, attributed to Huangpu Customs; own-brand/smaller-batch observation attributed to Fenggang Customs. Omitted loosely sourced global participation/85% claims and company performance promotion; no global-market inference."
+    },
+    {
+      "url": "https://www.thirdshot.uk/collections/her-move",
+      "checked_at": "2026-12-13",
+      "notes": "Read official HER MOVE collection and editorial: coordinated sets, forest-pine tonal example, court dresses/skort-and-top for pickleball. Undated collection treated as evergreen. Styling suggestion is Rally interpretation, not brand-tested performance."
+    },
+    {
+      "url": "https://www.thirdshot.uk/products/the-flared-skirt-merlot",
+      "checked_at": "2026-12-13",
+      "notes": "Read official product description and details: flared silhouette, built-in inner shorts with pockets, Merlot, HER MOVE; matching zip jacket listed separately. No independent fit/play test."
+    },
+    {
+      "url": "https://www.thirdshot.uk/products/the-cross-hem-crop-matcha-green",
+      "checked_at": "2026-12-13",
+      "notes": "Read official description/details: cropped length, crossed front hem, close fit, Matcha Green, HER MOVE. Brand positioning, not independent performance evidence."
+    },
+    {
+      "url": "https://sports-insight.co.uk/product-counters/third-shot-her-move-womens-padel-pickleball-courtwear-2026/",
+      "checked_at": "2026-12-13",
+      "notes": "Discovery corroboration only: read 14-style HER MOVE coverage and source disclosure of a Dec2 brand press release. Article publication date not established; final story links to undated official collection as evergreen. Press imagery not reused without an explicit reuse grant."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:San_Diego_Skyline_Image.jpg",
+      "checked_at": "2026-12-13",
+      "notes": "Verified own-work Eric youtse photo May10 2025, CC0 dedication; inspected original. Excess sky made the existing credited Commons crop preferable."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:San_Diego_Skyline_Image_(cropped).jpg",
+      "checked_at": "2026-12-13",
+      "notes": "Read description/license/history; inspected actual 6000x953 image. Eric youtse photo; LivinAWestLife crop Oct25 2025, CC0. Skyline only, not Barnes. Unused in archive; layout may crop/resize, credit and bilingual context alt included."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Huangpu_Customs_Building.jpg",
+      "checked_at": "2026-12-13",
+      "notes": "Web reader unavailable; public original HTML retrieved with urllib and read summary/license/history: 黄埔海关大楼, own work by 中少, Jan6 2024, CC BY-SA4.0. Inspected actual original; not shipment/inspection. Unused in archive. No pixel editing; displayed with credited license and disclosed layout cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fabric_swatches.jpg",
+      "checked_at": "2026-12-13",
+      "notes": "Read own-work description/license/history: Thegreatmutata, July9 2022, CC0, colored/patterned swatches. Inspected 960px Wikimedia derivative after original returned429. Not Third Shot fabric/product; explicit bilingual context alt and credit. Unused in archive; layout resize/crop disclosed."
+    }
+  ]
+}
