@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-19-142008-96ae86",
+  "date": "2026-12-19",
+  "created_at": "2026-12-19T14:20:08.462684+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Your 24 reviews keep equipment policy and women’s court style in focus. Today adds a global testing initiative, a Chinese report on the people needed to run growing competitions, and a cropped-polo styling reference. Plans and brand claims remain clearly attributed.",
+  "feedback_note_zh": "24条读者反馈持续引导我们关注器材政策与女性球场时尚。本期带来国际测试标准计划、中国赛事扩张所需人才的报道，以及短款Polo衫穿搭参考；规划与品牌宣称均明确归属。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "USA Pickleball and GPF outline a three-year push to align equipment testing",
+      "title_zh": "美国匹克球协会与GPF提出三年器材测试协调计划",
+      "summary": "USA Pickleball and the Global Pickleball Federation announced a 2027–2029 initiative on December 17. Its four priorities cover ASTM-based testing methods, regional certification centers, field compliance and product authentication. The organizations describe phased implementation building on existing programs; this announcement is a roadmap, not evidence that all competitions now accept the same paddles.",
+      "summary_zh": "美国匹克球协会与全球匹克球联合会于12月17日宣布2027至2029年合作计划，四项重点涵盖通过ASTM推进测试方法、区域认证中心、现场合规检查及产品真伪验证。双方称将依托现有项目分阶段实施。这是路线图，不能据此认为所有赛事现已接受相同球拍。",
+      "why": "For players and paddle makers, watch the actual testing and eligibility notices as the plan develops; promised efficiencies remain goals.",
+      "why_zh": "球友与球拍厂商可持续关注具体测试及参赛资格通知；计划承诺的效率提升仍属目标。",
+      "category": "News",
+      "source": "USA Pickleball · joint official announcement",
+      "url": "https://usapickleball.org/usap-news/partnerships/usa-pickleball-and-global-pickleball-federation-announce-three-year-initiative-to-advance-global-equipment-standards",
+      "published_at": "2026-12-17",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Digital_caliper.jpg",
+        "alt": "A digital caliper on a reflective surface; measurement context, not USAP or GPF testing equipment",
+        "alt_zh": "反光表面上的数显卡尺；测量主题配图，并非USAP或GPF测试设备",
+        "creator": "Lior Streng · Digital caliper.jpg (2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Digital_caliper.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "624a23a98689"
+    },
+    {
+      "title": "China’s tournament growth puts trained chief referees in the spotlight",
+      "title_zh": "中国赛事扩张，将受训裁判长供给推到台前",
+      "summary": "In Economic Observer’s December 19 report, reporter Zheng Yuxin examines the staffing behind China’s pickleball expansion. The article reports more than 1,000 ranking events but fewer than 200 systematically trained chief referees, while Sun Wenbing puts the wider referee pool near 6,300. It also describes organizers’ work on player safeguards and broadcast production. These roles and counts should not be conflated.",
+      "summary_zh": "《经济观察报》记者郑淯心12月19日的报道关注中国匹克球扩张背后的人才供给：各级积分赛事已超千场，受过系统培训的裁判长却不足200人；孙文兵称，全国裁判员总数接近6300人。文章还介绍办赛方在选手保障与转播制作方面的工作。裁判长与裁判员的角色和统计口径不能混为一谈。",
+      "why": "An exploratory look at event capacity: more dates on the calendar also require experienced people and consistent operating standards.",
+      "why_zh": "从办赛能力切入的一次探索：赛历增加，也需要有经验的人才与一致的运营标准。",
+      "category": "Trends",
+      "source": "经济观察报 / 郑淯心 · original publisher account on Sina",
+      "url": "https://cj.sina.com.cn/articles/view/1641561812/61d83ed400101gfck",
+      "published_at": "2026-12-19",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Whistle-5855_-_Hans_Braxmeier.jpg",
+        "alt": "A metal whistle with a clip; officiating context, not a Chinese pickleball event",
+        "alt_zh": "带挂扣的金属哨子；裁判工作主题配图，并非中国匹克球赛事现场",
+        "creator": "Hans Braxmeier · Whistle-5855 (2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Whistle-5855_-_Hans_Braxmeier.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "5dabdbdc5d6c"
+    },
+    {
+      "title": "J. Pritchard’s cropped polo makes collar and waistline the outfit anchors",
+      "title_zh": "J. Pritchard短款Polo衫，以领口与腰线组织球场造型",
+      "summary": "For an evergreen women’s court-style reference, J. Pritchard describes its Hamptons Crop Polo as hitting the natural waist, with ribbed collar and cuffs, crest embroidery and side vents. Its listed fabric is 93% polyamide and 7% elastane. Rally’s styling idea: pair that shorter line with a high-waisted skort you own, then echo a collar color in socks. This is brand product information, not a wear test.",
+      "summary_zh": "一则女性球场穿搭常青参考：J. Pritchard介绍Hamptons Crop Polo短款上衣长度至自然腰线，采用罗纹领口与袖口、徽章刺绣及侧开衩，标注面料为93%聚酰胺和7%弹性纤维。Rally的搭配建议是，用已有的高腰裙裤呼应短上衣比例，再用袜子呼应领口颜色。这是品牌产品资料，并非实穿测评。",
+      "why": "A proportion-and-detail idea for pickleball outfits; check the size guide and try reaching and rotating before choosing a cropped fit.",
+      "why_zh": "为匹克球穿搭提供比例与细节思路；选择短款时，可先查尺码表并试做伸展、转体动作。",
+      "category": "Style",
+      "source": "J. Pritchard · brand product details",
+      "url": "https://jpritchard.com/products/hamptons-polo",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Polo_shirt_%28AM_2017.66.46-2%29.jpg",
+        "alt": "Side view of a white Nike netball polo with contrasting collar and sleeves in Auckland Museum; context, not J. Pritchard apparel",
+        "alt_zh": "奥克兰博物馆藏白色Nike无板篮球Polo衫侧面，领袖采用撞色；主题配图，并非J. Pritchard服装",
+        "creator": "Jennifer Carol / Auckland Museum Tāmaki Paenga Hira · 2017.66.46",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Polo_shirt_(AM_2017.66.46-2).jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "contextual": true
+      },
+      "id": "91eec0c928b3"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://usapickleball.org/usap-news/partnerships/usa-pickleball-and-global-pickleball-federation-announce-three-year-initiative-to-advance-global-equipment-standards/",
+      "checked_at": "2026-12-19",
+      "notes": "Read original official announcement and Dec 17 2026 date; four priorities, 2027–2029 period, ASTM voluntary consensus process, phased implementation and existing programs. Does not declare universal paddle acceptance or an already-completed merger of certification schemes. Not the Dec 17 edition’s rulebook story."
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/1641561812/61d83ed400101gfck",
+      "checked_at": "2026-12-19",
+      "notes": "Read complete Chinese original reporting on publisher’s Sina account: Dec19 18:30 China time, reporter郑淯心. Checked sections规模化之后 and赛事是怎么长起来的: >1000 ranking events, <200 systematically trained chief referees, Sun Wenbing’s nearly6300 wider referees; event operations, safeguards, insurance and broadcasting. Focus is new staffing/operations reporting, distinct from prior Xinhua equipment-certification coverage; omitted recycled growth estimates, certification lists and broad market projections. EEO main site extractor inaccessible; this is the named publisher account, not an unattributed repost."
+    },
+    {
+      "url": "https://jpritchard.com/products/hamptons-polo",
+      "checked_at": "2026-12-19",
+      "notes": "Read original Hamptons Crop Polo product page, including full Details section: natural-waist crop, ribbed collar/cuffs, crest embroidery, side vents,93%polyamide/7%elastane. URL without crop is correct and distinct from hamptons-polo-1 classic fit. Undated evergreen, no launch/date/price/stock claims; omitted untested UPF,odor and performance promises. Styling advice is Rally editorial."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Digital_caliper.jpg",
+      "checked_at": "2026-12-19",
+      "notes": "Read Commons original description, author and reuse terms; downloaded exact original to /tmp with browser user agent and visually inspected (polo via scaled local preview). Unique against archive. Lior Streng · Digital caliper.jpg (2011); CC BY-SA 4.0. Context only, not reported event/equipment/product; bilingual alt makes distinction. UI discloses resized/cropped presentation."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Whistle-5855_-_Hans_Braxmeier.jpg",
+      "checked_at": "2026-12-19",
+      "notes": "Read Commons original description, author and reuse terms; downloaded exact original to /tmp with browser user agent and visually inspected (polo via scaled local preview). Unique against archive. Hans Braxmeier · Whistle-5855 (2011); CC0 1.0. Context only, not reported event/equipment/product; bilingual alt makes distinction. UI discloses resized/cropped presentation."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Polo_shirt_(AM_2017.66.46-2).jpg",
+      "checked_at": "2026-12-19",
+      "notes": "Read Commons original description, author and reuse terms; downloaded exact original to /tmp with browser user agent and visually inspected (polo via scaled local preview). Unique against archive. Jennifer Carol / Auckland Museum Tāmaki Paenga Hira · 2017.66.46; CC BY 4.0. Context only, not reported event/equipment/product; bilingual alt makes distinction. UI discloses resized/cropped presentation."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-19",
+      "notes": "License terms linked and reproduced by original Commons description checked: CC BY-SA 4.0. Share/adapt permitted with applicable credit, license and change indication; share-alike retained for caliper image. UI credits source/creator/license and discloses layout crop."
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-19",
+      "notes": "License terms linked and reproduced by original Commons description checked: CC0 1.0. Share/adapt permitted with applicable credit, license and change indication; share-alike retained for caliper image. UI credits source/creator/license and discloses layout crop."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked_at": "2026-12-19",
+      "notes": "License terms linked and reproduced by original Commons description checked: CC BY 4.0. Share/adapt permitted with applicable credit, license and change indication; share-alike retained for caliper image. UI credits source/creator/license and discloses layout crop."
+    }
+  ]
+}
