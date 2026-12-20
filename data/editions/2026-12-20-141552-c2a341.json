@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-20-141552-c2a341",
+  "date": "2026-12-20",
+  "created_at": "2026-12-20T14:15:52.069573+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today’s short edit pairs MLP’s newly announced calendar with a specific court-style idea and an exploratory Chinese report on venue noise. We kept clear labels for official news, brand details and older background reading, guided by 24 public reviews.",
+  "feedback_note_zh": "今天的精简版结合MLP新公布的赛历、具体球场穿搭思路，以及一篇探索场馆噪音的中文报道。参考24条公开反馈，明确区分官方新闻、品牌资料与较早的背景阅读。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "MLP’s 2027 calendar introduces simultaneous host cities in two regular-season weeks",
+      "title_zh": "MLP公布2027赛历，两周常规赛首次由两座城市同期承办",
+      "summary": "MLP’s December 16 announcement keeps the 2027 season in May–August and, for the first time, puts events in two markets in the same regular-season week: Boca Raton and San Diego on May 27–30, then New York and Seattle on June 17–20. Ticket presales are planned for January 5–11; regular-season general sales begin January 12. Individual team and event schedules are still to come.",
+      "summary_zh": "MLP在12月16日公布，2027赛季仍安排在5月至8月，并首次在同一常规赛周于两个市场同期办赛：5月27日至30日为博卡拉顿与圣迭戈，6月17日至20日为纽约与西雅图。门票预售计划于1月5日至11日进行，常规赛门票1月12日全面开售。各队及各站的具体赛程仍待公布。",
+      "why": "For a women’s doubles viewing trip with friends, choose the host city first and wait for team schedules before assuming who will play there.",
+      "why_zh": "若想与球友一起现场看女双，可先比较举办城市；具体参赛队伍仍应等后续赛程确认。",
+      "category": "News",
+      "source": "Major League Pickleball",
+      "url": "https://majorleaguepickleball.com/news/registration-now-open-for-2027-pre-sale",
+      "published_at": "2026-12-16",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Calendar_image.jpg",
+        "alt": "Context: a paper calendar with a Saturday circled; not the 2027 MLP schedule.",
+        "alt_zh": "主题配图：纸质日历上圈出一个星期六；并非MLP的2027赛历。",
+        "creator": "Basti93 — Calendar image.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Calendar_image.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "d56c16effca4"
+    },
+    {
+      "title": "A Kuala Lumpur noise report makes venue planning part of pickleball’s community story",
+      "title_zh": "从吉隆坡噪音报道看匹克球场馆如何与邻里相处",
+      "summary": "In a July 22 Chinese-language report, 8world’s Huang Xinyi visits Kuala Lumpur-area courts and neighboring businesses. A training-center worker describes tournament crowds interrupting workshops; AFA cofounder Fang Limao argues that venue planning and sound insulation matter. Read this as evergreen context on coexistence, not a new December development or proof that any one quiet ball solves a venue’s noise problem.",
+      "summary_zh": "8world记者黄馨儀在7月22日的中文报道中走访吉隆坡一带的球场及邻近商家。一名培训机构工作人员称，赛事观众的欢呼和交谈会干扰工作坊；场馆预约平台AFA联合创办人方里茂则强调场馆规划与隔音的重要性。这是一篇关于共处的常青背景阅读，并非12月新消息，也不能据此认定某款静音球能解决场馆噪音问题。",
+      "why": "When choosing a regular group venue, ask about neighboring uses, session hours and acoustic planning alongside court quality.",
+      "why_zh": "为固定球局挑选场馆时，除了球场条件，也可了解邻近空间用途、开放时段与声学规划。",
+      "category": "Trends",
+      "source": "8world / 黄馨儀",
+      "url": "https://soyoung.8world.com/in-depth/stories-plus/kl-pickleball-noise-3225176",
+      "published_at": "2026-07-22",
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Acoustic_Panels_Office_Ceiling.jpg",
+        "alt": "Context: acoustic panels on a conference-room ceiling; not a Kuala Lumpur pickleball venue or a tested court solution.",
+        "alt_zh": "主题配图：会议室天花板上的吸声板；并非吉隆坡匹克球场，也非经验证的球场降噪方案。",
+        "creator": "36N63 — Acoustic Panels Office Ceiling.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acoustic_Panels_Office_Ceiling.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "d8416113477d"
+    },
+    {
+      "title": "Tory Sport uses a graphic waistband to frame a clean pleated court skirt",
+      "title_zh": "Tory Sport用图案腰边为简洁百褶球裙勾勒重点",
+      "summary": "Tory Burch’s undated Tech Twill Logo Tape Tennis Skirt page pairs pleats with a Double T knit waistband, concealed side zip and built-in shorts with a ball pocket. The listed shell is polyester; the liner is a polyester-spandex mesh. Rally’s styling idea: tuck in a plain top and repeat one waistband color in your visor, letting the waist detail carry the look. This is a brand design reference, not a wear test.",
+      "summary_zh": "Tory Burch未注明发布日期的Tech Twill Logo Tape网球裙页面显示，设计结合百褶、Double T针织腰边、隐形侧拉链，以及带球袋的内置短裤。标注的外层为聚酯纤维，内层为聚酯纤维与氨纶混纺网布。Rally搭配建议：将纯色上衣束入裙腰，再用遮阳帽呼应腰边的一种颜色，让腰部细节成为重点。这是品牌设计参考，并非实穿测评。",
+      "why": "Borrow the waistband-and-solid-top idea for a pickleball outfit you already own; check pocket fit and movement in person.",
+      "why_zh": "可将“特色腰边＋纯色上衣”的思路用于已有的匹克球穿搭；口袋是否合用、活动是否自在仍需亲自试穿。",
+      "category": "Style",
+      "source": "Tory Burch / Tory Sport",
+      "url": "https://www.toryburch.com/en-us/clothing/bottoms/tech-twill-logo-tape-tennis-skirt/159592.html?color=047",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Box_pleats_1.jpg",
+        "alt": "Context: striped fabric showing box-pleat construction; not the Tory Burch skirt or its fabric.",
+        "alt_zh": "主题配图：展示工字褶结构的条纹布料；并非Tory Burch裙款或其面料。",
+        "creator": "maco *nix — Box pleats 1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Box_pleats_1.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "contextual": true
+      },
+      "id": "b7fc1404d0bc"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://majorleaguepickleball.com/news/registration-now-open-for-2027-pre-sale",
+      "checked_at": "2026-12-20",
+      "notes": "Read complete official Dec16 announcement and dated news index. Verified same-week host cities/dates and Jan5–11 presale/Jan12 general sale; team/event details remain pending. Distinct from previous Houston expansion and national-center stories."
+    },
+    {
+      "url": "https://soyoung.8world.com/in-depth/stories-plus/kl-pickleball-noise-3225176",
+      "checked_at": "2026-12-20",
+      "notes": "Read full original HTML via direct HTTPS after web extractor failed, including visible July22 2026 byline/date and report paragraphs. Checked Hakeem workshop account, Fang Limao venue-planning/insulation perspective and acoustic discussion. Evergreen; omitted legal interpretation, market counts and untested product effectiveness claims."
+    },
+    {
+      "url": "https://www.toryburch.com/en-us/clothing/bottoms/tech-twill-logo-tape-tennis-skirt/159592.html?color=047",
+      "checked_at": "2026-12-20",
+      "notes": "Read original product description and Details for style159592, deep navy: pleats, Double T knit waist tape, concealed side zip, liner ball pocket, polyester shell and polyester/spandex mesh liner. Undated evergreen brand source; outfit pairing is Rally editorial suggestion, not independent testing."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Calendar_image.jpg",
+      "checked_at": "2026-12-20",
+      "notes": "Commons description/license reviewed; Basti93, Pixabay explicit CC0 with Commons license review. Downloaded exact original and visually checked paper calendar/circledSaturday; unrelated dates clearly contextual."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Acoustic_Panels_Office_Ceiling.jpg",
+      "checked_at": "2026-12-20",
+      "notes": "Commons own-work description credits36N63 and CCBYSA4. Exactoriginal downloaded and visually checked ceiling panels; not reported venue or engineering recommendation."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Box_pleats_1.jpg",
+      "checked_at": "2026-12-20",
+      "notes": "Commons description credits maco*nix and Flickr license review CCBYSA2. Exactoriginal downloaded and visually checked striped fabric/boxpleat construction; not brand garment."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "checked_at": "2026-12-20",
+      "notes": "Read license deed permitting reuse; attribution/license links retained, context labels and bilingual alt supplied. Display resizes/crops are disclosed; share-alike terms remain attached where applicable."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-20",
+      "notes": "Read license deed permitting reuse; attribution/license links retained, context labels and bilingual alt supplied. Display resizes/crops are disclosed; share-alike terms remain attached where applicable."
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-20",
+      "notes": "Read license deed permitting reuse; attribution/license links retained, context labels and bilingual alt supplied. Display resizes/crops are disclosed; share-alike terms remain attached where applicable."
+    }
+  ]
+}
