@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-22-141749-0d51a9",
+  "date": "2026-12-22",
+  "created_at": "2026-12-22T14:17:49.897233+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today pairs a firsthand paddle discussion with an Asian league’s expansion ambitions and a women’s track-jacket styling idea. Player impressions, reported plans and brand descriptions each keep their own source labels.",
+  "feedback_note_zh": "今天从球友的球拍实测感受、亚洲联赛的跨境发展设想，以及女款运动夹克的搭配细节切入。个人体验、报道中的计划和品牌描述均保留清晰来源标签。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "Forum perspective: an RPM Jade owner weighs stability against quick hands",
+      "title_zh": "论坛视角：一位 RPM Jade 球友如何权衡稳定感与手上速度",
+      "summary": "Reddit user EliteDragonSlayer describes the Jade 16mm Elongated as stable and controllable, but slower in quick exchanges than the hybrid paddles they now use. Commenter quakerroatmeal reports a more muted feel. These are individual impressions, not measured performance or durability results.",
+      "summary_zh": "Reddit 用户 EliteDragonSlayer 认为 Jade 16mm Elongated 稳定、易控制，但与自己现在使用的混合拍形相比，快速对抗时显得迟缓。评论者 quakerroatmeal 则觉得击球反馈更闷。这些都是个人感受，并非性能或耐久度测试结果。",
+      "why": "A useful demo question: does a paddle you like on drives still feel manageable during fast counters?",
+      "why_zh": "试拍时值得多问一句：底线抽球顺手的球拍，在快速反击时是否也容易操控？",
+      "category": "Paddle knowledge",
+      "source": "Reddit / u/EliteDragonSlayer; u/quakerroatmeal",
+      "url": "https://www.reddit.com/r/Pickleball/comments/1yqa6mo/review_rpm_jade_16mm_elongated",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "forum",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Balance_scale_IMGP9749.jpg",
+        "alt": "Old two-pan balance: context for weighing trade-offs, not RPM testing equipment",
+        "alt_zh": "老式双盘天平：用于表现取舍的情境图，并非 RPM 测试设备",
+        "creator": "Nikodem Nijaki — Balance scale IMGP9749.jpg (2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9749.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "contextual": true
+      },
+      "id": "3c18528f6e99"
+    },
+    {
+      "title": "AEPL looks beyond Taiwan as its first season closes",
+      "title_zh": "AEPL 首季结束，下一步跨境发展仍在筹划",
+      "summary": "Liberty Times reports that AEPL chief executive 張智維 has contacted Hong Kong, Singapore and Malaysia about season two, with business interest also coming from South Korea. He hopes to add overseas teams and touring stops. These are ambitions, not confirmed entries or a published schedule; women’s doubles and mixed doubles featured in the inaugural final.",
+      "summary_zh": "据《自由时报》报道，AEPL 执行长张智维表示，已就第二季接触香港、新加坡和马来西亚，韩国也有企业表达兴趣。他希望引入境外球队，并赴其他地区巡回比赛。目前这些仍是设想，并非已确认的参赛名单或赛历；首季总决赛包含女双与混双。",
+      "why": "Follow the next concrete commitments: participating teams, host venues and a full calendar.",
+      "why_zh": "接下来值得追踪的是具体承诺：参赛球队、举办场馆和完整赛历。",
+      "category": "News",
+      "source": "自由时报 / 吴孟儒",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5679145",
+      "published_at": "2026-12-21",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Yilan_Wufengqi_Waterfall-%E5%AE%9C%E8%98%AD-%E4%BA%94%E5%B3%B0%E6%97%97%E7%80%91%E5%B8%83.jpg",
+        "alt": "Wufengqi Waterfall in Yilan: regional context, not the AEPL final or venue",
+        "alt_zh": "宜兰五峰旗瀑布：地区情境图，并非 AEPL 总决赛或比赛场馆",
+        "creator": "Wl02460852 — Yilan Wufengqi Waterfall (2024)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yilan_Wufengqi_Waterfall-%E5%AE%9C%E8%98%AD-%E4%BA%94%E5%B3%B0%E6%97%97%E7%80%91%E5%B8%83.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "c45e23e4a3f2"
+    },
+    {
+      "title": "FILA’s AVENES jacket uses piping and rib trims to frame a relaxed shape",
+      "title_zh": "FILA AVENES 用滚边与罗纹收口勾勒宽松廓形",
+      "summary": "FILA describes its women’s AVENES jacket with a boxy fit, tonal sleeve piping, contrasting rib trims and a small embroidered chest logo; the listed fabric is 91% polyester and 9% elastane. Rally’s styling idea: repeat the trim color in a simple court bottom for the trip to and from play. This is an undated brand reference, without independent performance testing.",
+      "summary_zh": "FILA 将女款 AVENES 夹克描述为宽松方形廓形，袖部同色滚边、撞色罗纹收口，并配胸前小刺绣标志；标注面料为91%聚酯纤维、9%氨纶。Rally 的搭配建议：用简洁的球场下装呼应收口颜色，作为往返球场的穿搭。这是一则无发布日期的品牌参考，未经独立性能测试。",
+      "why": "Use one repeated accent color to connect a relaxed outer layer with the rest of your court wardrobe.",
+      "why_zh": "重复一种点缀色，就能让宽松外搭与已有球场衣橱产生联系。",
+      "category": "Style",
+      "source": "FILA official shop",
+      "url": "https://www.fila.de/en/Women/Apparel/Jackets/AVENES-boxy-piping-track-jacket-6443324.html",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Zipper_-_Public_Domain_02.jpg",
+        "alt": "Zipper detail: garment-construction context, not a FILA product photograph",
+        "alt_zh": "拉链细节：服装结构情境图，并非 FILA 产品照片",
+        "creator": "Oto Zapletal — Zipper - Public Domain 02.jpg (2016)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zipper_-_Public_Domain_02.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "contextual": true
+      },
+      "id": "1dc32589f780"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/Pickleball/comments/1yqa6mo/review_rpm_jade_16mm_elongated/",
+      "checked_at": "2026-12-22",
+      "notes": "Read accessible original post and attributed comments. OP reports stable feel/control and slower hands relative to hybrids; quakerroatmeal differs on feedback. Relative timestamp visible; exact calendar publication date not independently established, so undated evergreen perspective. No measured swing weight, grit longevity, price, shipping or future-release claims. Distinct firsthand handling angle from Dec15 retailer arrival roundup."
+    },
+    {
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5679145",
+      "checked_at": "2026-12-22",
+      "notes": "Read full original report, byline 吳孟儒 and visible date2026/12/21 11:56. Final paragraphs attribute prospective second-season contacts and overseas-team/touring hopes to CEO張智維. Women doubles/mixed in final verified; no assumed confirmed expansion, growth figures or routine scores. AEPL distinct from previously covered MLP Asia."
+    },
+    {
+      "url": "https://www.fila.de/en/Women/Apparel/Jackets/AVENES-boxy-piping-track-jacket-6443324.html",
+      "checked_at": "2026-12-22",
+      "notes": "Read English original About this product: Egret, women, FAW1430/10010,91polyester9elastane,boxy fit,tonal sleeve piping,contrast rib trims,F-box chest embroidery. Undated evergreen; no launch/stock/price/performance claims. Color-repeat styling is Rally suggestion."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9749.jpg",
+      "checked_at": "2026-12-22",
+      "notes": "Read original Commons file description, creator, date and file-specific reuse license; read license deed. Downloaded exact original to /tmp and visually inspected. Context image only; not the named product/event. Original linked; UI discloses resizing/cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Yilan_Wufengqi_Waterfall-%E5%AE%9C%E8%98%AD-%E4%BA%94%E5%B3%B0%E6%97%97%E7%80%91%E5%B8%83.jpg",
+      "checked_at": "2026-12-22",
+      "notes": "Read original Commons file description, creator, date and file-specific reuse license; read license deed. Downloaded exact original to /tmp and visually inspected. Context image only; not the named product/event. Original linked; UI discloses resizing/cropping."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Zipper_-_Public_Domain_02.jpg",
+      "checked_at": "2026-12-22",
+      "notes": "Read original Commons file description, creator, date and file-specific reuse license; read license deed. Downloaded exact original to /tmp and visually inspected. Context image only; not the named product/event. Original linked; UI discloses resizing/cropping."
+    }
+  ]
+}
