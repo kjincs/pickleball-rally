@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Review collection, source checks, and publishing for Codex-prepared editions. No AI API key."""
 import argparse
+import csv
+import io
 from collections import Counter
 import hashlib
 import json
@@ -18,6 +20,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_TYPES = ['official','reporting','brand','forum','social']
 CATEGORIES = ['Style', 'Community', 'News', 'Trends', 'Paddle knowledge']
+FORMATS = ['brand-profile', 'organization-profile']
 DIRECTIONS = ['More like this', 'Keep the mix', 'Less like this', 'Already seen / repetitive', 'Check the facts or source']
 
 
@@ -103,7 +106,42 @@ def parse_reviews(issues, trusted, editions):
     return sorted(latest.values(), key=lambda r:(r['updated_at'],r['number']))
 
 
+def form_reviews(text, editions, timezone_name):
+    """Read a published form-response CSV using the same rules as GitHub reviews."""
+    issues = []
+    for number, row in enumerate(csv.DictReader(io.StringIO(text.lstrip('\ufeff'))), 1):
+        stamp = None
+        for pattern in ('%m/%d/%Y %H:%M:%S', '%Y-%m-%d %H:%M:%S'):
+            try:
+                stamp = datetime.strptime((row.get('Timestamp') or '').strip(), pattern)
+                break
+            except ValueError:
+                continue
+        if stamp is None:
+            continue
+        updated = stamp.replace(tzinfo=ZoneInfo(timezone_name)).astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        names = ('Edition ID', 'Story ID', 'Score', 'What should we change?', 'Your thoughts')
+        # A leading "### " inside an answer must not be able to imitate another form field.
+        body = '\n\n'.join('### ' + name + '\n\n' + re.sub(r'(?m)^#+\s*', '', (row.get(name) or '').strip()) for name in names)
+        issues.append({'number': number, 'title': '[Review] form', 'user': {'login': f'form-response-{number}'},
+                       'updated_at': updated, 'body': body})
+    return parse_reviews(issues, None, editions)
+
+
+def fetch_form_reviews(config, editions):
+    url = config.get('feedback_form', {}).get('responses_csv_url')
+    if not url:
+        return []
+    try:
+        with urlopen(Request(canonical_url(url), headers={'User-Agent': 'RallyEditorial/1.0'}), timeout=60) as response:
+            text = response.read(5_000_000).decode('utf-8')
+    except (HTTPError, URLError, TimeoutError):
+        raise RuntimeError('Feedback form responses could not be read; previous edition preserved') from None
+    return form_reviews(text, editions, config['timezone'])
+
+
 def fetch_reviews(config, editions):
+    """Return every valid review, oldest first. Callers decide how to weigh age."""
     repo = config['repository']
     token = os.environ.get('GITHUB_TOKEN')
     issues = []
@@ -118,9 +156,59 @@ def fetch_reviews(config, editions):
             break
         page += 1
     trusted = None if config.get('review_mode') == 'open' else [repo.split('/')[0], *config['trusted_reviewers']]
-    # A rolling window prevents very old preferences from overpowering current feedback.
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=42)).isoformat().replace('+00:00','Z')
-    return [r for r in parse_reviews(issues,trusted,editions) if r['updated_at'] >= cutoff]
+    reviews = parse_reviews(issues,trusted,editions) + (fetch_form_reviews(config,editions) if trusted is None else [])
+    return sorted(reviews, key=lambda r: (r['updated_at'], r['number']))
+
+
+def split_reviews(reviews, now, days=42):
+    """Recent feedback leads; earlier feedback stays visible instead of expiring."""
+    cutoff = (now - timedelta(days=days)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    return [r for r in reviews if r['updated_at'] >= cutoff], [r for r in reviews if r['updated_at'] < cutoff]
+
+
+def check_format(story):
+    """Profiles carry a few labeled facts; ordinary stories need neither field."""
+    if story.get('format') is None:
+        if story.get('details'):
+            raise ValueError('Details are only for profiles')
+        return
+    details = story.get('details')
+    if story['format'] not in FORMATS or not isinstance(details, list) or not 2 <= len(details) <= 4:
+        raise ValueError('A profile needs a known format and 2-4 details')
+    for item in details:
+        for key, limit in [('label',40),('label_zh',40),('text',400),('text_zh',400)]:
+            if not isinstance(item.get(key), str) or not item[key].strip() or len(item[key]) > limit:
+                raise ValueError('Invalid profile detail')
+
+
+def check_illustration(story):
+    image = story.get('image')
+    if not image or image.get('type') != 'illustration':
+        return
+    if not re.fullmatch(r'assets/illustrations/[A-Za-z0-9_-]+\.svg', image.get('src', '')) or not (ROOT / image['src']).is_file():
+        raise ValueError('Illustration file is missing')
+    if not image.get('alt') or not image.get('alt_zh'):
+        raise ValueError('Illustration needs bilingual alt text')
+
+
+def is_brand_style(story):
+    return story['category'] == 'Style' and story.get('source_type') == 'brand' and story.get('format') != 'brand-profile'
+
+
+def recent_stories(editions, today, days):
+    cutoff = today - timedelta(days=days - 1)
+    return [s for e in editions if not e.get('seed') and cutoff <= date.fromisoformat(e['date']) <= today for s in e['stories']]
+
+
+def series_status(editions, today, config):
+    """Tell the research task which profile is due and how much brand Style room remains."""
+    editions = list(editions)
+    week = recent_stories(editions, today, 7)
+    recent = recent_stories(editions, today, config.get('profile_every_days', 7))
+    used = sum(is_brand_style(s) for s in week)
+    return {'brand_style_last_7_days': used,
+            'brand_style_slots_left': max(0, config.get('max_brand_style_per_week', 2) - used),
+            'profiles_due': [f for f in FORMATS if not any(s.get('format') == f for s in recent)]}
 
 
 def checked_stories(candidates, cited, previous, today, max_age):
@@ -145,6 +233,8 @@ def checked_stories(candidates, cited, previous, today, max_age):
             for key,limit in [('title_zh',110),('summary_zh',500),('why_zh',220),('title',110),('summary',500),('why',220),('source',100)]:
                 if not isinstance(s.get(key),str) or not s[key].strip() or len(s[key]) > limit:
                     raise ValueError('Invalid story field')
+            check_format(s)
+            check_illustration(s)
             s['url'] = url
             s['id'] = hashlib.sha256(url.encode()).hexdigest()[:12]
             seen.add(url)
@@ -172,10 +262,13 @@ def coverage_summary(editions, today, days=14):
 def context_snapshot(config):
     index = load('data/index.json')
     editions = {eid: load(f'data/editions/{eid}.json') for eid in index['editions']}
-    reviews = fetch_reviews(config, editions)
     now = datetime.now(timezone.utc)
+    recent, earlier = split_reviews(fetch_reviews(config, editions), now)
+    today = now.astimezone(ZoneInfo(config['timezone'])).date()
     return {'collected_at': now.isoformat(), 'today': str(now.astimezone(ZoneInfo(config['timezone'])).date()),
-            'config': config, 'preferences': load('data/preferences.json'), 'reviews': reviews,
+            'config': config, 'preferences': load('data/preferences.json'), 'reviews': recent,
+            'earlier_reviews': earlier, 'review_count': len(recent) + len(earlier),
+            'series': series_status(editions.values(), today, config),
             'coverage_last_14_days': coverage_summary(editions.values(), now.astimezone(ZoneInfo(config['timezone'])).date()),
             'previous_stories': [{'title':s['title'],'url':s['url']} for e in editions.values() for s in e['stories']]}
 
@@ -183,7 +276,8 @@ def context_snapshot(config):
 def publish_draft(draft, config):
     """Publish research prepared in Codex. No AI API call or key is used."""
     index = load('data/index.json')
-    previous = {canonical_url(s['url']) for eid in index['editions'] for s in load(f'data/editions/{eid}.json')['stories']}
+    archive = [load(f'data/editions/{eid}.json') for eid in index['editions']]
+    previous = {canonical_url(s['url']) for e in archive for s in e['stories']}
     now = datetime.now(timezone.utc)
     today = now.astimezone(ZoneInfo(config['timezone'])).date()
     if draft.get('date') != str(today):
@@ -199,6 +293,12 @@ def publish_draft(draft, config):
         raise ValueError('Draft exceeds configured edition size')
     if sum(s['source_type'] in ('forum','social') for s in stories) > config.get('max_community_stories',2):
         raise ValueError('Too many community perspectives')
+    brand_style = sum(is_brand_style(s) for s in stories)
+    limit = config.get('max_brand_style_per_week', 2)
+    if brand_style and brand_style + sum(is_brand_style(s) for s in recent_stories(archive, today, 7)) > limit:
+        raise ValueError(f'More than {limit} brand product Style stories in 7 days; use a styling idea, reporting or a brand profile, or leave Style out')
+    if sum(bool(s.get('format')) for s in stories) > 1:
+        raise ValueError('Publish at most one profile per edition')
     for key in ('feedback_note','feedback_note_zh'):
         if not isinstance(draft.get(key),str) or not draft[key].strip() or len(draft[key]) > 500:
             raise ValueError('Bilingual feedback notes are required')
@@ -242,6 +342,8 @@ def validate_site():
             if s['category'] not in CATEGORIES or s['id'] in ids:
                 raise ValueError('Invalid story category or duplicate ID')
             ids.add(s['id'])
+            check_format(s)
+            check_illustration(s)
             if s.get('source_type') not in SOURCE_TYPES or s.get('source_language') not in ('en','zh'):
                 raise ValueError('Invalid source context')
             for field in ('title','summary','why','source','title_zh','summary_zh','why_zh'):

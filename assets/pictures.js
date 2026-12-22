@@ -2,23 +2,25 @@
 // Source and reuse details were checked on 2026-11-29. These are contextual
 // photographs, never photographs of an article's event or named participants.
 const rallyPictures = {
-  courts: {
-    src:'assets/photos/outdoor-courts.jpg',
-    alt:'An aerial view of two outdoor pickleball courts',
-    alt_zh:'两片室外匹克球场的俯视照片',
-    creator:'Wikideas1',
-    source_url:'https://commons.wikimedia.org/wiki/File:Outdoor_pickleball_courts.jpg',
-    license:'CC0 1.0', license_url:'https://creativecommons.org/publicdomain/zero/1.0/',
-    contextual:true
+  "courts": {
+    "src": "assets/photos/outdoor-courts.jpg",
+    "alt": "An aerial view of two outdoor pickleball courts",
+    "alt_zh": "两片室外匹克球场的俯视照片",
+    "creator": "Wikideas1",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Outdoor_pickleball_courts.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "contextual": true
   },
-  balls: {
-    src:'assets/photos/pickleballs-on-court.jpg',
-    alt:'Yellow pickleballs on a blue court with a net and trees behind',
-    alt_zh:'蓝色球场上散落的黄色匹克球，后方可见球网与树木',
-    creator:'Stephen James Hall',
-    source_url:'https://commons.wikimedia.org/wiki/File:Pickleballs_on_Court.jpg',
-    license:'CC0 1.0', license_url:'https://creativecommons.org/publicdomain/zero/1.0/',
-    contextual:true
+  "balls": {
+    "src": "assets/photos/pickleballs-on-court.jpg",
+    "alt": "Yellow pickleballs on a blue court with a net and trees behind",
+    "alt_zh": "蓝色球场上散落的黄色匹克球，后方可见球网与树木",
+    "creator": "Stephen James Hall",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pickleballs_on_Court.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "contextual": true
   }
 };
 const rallyStoryArt = {
@@ -383,7 +385,13 @@ const rallyStoryArt = {
     "type": "illustration"
   }
 };
+function illustrationForStory(s) {
+  const image=s.image;
+  if(rallyStoryArt[s.id]) return rallyStoryArt[s.id];
+  return image && image.type==='illustration' && /^assets\/illustrations\/[A-Za-z0-9_-]+\.svg$/.test(image.src) ? image : null;
+}
 function pictureForStory(s) {
+  if(s.image && s.image.type==='illustration') return null;
   if(s.image) return s.image;
   if(s.id==='8b9672dc8c69') return rallyPictures.courts;
   if(s.id==='9817eea9f8d2') return rallyPictures.balls;

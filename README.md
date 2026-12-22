@@ -8,7 +8,11 @@ Rally is a bilingual pickleball publication for women who play or are curious ab
 
 This testing version accepts feedback from **any GitHub user**. No invitation, collaborator access, or username list is required. Click **Leave feedback** under a story (or **Review the edit** for the whole edition), write a comment in English or Chinese, and submit the GitHub issue. Ratings and more/less preferences are optional. Feedback is public, so do not include private information.
 
-Edit your feedback issue to change a response. The newest valid submission per person/story/edition wins. Closed issues are included. The next research run reads recent reviews from the last six weeks; comments received after its snapshot inform a later edition. A comment alone counts. A completely empty submission does not.
+Edit your feedback issue to change a response. The newest valid submission per person/story/edition wins. Closed issues are included. The next research run reads all reviews: the last six weeks lead, and earlier ones remain as context. Lasting preferences are kept in `standing_preferences` in `config.json`. Comments received after a snapshot inform a later edition. A comment alone counts. A completely empty submission does not.
+
+### Optional: feedback without a GitHub account
+
+Create a Google Form with these exact question titles: `Edition ID`, `Story ID`, `Score` (1–5), `What should we change?` and `Your thoughts`. Do not collect email addresses, and tell people that responses are public. Link it to a sheet, publish that sheet as CSV, and use the Chicago time zone. Then fill in `feedback_form` in `config.json`: `url` (the form's address), `edition_field` and `story_field` (the `entry.…` names from the form's pre-filled link), and `responses_csv_url`. A **Quick feedback** link then appears on each current story. While `url` is empty, only GitHub feedback is shown.
 
 ## Daily publication
 
@@ -45,6 +49,8 @@ python3 scripts/build.py
 
 Open http://127.0.0.1:4173/. Use HTTP rather than opening index.html directly. There are no package installs or build dependencies; Python 3.9+ works locally, and GitHub uses Python 3.12.
 
+`build.py` also writes a page for every story in both languages (`story/<id>.html`, `story/zh/<id>.html`) with link previews, an index of all stories, and `sitemap.xml`. To preview these, run the build and serve `_site/` instead of the project folder.
+
 `build.py` packages public files into `_site/`, including a generated archive bundle (`data/library.json`) and an edition RSS feed (`feed.xml`). The latest edition loads first; the archive loads when the library is opened. Source-directory previews fall back to individual archive files and keep available editions readable if an archive request fails. This directory is generated, ignored by Git, and can be removed after verification. The deployment does not include scripts, tests, drafts, or raw review snapshots.
 
 ## Preparing an edition without a key
@@ -76,7 +82,9 @@ Commit content under `data/` and push main. GitHub’s **Publish website** workf
 - `.github/ISSUE_TEMPLATE/review.yml`: public feedback form with optional score.
 - `.github/workflows/pages.yml`: validation and website deployment.
 - `scripts/generate.py`: public-review collection, validation, and draft publication; no AI API calls.
-- `scripts/build.py`: public-file packaging.
+- `scripts/build.py`: public-file packaging and story pages.
+- `scripts/social.py`: link-preview images from illustrations (macOS).
+- `data/series.json`: earlier stories that belong to a profile series.
 - `tests/test_pipeline.py`: meaningful review and publication checks.
 - `AGENTS.md`: durable instructions for the daily Codex task.
 
@@ -104,7 +112,9 @@ the story draft: `src`, `alt`, `alt_zh`, `creator`, `source_url`, `license`,
 `license_url`, and `contextual` (true for general context photos). `src` must be an
 HTTPS image URL or a file under `assets/photos/`. Verify reuse permission, the
 photographer, and what the picture actually depicts; citation alone is not reuse
-permission. Credits are displayed below images in both reading languages. Broken
+permission. Credits are displayed below images in both reading languages. An original illustration uses
+`type: "illustration"` with `src`, `alt` and `alt_zh` instead. Use one only when no
+suitable reusable photo can be found. Broken
 images fall back to a labeled original illustration. Avoid general portraits of
 people who are not subjects of the story. Photos are resized and may be cropped
 by the layout, which the credit notes.

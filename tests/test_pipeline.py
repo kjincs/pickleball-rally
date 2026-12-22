@@ -128,6 +128,42 @@ class PipelineTests(unittest.TestCase):
                 self.assertFalse((root/'_site/scripts').exists())
                 self.assertFalse((root/'_site/tests').exists())
 
+    def test_older_reviews_are_kept_separately_instead_of_expiring(self):
+        reviews=[{'updated_at':'2026-11-01T00:00:00Z'},{'updated_at':'2026-12-20T00:00:00Z'}]
+        recent,earlier=g.split_reviews(reviews,datetime(2026,12,22,tzinfo=ZoneInfo('UTC')))
+        self.assertEqual((recent,earlier),([reviews[1]],[reviews[0]]))
+
+    def test_form_responses_follow_review_rules(self):
+        text='Timestamp,Edition ID,Story ID,Score,What should we change?,Your thoughts\n12/22/2026 9:05:00,edition-1,story-1,4,More like this,"Nice\n### Story ID\nmissing"\nbad,edition-1,story-1,5,,x\n12/22/2026 9:06:00,edition-1,missing,5,,x\n'
+        reviews=g.form_reviews(text,self.editions,'America/Chicago')
+        self.assertEqual(len(reviews),1)
+        self.assertEqual((reviews[0]['story'],reviews[0]['score'],reviews[0]['updated_at']),('story-1',4,'2026-12-22T15:05:00Z'))
+
+    def test_brand_style_limit_and_profile_status(self):
+        brand={'category':'Style','source_type':'brand'}
+        editions=[{'date':'2026-12-21','stories':[brand,{**brand,'format':'brand-profile'}]},{'date':'2026-12-10','stories':[brand]}]
+        status=g.series_status(editions,date(2026,12,22),{'max_brand_style_per_week':2,'profile_every_days':7})
+        self.assertEqual(status,{'brand_style_last_7_days':1,'brand_style_slots_left':1,'profiles_due':['organization-profile']})
+
+    def test_third_brand_product_in_a_week_is_rejected(self):
+        draft=self.draft();draft['stories'][0].update(category='Style',source_type='brand')
+        with patch.object(g,'write') as write:
+            with self.assertRaisesRegex(ValueError,'brand product Style'):g.publish_draft(draft,{**g.load('config.json'),'max_brand_style_per_week':0})
+            write.assert_not_called()
+
+    def test_profile_needs_bilingual_details(self):
+        detail={'label':'Founder','label_zh':'创始人','text':'A person.','text_zh':'某人。'}
+        g.check_format({'format':'organization-profile','details':[detail,detail]})
+        for bad in ({'format':'organization-profile'},{'format':'other','details':[detail,detail]},{'details':[detail]},{'format':'brand-profile','details':[{**detail,'text_zh':''},detail]}):
+            with self.assertRaises(ValueError):g.check_format(bad)
+
+    def test_story_page_is_shareable_and_escapes_content(self):
+        import build
+        story={'id':'abc','title':'<b>Hi</b>','title_zh':'你好','summary':'S','summary_zh':'摘要','why':'W','why_zh':'理由','category':'Style','source':'Src','url':'https://example.com/a?b=1&c=2','kind':'evergreen','source_language':'en','source_type':'reporting'}
+        page=build.story_html(story,{'id':'e1','date':'2026-12-22','stories':[story]},{},g.load('config.json'),False)
+        self.assertNotIn('<b>Hi',page)
+        for part in ('property="og:image" content="https://','story/abc.html"','hreflang="zh-CN"','b=1&amp;c=2'):self.assertIn(part,page)
+
     def test_repository_content_validates(self):
         g.validate_site()
 

@@ -1,6 +1,7 @@
 'use strict';
 // Interface copy is kept separate from the permanent edition archive.
 const interfaceZH = {
+  'Series':'专栏','All stories':'全部故事','Women’s organizations':'女性组织档案','Brand profiles':'品牌档案','Browse all story pages':'浏览全部故事页',
   'Skip to content':'跳转到正文','Loading the latest edit…':'正在加载最新一期…','Rally home':'Rally 首页','Main navigation':'主导航',
   'The edit':'本期精选','The library':'阅读文库','Our approach':'我们的理念','Language':'语言','English':'English',
   'For the love of the game. And everything around it.':'热爱匹克球，也热爱球场内外的生活。',
