@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-23-142353-5e78ad",
+  "date": "2026-12-23",
+  "created_at": "2026-12-23T14:23:53.282042+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today connects a new college competition pathway with China’s provincial sports infrastructure and a women-led national grantmaker. The mix follows reader interest in meaningful industry development while making room for the people and resources behind participation.",
+  "feedback_note_zh": "今天从新的大学赛事路径、中国省级运动发展机制，以及女性创办的全国性资助组织切入。回应读者对行业实质进展的兴趣，也关注持续参与背后的人与资源。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "College pickleball sets four spring Super Regionals on the road to Nationals",
+      "title_zh": "美国大学匹克球公布春季四站超级区域赛，通向全国赛",
+      "summary": "DUPR lists four spring 2027 Super Regionals for the JOOLA-powered College Pickleball Tour, from January 30–31 in Macon to March 6–7 in Fresno. Each offers three guaranteed Nationals bids. Nationals run April 8–11 at Life Time Peachtree Corners, Georgia, with 64 bids available for the season. The Houston venue remains to be announced.",
+      "summary_zh": "DUPR 公布 JOOLA 冠名支持的美国大学匹克球巡回赛 2027 年春季四站超级区域赛：从 1 月 30—31 日的梅肯站，到 3 月 6—7 日的弗雷斯诺站。每站提供三个全国赛直通名额；本赛季全国赛共设 64 个席位，将于 4 月 8—11 日在佐治亚州 Life Time Peachtree Corners 举行。休斯敦站场馆尚待公布。",
+      "why": "A concrete college competition pathway to watch; teams should check spring-semester eligibility before registering.",
+      "why_zh": "这是一条值得关注的大学赛事晋级路径；球队报名前应核对春季学期的参赛资格。",
+      "category": "News",
+      "source": "DUPR / College Pickleball Tour",
+      "url": "https://www.dupr.com/post/spring-2027-college-pickleball-schedule-super-regionals",
+      "published_at": "2026-12-22",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Team_Misawa_participates_in_the_Japan%E2%80%93U_S_Sport_Exchange_Pickleball_2025_%289435924%29.jpg",
+        "alt": "A player returns a ball at the 2025 Japan–U.S. exchange in Misawa; context photo, not the college tour",
+        "alt_zh": "2025 年三泽日美交流活动中，一位球员挥拍回球；为运动情境图，并非大学巡回赛现场",
+        "creator": "Senior Airman Patrick Boyle / U.S. Air Force — Japan–U.S. Sport Exchange (2025)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Team_Misawa_participates_in_the_Japan%E2%80%93U_S_Sport_Exchange_Pickleball_2025_(9435924).jpg",
+        "license": "Public domain · U.S. Air Force",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force",
+        "contextual": true
+      },
+      "id": "c265b1529dd0"
+    },
+    {
+      "title": "A Shandong report traces the institutions behind a province-wide pickleball network",
+      "title_zh": "大众新闻观察：山东如何把匹克球热度接入全省组织网络",
+      "summary": "Dazhong News reporter Yu Xiaobo describes a provincial association coordinating promotion standards, competition rules and training pathways. The December report counts associations in 12 cities and 54 counties or districts, alongside about 2,100 courts. It also follows a provincial league linking sport with tourism and shopping venues. These are reported Shandong figures, not national totals.",
+      "summary_zh": "大众新闻记者于晓波梳理山东省级协会如何协调推广标准、赛事规则和人才培养路径。12 月的报道统计，全省已有 12 个市、54 个区县成立协会，场地约 2100 片，并介绍省级联赛与景区、商业综合体联动的做法。这些是报道中的山东数据，并非全国统计。",
+      "why": "The useful industry question is how coordination turns scattered play into recurring participation and a durable event system.",
+      "why_zh": "值得行业关注的是：组织协调如何把零散约球转化为持续参与和可延续的赛事体系。",
+      "category": "Trends",
+      "source": "大众新闻 / 于晓波（大众网刊载）",
+      "url": "https://www.dzwww.com/news/wtxw/202612/t20261222_18410661.htm",
+      "published_at": "2026-12-22",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Shandong_Provincial_Stadium_20251224.jpg",
+        "alt": "Aerial view of Shandong Provincial Stadium in Jinan in 2025; regional sports-center context, not a pickleball court or event",
+        "alt_zh": "2025 年济南山东省体育中心体育场航拍；为报道所涉地区的体育中心配图，并非匹克球场或赛事现场",
+        "creator": "Steven Sun — Shandong Provincial Stadium 20251224.jpg / Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shandong_Provincial_Stadium_20251224.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "146973788072"
+    },
+    {
+      "title": "Organization profile: Susan Swern’s Pickleball for Good funds access beyond gear",
+      "title_zh": "组织档案：Susan Swern 创办的 Pickleball for Good，为参与机会提供支持",
+      "summary": "Founder and board president Susan Swern combined philanthropy, pickleball and environmental interests in Pickleball for Good. The organization describes a nationwide grantmaking approach for nonprofits and community groups, addressing gaps in access to recreational play. Its mission also includes partnerships and a volunteer network.",
+      "summary_zh": "创始人兼理事会主席 Susan Swern 将公益、匹克球和环保兴趣结合，创办 Pickleball for Good。该组织介绍，其通过面向非营利机构和社区组织的全国性资助，改善休闲匹克球的参与条件；合作伙伴与志愿者网络也是其使命的一部分。",
+      "why": "A women-led organization broadens the community story from arranging games to supporting the resources that make play possible.",
+      "why_zh": "这个由女性领导的组织，将社群视角从组织球局延伸到支持参与运动所需的资源。",
+      "category": "Community",
+      "source": "Pickleball for Good / About",
+      "url": "https://pickleballforgood.org/about",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "format": "organization-profile",
+      "details": [
+        {
+          "label": "Founder",
+          "label_zh": "谁创办",
+          "text": "Susan Swern, a nonprofit development professional and board president.",
+          "text_zh": "Susan Swern，具有非营利机构发展工作背景，现任理事会主席。"
+        },
+        {
+          "label": "Why it exists",
+          "label_zh": "为何成立",
+          "text": "It identifies gaps in courts, instruction, adaptive equipment and program support.",
+          "text_zh": "该组织关注球场、教学、适应性器材和项目支持方面的资源缺口。"
+        },
+        {
+          "label": "What it hopes to achieve",
+          "label_zh": "希望实现什么",
+          "text": "Wider access through grants and partnerships, alongside its GoGreen Pickleball initiatives.",
+          "text_zh": "通过资助与合作扩大参与机会，同时推进 GoGreen Pickleball 环保倡议。"
+        }
+      ],
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Pickleball_Players.jpg",
+        "alt": "Four recreational players rally in The Villages in 2017; context photo, not a Pickleball for Good program",
+        "alt_zh": "2017 年 The Villages 的四位休闲球友正在对打；为参与运动的情境图，并非 Pickleball for Good 项目现场",
+        "creator": "TheVillagesFL — Pickleball Players.jpg (2017)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pickleball_Players.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "73586abc1eba"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dupr.com/post/spring-2027-college-pickleball-schedule-super-regionals",
+      "checked_at": "2026-12-23",
+      "notes": "Read the full original dated December 22, 2026: four spring Super Regionals, Jan30–31 Macon, Feb20–21 Richmond, Feb27–28 Houston venue TBD, Mar6–7 Fresno; three guaranteed bids per Super Regional; 64 Nationals bids in the season, Apr8–11 Life Time Peachtree Corners. Read eligibility section; no claim that JOOLA sponsorship or eligibility rules are newly introduced."
+    },
+    {
+      "url": "https://www.dzwww.com/news/wtxw/202612/t20261222_18410661.htm",
+      "checked_at": "2026-12-23",
+      "notes": "Read complete original publisher HTML via curl after web extraction failed. Visible publication stamp Dec22 2026 16:27, source Dazhong News, by reporter 于晓波. Checked provincial coordination, association founding Sep7 2025, 12 city and 54 county/district associations, approximately2100 courts, league/tourism/commercial-venue links. Avoided unsupported national market estimates, safety claims, promotional first/best claims and treating year-end targets as achieved. Distinct provincial institutional investigation, not a match recap or repeat of Dec17 national Xinhua report."
+    },
+    {
+      "url": "https://pickleballforgood.org/about/",
+      "checked_at": "2026-12-23",
+      "notes": "Read original About page mission, why, national grantmaking description, volunteer board and founder Susan Swern biography; she combines philanthropy, pickleball and environmental interests. Verified founder/board-president title and court/instructor/adaptive-equipment/program gaps. Undated evergreen profile; mission and goals attributed to organization, no claim of grant amounts, verified outcomes, founding date or clinical benefits. National reach and distinctive grantmaking/environment mission; not the previously covered National Women’s Pickleball Foundation."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Team_Misawa_participates_in_the_Japan%E2%80%93U_S_Sport_Exchange_Pickleball_2025_(9435924).jpg",
+      "checked_at": "2026-12-23",
+      "notes": "Read Commons file-specific description, author, original-file link and PD-USGov-Military-Air_Force rights statement: Senior Airman Patrick Boyle/U.S. Air Force, Dec6 2025 Misawa Japan–US sport exchange, VIRIN251206-F-EP621-1297. Downloaded exact original to /tmp and visually checked indoor player returning ball. Public-domain federal work; contextual only, not a collegiate player/event. Image not used in archive."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Shandong_Provincial_Stadium_20251224.jpg",
+      "checked_at": "2026-12-23",
+      "notes": "Read original Commons HTML file description, author and rights via curl: Steven Sun, own work, Dec24 2025, Shandong Provincial Stadium in Jinan, CC BY-SA4.0; read license deed. Downloaded exact original and inspected aerial stadium image. Sports-center/regional context only, explicitly not pickleball courts or current event; full author/title/source/license and UI resize/crop disclosure retained. Image not used in archive."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pickleball_Players.jpg",
+      "checked_at": "2026-12-23",
+      "notes": "Read original Commons description/author/license: TheVillagesFL, Pickleball Players.jpg, Mar31 2017, CC BY-SA4.0 with Wikimedia VRT permission ticket2018013010007231. Read license deed; downloaded original and visually checked four recreational players rallying. Context only, not foundation members or grantees; full credit/source/license and UI crop disclosure retained. Image not used in archive. Preferred this recognizable group-play image over excavator-only court construction photo."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-23",
+      "notes": "Read deed: commercial sharing/adaptation allowed with attribution, source/license links, indication of changes and ShareAlike for adaptations. Use original image URLs; UI discloses resize/cropping; retained license and creator/title credits."
+    }
+  ]
+}
