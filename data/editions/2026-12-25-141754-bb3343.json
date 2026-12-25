@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-25-141754-bb3343",
+  "date": "2026-12-25",
+  "created_at": "2026-12-25T14:17:54.687956+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today pairs a fresh paddle design with a closer look at a print-led courtwear brand and Chinese reporting on the businesses behind the gear. We distinguish manufacturer promises from evidence and company interviews from market-wide data.",
+  "feedback_note_zh": "今天关注新球拍设计、以印花见长的球场服装品牌，以及中文报道中装备背后的企业。我们区分厂商承诺与证据，也区分企业访谈与全市场数据。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "RPM Diesel starts shipping with a squared face and a shorter grip",
+      "title_zh": "RPM Diesel 开始发货：方肩拍面与短握柄的取舍",
+      "summary": "The Dink reports that RPM began shipping the Diesel on December 20. RPM lists a 16.1 × 7.9-inch outline, 16mm mostly-EPP foam core and 4.75-inch grip. The design puts more of the paddle into the hitting face. Its spin and durability promises remain manufacturer claims; The Dink discloses a commercial relationship with RPM.",
+      "summary_zh": "The Dink 报道，RPM 于12月20日开始发货 Diesel。RPM 当前列出的规格为长16.1英寸、宽7.9英寸，16毫米以 EPP 泡棉为主的内芯，以及4.75英寸握柄。这种设计把更多空间留给拍面。旋转与耐用性承诺仍属厂商主张；The Dink 已披露与 RPM 的商业关系。",
+      "why": "A fresh shape experiment worth trying in hand, especially for a two-handed backhand. Check grip space and handling rather than treating a larger face as a guaranteed upgrade.",
+      "why_zh": "这是值得上手试打的新拍形实验，双手反拍球友尤其应检查握柄空间与操控感，不宜把更大拍面直接等同于升级。",
+      "category": "Paddle knowledge",
+      "source": "The Dink / David Selig (RPM commercial relationship)",
+      "url": "https://www.thedinkpickleball.com/rpm-diesel-paddle",
+      "published_at": "2026-12-21",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/35775671/pexels-photo-35775671.jpeg",
+        "alt": "Context photo: a checkered paddle hangs on a court fence; this is not the RPM Diesel.",
+        "alt_zh": "主题配图：一支格纹球拍挂在球场围网上，并非 RPM Diesel。",
+        "creator": "Jessie Kiermayr",
+        "source_url": "https://www.pexels.com/photo/pickleball-paddle-hanging-on-fence-at-night-35775671/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "739ed48d186d"
+    },
+    {
+      "title": "Brand profile: SKYblue builds its court identity around statement prints",
+      "title_zh": "品牌档案：SKYblue 用醒目印花建立球场风格",
+      "summary": "SKYblue presents a colorful, European-influenced alternative to restrained court dressing. Its range spans leggings, capris, skorts and tops, with print families repeated across different pieces. The lesson for a pickleball wardrobe is visual: pick a pattern you enjoy, then choose the silhouette you want to play in.",
+      "summary_zh": "SKYblue 以鲜明色彩和欧洲风格影响，呈现有别于低调配色的球场穿搭。其品类涵盖紧身长裤、七分裤、运动裙裤及上衣，并把同组印花延伸到不同单品。对匹克球穿搭的启发在于视觉表达：先选喜欢的图案，再选适合自己打球的轮廓。",
+      "why": "Rally styling idea: let one printed bottom lead and repeat one of its colors in a plain top. This is a design lesson, with fit and movement still worth checking in person.",
+      "why_zh": "Rally 搭配建议：以一件印花下装为主角，用纯色上衣呼应其中一种颜色。这里讨论设计，合身度与活动空间仍需亲自确认。",
+      "category": "Style",
+      "format": "brand-profile",
+      "source": "SKYblue Pickleball (brand perspective)",
+      "url": "https://skybluepickleball.com/pages/pickleball-apparel-design-development",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "details": [
+        {
+          "label": "Who is behind it",
+          "label_zh": "品牌背后",
+          "text": "The brand names Petra Michael as co-founder and CEO; its ambassador page is signed by co-founders Petra and Shawn. Its own account describes fashion-design training in Rome.",
+          "text_zh": "品牌称 Petra Michael 为联合创始人兼首席执行官；大使页面由联合创始人 Petra 和 Shawn 署名。品牌自述提到在罗马学习服装设计的经历。"
+        },
+        {
+          "label": "Print, then proportion",
+          "label_zh": "先看印花，再选比例",
+          "text": "Its guide distinguishes mid-calf capris, ankle-length leggings and a skirt over capris. A shared motif can therefore work across different coverage preferences.",
+          "text_zh": "品牌指南区分了至小腿中部的七分裤、及踝紧身裤，以及裙装叠加七分裤的款式。同一组图案因此可以对应不同的覆盖偏好。"
+        },
+        {
+          "label": "Design is a process",
+          "label_zh": "设计不止于图案",
+          "text": "SKYblue describes concept work, fabric selection, pattern-making and sample review. Those are useful questions to ask any courtwear brand; they do not establish independently tested performance.",
+          "text_zh": "SKYblue 描述了构思、选料、制版与样衣评估流程。这些也是了解任何球场服装品牌时值得询问的环节，但不等同于独立性能测试。"
+        }
+      ],
+      "image": {
+        "src": "https://images.pexels.com/photos/3758148/pexels-photo-3758148.jpeg?auto=compress&fit=crop&crop=bottom&w=1200&h=750",
+        "alt": "Context photo: printed leggings with a plain lavender top during indoor yoga; not SKYblue clothing or a brand representative.",
+        "alt_zh": "主题配图：室内瑜伽场景中的印花紧身裤与淡紫色纯色上衣，并非 SKYblue 服装或品牌代表。",
+        "creator": "Alexy Almond",
+        "source_url": "https://www.pexels.com/photo/photo-of-woman-wearing-black-printed-leggings-3758148/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "6590e85e3a9e"
+    },
+    {
+      "title": "A Chinese manufacturing report traces the shift from export orders to homegrown paddle brands",
+      "title_zh": "从外贸代工到本土品牌：一篇中文报道里的球拍生意变化",
+      "summary": "Economic Observer interviews Gaochi Sports head Zhu Haiqiang, who says domestic orders now account for 20–30% of its capacity, though exports remain its main business. PaceGlide founder Zhang Jingxue describes family accessibility as part of the sport’s appeal and sees room for new brands. These are company accounts, not a market-wide sales measure.",
+      "summary_zh": "《经济观察报》采访高驰体育负责人朱海强：他称内销订单目前占公司产能的20%—30%，但外贸仍是主力。佩斯格莱创始人张靖雪则谈到家庭成员能够一起参与的吸引力，以及新品牌仍有发展空间。这些属于受访企业的观察，并非全市场销量统计。",
+      "why": "Look beyond launch claims to who makes paddles and how brands find buyers. The family lens adds a different perspective on demand without assuming one factory represents China.",
+      "why_zh": "除了新品卖点，也看看谁在造拍、品牌如何找到买家。家庭参与视角有助于理解需求，但不能用一家工厂代表整个中国市场。",
+      "category": "Trends",
+      "source": "经济观察报 / 郑淯心",
+      "url": "https://www.eeo.com.cn/2026/1219/1132729.shtml",
+      "published_at": "2026-12-19",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/17299531/pexels-photo-17299531.jpeg",
+        "alt": "Context photo: a black paddle and yellow ball on a blue court; not products from the interviewed companies.",
+        "alt_zh": "主题配图：蓝色球场上的黑色球拍与黄色球，并非受访企业的产品。",
+        "creator": "Mason Tuttle",
+        "source_url": "https://www.pexels.com/photo/pickleball-paddle-on-blue-background-17299531/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "b077df1dd7d7"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.thedinkpickleball.com/rpm-diesel-paddle/",
+      "checked_at": "2026-12-25",
+      "notes": "Read full December 21 article by David Selig: shipping began Dec20, squared outline/short-handle design, listed specs and commercial disclosure. Article says grip4.5in; current RPM page says4.75in, so summary explicitly uses current maker specification. Omitted prices, unverified superiority, affiliate links and founder anecdotes."
+    },
+    {
+      "url": "https://rpmpb.com/products/rpm-diesel-1-16mm-pickleball-paddle",
+      "checked_at": "2026-12-25",
+      "notes": "Read Overview/Product details/Story/Features:16.1x7.9in,16mm,mostlyEPP,grip4.75in,listed8.2–8.5oz. Spin/durability claims are manufacturer promises, not adopted as tested facts. No exact launch date inferred from undated product page."
+    },
+    {
+      "url": "https://equipment.usapickleball.org/paddle-list/entry/13813/?pagenum=5",
+      "checked_at": "2026-12-25",
+      "notes": "Read official entry: RPM Diesel1 16mmElongated,Pass,added10/05/2026,EPP,LargeRectangle. Did not infer UPA-A approval or treat certification date as launch."
+    },
+    {
+      "url": "https://skybluepickleball.com/pages/pickleball-apparel-design-development",
+      "checked_at": "2026-12-25",
+      "notes": "Read full custom-design page including concept,fabric selection,pattern-making,sample review and garment range. Undated evergreen brand profile; no independent fabric/protection/performance claims."
+    },
+    {
+      "url": "https://skybluepickleball.com/",
+      "checked_at": "2026-12-25",
+      "notes": "Read current homepage: bold/colorful visual positioning,print families,leggings/capris and collections. Brand tone presented as its own perspective; no new-launch or availability claim."
+    },
+    {
+      "url": "https://skybluepickleball.com/blogs/news/pickleball-gift-guide",
+      "checked_at": "2026-12-25",
+      "notes": "Read original full HTML via curl after extractor failed: datedNov1,2026;midcalf capris,ankleleggings,skirtedcapris,matchingprints. Used evergreen silhouette comparison; omitted expired holiday deadlines,prices and UV claims."
+    },
+    {
+      "url": "https://skybluepickleball.com/pages/skyblue-pickleball-ambassador-program",
+      "checked_at": "2026-12-25",
+      "notes": "Read ambassador page signed Petra&Shawn,Co-Founders. Did not claim national reach,foundingdate or unreported biography."
+    },
+    {
+      "url": "https://skybluepickleball.com/blogs/news/skyblue-pickleball-welcomes-rich-lively-as-new-brand-ambassador",
+      "checked_at": "2026-12-25",
+      "notes": "Read July23,2024 original release: PetraMichael cofounder/CEO;brand says founders studied fashiondesign inRome and describes European influence. Historical biography only; no old endorsement presented as news."
+    },
+    {
+      "url": "https://www.eeo.com.cn/2026/1219/1132729.shtml",
+      "checked_at": "2026-12-25",
+      "notes": "Read full original HTML via curl after extractor failed;by郑淯心,Dec19,2026 18:18. Checked direct interviews with朱海强 and张靖雪;20–30%domesticorders share of Gaochi capacity/exportstillmain;familyaccessibility and newbrand opportunity. Omitted broadmarketestimates,medicalclaims,tournamentgrowth and referee content already covered."
+    },
+    {
+      "url": "https://www.pexels.com/photo/pickleball-paddle-hanging-on-fence-at-night-35775671/",
+      "checked_at": "2026-12-25",
+      "notes": "Read original photo page:JessieKiermayr,Scottsdale,paddleonfence,freePexelslicense;downloadedexactoriginal/tmp and visuallychecked. Distinctimage/notDiesel;contextlabel,bilingualalt,source/licensecredits,cropdisclosure."
+    },
+    {
+      "url": "https://www.pexels.com/photo/photo-of-woman-wearing-black-printed-leggings-3758148/",
+      "checked_at": "2026-12-25",
+      "notes": "Read original photo page:AlexyAlmond,photo2019/upload2020,printedleggings/yogamat. Downloadedoriginal and checkedlayoutcrop;notSKYblue/productendorsement. PexelsresizecropURL;creditedsource/license,bilingualalt/contextlabel."
+    },
+    {
+      "url": "https://www.pexels.com/photo/pickleball-paddle-on-blue-background-17299531/",
+      "checked_at": "2026-12-25",
+      "notes": "Read original photo page:MasonTuttle,June2023,paddleandball. Downloadedoriginal/tmp and visuallychecked;notGaochi/PaceGlideproduct. Distinctimage,source/license/context/cropcredits andbilingualalt."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-25",
+      "notes": "Read allowedfreeuse/modification and websiteuse,prohibitedendorsement/unmodifiedresale/stockredistribution. Used photos as contextual editorial illustrations with attribution,not endorsements."
+    }
+  ]
+}
