@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-26-141725-3f99af",
+  "date": "2026-12-26",
+  "created_at": "2026-12-26T14:17:25.026990+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today looks at the support around play: visual scoring access for a women’s champion, a carefully bounded paddle-use diary, and club communication tools. Firsthand experience and platform plans are labeled so you can judge what each source establishes.",
+  "feedback_note_zh": "今天看看打球背后的支持：女冠军的可视化计分案例、保留判断边界的球拍使用日记，以及俱乐部沟通工具。我们标明个人经历与平台计划，方便读者判断各类来源能说明什么。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "Lin Chia-wen’s pickleball move puts visual scoring support in view",
+      "title_zh": "林家文跨界匹克球：让比分看得见，也是一种参赛支持",
+      "summary": "Liberty Times reports that Deaflympic tennis champion Lin Chia-wen is preparing for a year-end pickleball mixed-doubles event. Her partner, physician Lin Kun-yi, gave her an Apple Watch that can receive a scoring display through an app to support training and competition. The report offers a concrete example of visual information access; it does not describe a sport-wide system.",
+      "summary_zh": "《自由时报》报道，听奥网球冠军林家文正为跨年匹克球混双赛备战。搭档医师林坤仪送给她一支 Apple Watch，可通过应用程序传送计分画面，方便训练与参赛。这提供了一个让比赛信息可视化的具体例子；报道并未将其描述为整个项目通用的系统。",
+      "why": "An accomplished woman’s crossover highlights a practical access question: how can players receive match information visually? The report names no app, so this is an example, not a setup guide.",
+      "why_zh": "优秀女运动员的跨界经历提出一个实用问题：如何让球员通过视觉获取比赛信息？原文未给出应用名称，因此这是案例，并非操作指南。",
+      "category": "Community",
+      "source": "自由时报 / 梁伟铭",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5684083",
+      "published_at": "2026-12-25",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/1682821/pexels-photo-1682821.jpeg",
+        "alt": "Context photo: an Apple Watch displays the time on a wrist; not Lin Chia-wen’s watch or the reported scoring app.",
+        "alt_zh": "主题配图：手腕上的 Apple Watch 显示时间，并非林家文的手表或报道中的计分应用。",
+        "creator": "Ingo Joseph",
+        "source_url": "https://www.pexels.com/photo/apple-watch-1682821/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "49512a048aec"
+    },
+    {
+      "title": "Forum perspective: a Selkirk owner separates surface feel from measured durability",
+      "title_zh": "论坛观点：一位 Selkirk 用户区分拍面触感与实测耐用性",
+      "summary": "Reddit user u/vrleyson documents 50 games with an ASPAC Selkirk Boomstik ST bought on November 14. They report that its face still looks textured and feels rough, and that handling became more familiar with play. The author explicitly says sight and touch cannot establish retained friction or spin, and considers a long-term verdict premature. This is one owner’s account, not a controlled test.",
+      "summary_zh": "Reddit 用户 u/vrleyson 记录了一支11月14日购入的 ASPAC 版本 Selkirk Boomstik ST 使用50局后的情况：拍面看起来仍有纹理，摸起来仍粗糙，自己也逐渐适应了操控。作者明确指出，目测与触摸不能证明摩擦力或旋转保持程度，目前也不宜下长期耐用性结论。这是一位用户的经历，并非受控测试。",
+      "why": "A useful way to read paddle diaries: note the exact version, usage and observation method, then keep appearance, personal feel and measured performance separate.",
+      "why_zh": "读球拍使用日记时，留意具体版本、使用量与观察方法，并分别看待外观、个人手感和实测性能。",
+      "category": "Paddle knowledge",
+      "source": "Reddit r/Pickleball / u/vrleyson (firsthand account)",
+      "url": "https://www.reddit.com/r/Pickleball/comments/1yqkhgt/selkirk_boomstik_st_50_games_later_surface",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "forum",
+      "image": {
+        "src": "https://images.pexels.com/photos/38208389/pexels-photo-38208389.jpeg",
+        "alt": "Context photo: a purple Franklin paddle and yellow ball on a green court; not the reviewed Selkirk Boomstik ST.",
+        "alt_zh": "主题配图：绿色球场上的紫色 Franklin 球拍与黄色球，并非文中评论的 Selkirk Boomstik ST。",
+        "creator": "Abdulaziz hasan",
+        "source_url": "https://www.pexels.com/photo/pickleball-paddle-and-ball-on-court-38208389/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "eb0af915f717"
+    },
+    {
+      "title": "Pickleball.com expands club messaging and plans a worldwide court map",
+      "title_zh": "Pickleball.com 扩展俱乐部消息功能，并预告全球球场地图",
+      "summary": "In its December 15 platform update, Pickleball.com says November’s club plans added messaging across a club’s events, rather than keeping communication within one tournament or league. It also plans a 2027 Places to Play map with court counts, indoor/outdoor and dedicated-court details, and owner-managed listings. The map is announced, not yet established as live in this update.",
+      "summary_zh": "Pickleball.com 在12月15日的平台更新中称，11月推出的俱乐部方案支持跨活动发送消息，不再只围绕单一赛事或联赛联系球员。平台还计划于2027年推出 Places to Play 地图，提供球场数量、室内外及专用场地信息，并允许场馆方认领、维护资料。该更新只是预告地图，未说明已经上线。",
+      "why": "The industry’s quieter infrastructure matters too: staying connected to a club and finding the right facility. Players can check existing profile and notification settings while awaiting the map.",
+      "why_zh": "行业中的基础服务同样值得看：如何持续联系俱乐部、找到合适场馆。等待地图推出期间，球员可先检查现有个人资料与通知设置。",
+      "category": "Trends",
+      "source": "Pickleball.com / Christy Cook (platform announcement)",
+      "url": "https://pickleball.com/blogs/your-club-just-got-a-lot-easier-to-keep-up-with",
+      "published_at": "2026-12-15",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/37618103/pexels-photo-37618103.jpeg",
+        "alt": "Context photo: multiple indoor pickleball courts under a metal roof in Vietnam; not a screenshot or a confirmed Places to Play listing.",
+        "alt_zh": "主题配图：越南金属屋顶下的多片室内匹克球场，并非平台截图，也不代表已经收录于 Places to Play。",
+        "creator": "Xuân Nguyễn",
+        "source_url": "https://www.pexels.com/photo/indoor-tennis-court-with-pickleball-branding-37618103/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "d1a5bd8c74ec"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5684083",
+      "checked_at": "2026-12-26",
+      "notes": "Read full original report, dated2026/12/25 22:18, by梁偉銘:林家文’s mixed-doubles preparation, partner林坤儀 and watch/app visual scoring support. No app name, technical setup, medical benefit or universal tournament approval stated. Omitted scores, uncertain final-day detail and local registration pitch; focus is women’s participation and information access."
+    },
+    {
+      "url": "https://www.reddit.com/r/Pickleball/comments/1yqkhgt/selkirk_boomstik_st_50_games_later_surface/",
+      "checked_at": "2026-12-26",
+      "notes": "Read accessible original post byu/vrleyson and visible comments. Exact account:ASPAC unit purchasedNov14,2026,50games,photo/fingertip observations,learningcurve,author expressly disclaims friction/spin measurement and long-term durability verdict. No sponsorship/affiliation claimed by author,not independently verified. Original extractor gives relative timestamp only;null publication date/evergreen. Search index labelsDec21 but not used as verified date. No population-wide quality claim or adoption of commenter allegations."
+    },
+    {
+      "url": "https://pickleball.com/blogs/your-club-just-got-a-lot-easier-to-keep-up-with",
+      "checked_at": "2026-12-26",
+      "notes": "Read full original Dec15,2026 platform post byChristyCook. Checked November cross-event club messaging,profile/notification suggestion and planned2027 map with counts,indoor/outdoor/dedicated details,claimable listings. Own-company announcement labeled brand perspective. Omitted secondary SFIA/DUPR numbers and broad growth claims;no map-live claim or complete coverage guarantee."
+    },
+    {
+      "url": "https://www.pexels.com/photo/apple-watch-1682821/",
+      "checked_at": "2026-12-26",
+      "notes": "Read original photo page:IngoJoseph,AppleWatch,wrist,time6:13,photoDec2,2018. Free under linkedPexelsLicense;downloadedexactoriginalto/tmp and visuallychecked. Context image only,notLin’swatch orscoringapp. Photographer/source/license,bilingualalt andcropdisclosure included."
+    },
+    {
+      "url": "https://www.pexels.com/photo/pickleball-paddle-and-ball-on-court-38208389/",
+      "checked_at": "2026-12-26",
+      "notes": "Read original photo page:Abdulazizhasan,purplepaddle/yellowball,freePexelsLicense. Downloadedexactoriginalto/tmp and visuallychecked:Franklinbrandingvisible;explicitbilingualalt saysnotSelkirk/notreviewedpaddle. Usedonlygeneralpaddlesurfacecontext,notproductevidence;uniqueimagevshistory."
+    },
+    {
+      "url": "https://www.pexels.com/photo/indoor-tennis-court-with-pickleball-branding-37618103/",
+      "checked_at": "2026-12-26",
+      "notes": "Read original photo page:XuânNguyễn,Vietnam,freePexelsLicense. Downloadedexactoriginalto/tmp andvisuallychecked:indoorpickleballcourts,multiplenets,metalroof. Contextphotoonly;notplatformscreenshot/verifiedmaplisting. Bilingualalt/fullsource/licensecredit;story-specificsrcunusedinhistory."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-26",
+      "notes": "Read freeuse/modification/website permission and limits on impliedendorsement,offensiveportrayal,unalteredresale andstockredistribution. Allthreephotos usedascreditedcontextualeditorialimages;layoutdisclosescropping."
+    }
+  ]
+}
