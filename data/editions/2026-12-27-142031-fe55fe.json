@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-27-142031-fe55fe",
+  "date": "2026-12-27",
+  "created_at": "2026-12-27T14:20:31.154092+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today connects women’s leadership in global pickleball, a Chinese report on cross-border participation, and the art on a paddle face. Federation ambitions remain labeled as plans; the design feature carries an affiliate disclosure and a Rally styling suggestion.",
+  "feedback_note_zh": "本期关注全球匹克球中的女性领导者、中文报道里的跨国参赛沟通，以及拍面艺术如何融入球场风格。联合会的目标明确标为计划；设计报道注明联盟营销关系，并区分 Rally 的搭配建议。",
+  "review_count": 24,
+  "stories": [
+    {
+      "title": "GPF president sets out membership and championship ambitions for 2027",
+      "title_zh": "GPF 主席谈2027年会员与世锦赛愿景",
+      "summary": "In a December 24 notice introducing a Pickleball Now interview, GPF says president Erika Von Heiland Strader outlines goals to reach 100 member nations, stage its first World Championships in 2027 and pursue Olympic recognition. These are the federation’s stated ambitions; the notice does not announce Olympic inclusion or a confirmed championship venue and calendar.",
+      "summary_zh": "GPF 在12月24日介绍 Pickleball Now 专访的公告中表示，主席 Erika Von Heiland Strader 阐述了会员覆盖100个国家、2027年举办首届世界锦标赛及争取奥林匹克认可的愿景。这些属于联合会的目标；公告并未宣布匹克球入奥，也未确认世锦赛的举办地和具体赛程。",
+      "why": "A woman leading an international federation puts governance and competition pathways in view, beyond individual tour results.",
+      "why_zh": "一位女性国际联合会领导者的愿景，让视线从巡回赛成绩延伸到治理与国际竞赛路径。",
+      "category": "News",
+      "source": "Global Pickleball Federation / Sajal Patra, Pickleball Now",
+      "url": "https://globalpickleballfederation.org/news/gpf-president-interview-featured-in-indias-pickleball-now-publication",
+      "published_at": "2026-12-24",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://images.pexels.com/photos/29439343/pexels-photo-29439343.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "A woman returning a pickleball indoors in Hanoi; context for international play, not Strader or a GPF championship",
+        "alt_zh": "一位女性在河内室内球场接球；国际参与主题配图，并非 Strader 或 GPF 世锦赛现场",
+        "creator": "Anh Lee — indoor pickleball, Hanoi",
+        "source_url": "https://www.pexels.com/photo/young-asian-woman-playing-pickleball-indoors-29439343/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "c78bea4a334d"
+    },
+    {
+      "title": "A Chinese report asks how cross-border pickleball friendships become workable teams",
+      "title_zh": "从跨国球友到同队参赛：中文报道里的沟通细节",
+      "summary": "Fujian Daily’s Lin Ailing follows a China–Malaysia friendship team, including Malaysian graduate student 林诗于, at December’s Mazu Cup. Organizers reached overseas players without WeChat through associations and team leaders using players’ usual contact channels. Rally takeaway: ask visiting players how they receive updates before choosing a single messaging app for everyone.",
+      "summary_zh": "福建日报记者林爱玲记录了包括马来西亚研究生林诗于在内的中马友谊队参加十二月“妈祖杯”的经历。对没有微信的海外球员，组委会通过海外协会、社团和领队联系，再由领队用队员惯用的方式传达赛程。Rally 的启发是：安排跨国球局前，先问来访球友习惯怎样接收通知，再决定沟通渠道。",
+      "why": "An exploratory look at inclusion through everyday event operations, rather than a score recap or a claim about all players.",
+      "why_zh": "从赛事日常沟通探索参与门槛，为跨国球局提供一个具体启发。",
+      "category": "Community",
+      "source": "福建日报 / 林爱玲",
+      "url": "https://fjrb.fjdaily.com/pc/con/202612/24/content_587576.html",
+      "published_at": "2026-12-24",
+      "kind": "news",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/35775728/pexels-photo-35775728.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Players meet at a pickleball net at night in Scottsdale; community-play context, not the China–Malaysia team or Mazu Cup",
+        "alt_zh": "球友在斯科茨代尔夜间球场网前交流；社群主题配图，并非中马友谊队或妈祖杯现场",
+        "creator": "Jessie Kiermayr — nighttime pickleball, Scottsdale",
+        "source_url": "https://www.pexels.com/photo/nighttime-pickleball-game-on-outdoor-court-35775728/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "c721667324ce"
+    },
+    {
+      "title": "Paddle art as a court-style accent: a Volair design roundup offers two routes",
+      "title_zh": "让球拍成为穿搭亮点：从 Volair 艺术联名看两种视觉路线",
+      "summary": "Alex Lantz’s Volair roundup contrasts Jen Stark’s rainbow-drip artwork with Dan Lam’s melting, organic forms on paddle faces. The Kitchen discloses affiliate commissions. Rally styling idea: let a vivid paddle be the focal point, then echo one of its colors in a visor or top. This is a design lens on existing collaborations, not a new-launch report or evidence of playing performance.",
+      "summary_zh": "Alex Lantz 的 Volair 联名盘点介绍了 Jen Stark 的彩虹滴流图案，以及 Dan Lam 融化般的有机形态如何呈现在拍面上。The Kitchen 披露文章包含可获佣金的联盟链接。Rally 的穿搭建议是：让鲜艳球拍成为焦点，再用遮阳帽或上衣呼应其中一种颜色。这是对已有联名的设计观察，并非新品发布或性能验证。",
+      "why": "A way to connect equipment and women’s court dressing through color and visual balance, without building another shopping list.",
+      "why_zh": "通过色彩与视觉平衡，把器材和女性球场穿搭联系起来，提供购物清单之外的灵感。",
+      "category": "Style",
+      "source": "The Kitchen / Alex Lantz (affiliate disclosure)",
+      "url": "https://thekitchenpickle.com/blogs/gear/volair-pickleball-paddle-collabs-2026-spongebob-spiderman-peanuts",
+      "published_at": "2026-12-22",
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/20519123/pexels-photo-20519123.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Black-and-white photo of checkered pickleball paddles and balls; graphic-design context, not Volair or the named artists’ products",
+        "alt_zh": "黑白照片中的棋盘格球拍与球；拍面图案主题配图，并非 Volair 或文中艺术家的产品",
+        "creator": "Lindsey Flynn — Balls and Paddles",
+        "source_url": "https://www.pexels.com/photo/balls-and-paddles-20519123/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "920e0934ff50"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pexels.com/photo/young-asian-woman-playing-pickleball-indoors-29439343/",
+      "checked_at": "2026-12-27",
+      "notes": "Read original photo page: creator Anh Lee — indoor pickleball, Hanoi, Pexels free-use license. Downloaded the exact photo to /tmp and visually checked subject and framing. Context only, not reported participants, products or event. Bilingual alt and contextual label supplied; UI discloses resizing/cropping. Image ID checked against all historical editions; unused."
+    },
+    {
+      "url": "https://globalpickleballfederation.org/news/gpf-president-interview-featured-in-indias-pickleball-now-publication/",
+      "checked_at": "2026-12-27",
+      "notes": "Read complete original GPF notice via direct public HTML, excluding navigation and hidden board-biography popups. Visible Dec 24, 2026 date and structured datePublished agree. Checked exact three stated ambitions and president name. Linked Times Now interview inaccessible through web reader; did not claim to read it or add details from it. No IOC decision, achieved 100-member count, venue or event-date inference. Distinct from prior USAP/GPF equipment-testing initiative."
+    },
+    {
+      "url": "https://www.pexels.com/photo/nighttime-pickleball-game-on-outdoor-court-35775728/",
+      "checked_at": "2026-12-27",
+      "notes": "Read original photo page: creator Jessie Kiermayr — nighttime pickleball, Scottsdale, Pexels free-use license. Downloaded the exact photo to /tmp and visually checked subject and framing. Context only, not reported participants, products or event. Bilingual alt and contextual label supplied; UI discloses resizing/cropping. Image ID checked against all historical editions; unused."
+    },
+    {
+      "url": "https://fjrb.fjdaily.com/pc/con/202612/24/content_587576.html",
+      "checked_at": "2026-12-27",
+      "notes": "Read full original newspaper article, reporter 林爱玲 and visible 2026-12-24 date. Checked 林诗于 as Malaysian Huaqiao University graduate student, team formation and organizers’ precise non-WeChat contact relay. Omitted match results, national participation estimates, footwear standards and business/manufacturing material already covered. Dec 7 edition explicitly omitted upcoming Mazu Cup; this is new participant/communication reporting, not repeat event coverage. Final practical suggestion is Rally interpretation."
+    },
+    {
+      "url": "https://www.pexels.com/photo/balls-and-paddles-20519123/",
+      "checked_at": "2026-12-27",
+      "notes": "Read original photo page: creator Lindsey Flynn — Balls and Paddles, Pexels free-use license. Downloaded the exact photo to /tmp and visually checked subject and framing. Context only, not reported participants, products or event. Bilingual alt and contextual label supplied; UI discloses resizing/cropping. Image ID checked against all historical editions; unused."
+    },
+    {
+      "url": "https://thekitchenpickle.com/blogs/gear/volair-pickleball-paddle-collabs-2026-spongebob-spiderman-peanuts/",
+      "checked_at": "2026-12-27",
+      "notes": "Read full original feature, Alex Lantz byline, Dec 22, 2026 date and explicit affiliate disclosure. Checked Jen Stark rainbow-drip and Dan Lam melting/organic art sections; read remaining collection sections for context. Omitted performance, approval, scarcity, price and availability claims; no launches presented as new. Styling advice is Rally interpretation. Distinct from prior brand profiles and paddle launches; evergreen design lens, not a brand-owned product-page Style slot."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-27",
+      "notes": "Read allowed uses, modification permission and restrictions. Website/editorial use permitted; no implied endorsement or stock redistribution. Three images are credited, linked, contextual and distinct from reported people/products/events."
+    }
+  ]
+}
