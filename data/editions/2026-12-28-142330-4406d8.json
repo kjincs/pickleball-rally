@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-28-142330-4406d8",
+  "date": "2026-12-28",
+  "created_at": "2026-12-28T14:23:30.894100+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Reader feedback brings certification and firsthand paddle experience forward today. We pair a verified CPX listing update with a clearly limited forum trial, then turn to a Chinese-language women’s styling guide for evergreen ideas about proportion and removable layers.",
+  "feedback_note_zh": "根据读者反馈，本期优先关注认证进展与球友实际用拍体验：核对 CPX 新型号的官方名单，明确论坛初试的适用边界，再从中文女性穿搭指南提炼比例与可脱卸层次的常青灵感。",
+  "review_count": 31,
+  "stories": [
+    {
+      "title": "CPX’s 16mm Hyper+ 2 gains USAP approval, with separate checks on production batches",
+      "title_zh": "CPX 16毫米 Hyper+ 2 获 USAP 认证，量产批次另设检测",
+      "summary": "USA Pickleball lists the Hyper+ 2 as Pass, added December 23. CPX’s dated update identifies the approved version as 16mm; the original Hyper+ remains outside sanctioned play and RIPSAW is still being tested. CPX also describes sampling each production batch at its factory and Chicago warehouse, with serial numbers linking to batch results. Those are the maker’s production checks, separate from USAP certification.",
+      "summary_zh": "USA Pickleball 的名单显示，Hyper+ 2 于12月23日加入，状态为 Pass。CPX 同日更新说明获批的是16毫米版本；原版 Hyper+ 仍不能用于 USAP 认证赛事，RIPSAW 仍在测试。CPX 还介绍了工厂与芝加哥仓库对每个量产批次抽样检测、用序列号关联批次结果的做法。这是厂商的量产检查，与 USAP 认证属于不同环节。",
+      "why": "A concrete certification follow-up: check the exact model, and distinguish batch sampling from testing every individual paddle.",
+      "why_zh": "一条具体的认证后续：核对完整型号，并区分批次抽样检测与逐支检测。",
+      "category": "News",
+      "source": "CPX Pickleball; USA Pickleball equipment database",
+      "url": "https://cpxpickleball.com/pages/hyper-plus-update",
+      "published_at": "2026-12-23",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/17299526/pexels-photo-17299526.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "A black pickleball paddle and yellow ball on a blue court; equipment context, not a CPX model or certification test",
+        "alt_zh": "蓝色球场上的黑色匹克球拍与黄球；器材主题配图，并非 CPX 球拍或认证测试现场",
+        "creator": "Mason Tuttle — paddle and ball on a blue court",
+        "source_url": "https://www.pexels.com/photo/ping-pong-paddle-and-ball-17299526/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "36691973ab0e"
+    },
+    {
+      "title": "Forum perspective: an Arc owner favors touch over maximum power in an early trial",
+      "title_zh": "论坛体验：Arc 球友初试更看重触感，而非最大力量",
+      "summary": "Reddit’s u/gobluetwo describes about two hours and 8–10 games with a Revolin Arc Elongated with Terragrit, received through an Instagram giveaway. Compared with their J2CR CBE, they report a more muted feel and less power, while liking drops, dinks and resets. They explicitly leave grit longevity unresolved. This is one player’s early experience, not a measured durability test or proof that a particular material caused the feel.",
+      "summary_zh": "Reddit 用户 u/gobluetwo 分享了 Revolin Arc Elongated with Terragrit 约两小时、8至10局的初步体验，并说明球拍来自 Instagram 抽奖。与自己常用的 J2CR CBE 相比，作者觉得反馈更柔和、力量较低，但喜欢它打过渡球、网前小球和卸力球的手感；拍面粗糙度能维持多久仍无定论。这是一位球友的短期感受，并非耐久实测，也不能证明某种材料决定了触感。",
+      "why": "An exploratory paddle comparison focused on controllable feel. Keep the trial length and giveaway disclosure beside the verdict.",
+      "why_zh": "从可控触感探索球拍差异；阅读结论时，也一起看清试打时长与抽奖获拍背景。",
+      "category": "Paddle knowledge",
+      "source": "Reddit r/Pickleball / u/gobluetwo (giveaway paddle)",
+      "url": "https://www.reddit.com/r/Pickleball/comments/1ycsv08/reviews_of_the_11six24_everyday_bag_and_revolin",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "forum",
+      "image": {
+        "src": "https://images.pexels.com/photos/29775349/pexels-photo-29775349.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "alt": "Two players hold LUXE pickleball paddles outdoors; paddle-comparison context, not the reviewed Arc or J2CR",
+        "alt_zh": "两位球友在户外手持 LUXE 球拍；球拍比较主题配图，并非评测中的 Arc 或 J2CR",
+        "creator": "LUXE Pickleball — two paddles held outdoors",
+        "source_url": "https://www.pexels.com/photo/close-up-of-two-pickleball-paddles-outdoors-29775349/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "c16f41a03a96"
+    },
+    {
+      "title": "Two court silhouettes from ELLE Hong Kong: fitted top and pleats, or dress and cropped layer",
+      "title_zh": "从 ELLE 香港穿搭看两种球场轮廓：贴身上衣配褶裙，或连衣裙加短外套",
+      "summary": "Ella Belle’s Chinese-language ELLE Hong Kong guide pairs an Alo fitted top with a lululemon pleated skirt, and a white court dress with a cropped Tommy Hilfiger jacket. Read this August feature as evergreen silhouette inspiration, not a fresh launch or performance test. Rally takeaway: choose either a defined top with a moving hem, or a one-piece base with a removable short layer; try your swing in the outfit before play.",
+      "summary_zh": "Ella Belle 在 ELLE 香港的中文指南中，用 Alo 贴身上衣搭配 lululemon 百褶裙，另一套则是白色运动连衣裙加 Tommy Hilfiger 短外套。这篇八月文章适合作为常青的轮廓灵感，并非新品消息或性能测试。Rally 的搭配启发是：可选利落上身配有摆动感的裙摆，或以连衣裙为底加可脱卸的短外层；上场前先穿着试试挥拍动作。",
+      "why": "A women’s dressing idea built around proportion and layers, with a Chinese original and no need to buy the featured labels.",
+      "why_zh": "从比例与层次提炼女性球场穿搭思路；参考中文原文，也能用已有衣物尝试。",
+      "category": "Style",
+      "source": "ELLE Hong Kong / Ella Belle",
+      "url": "https://www.elle.com.hk/fashion/pickleball-outfit-update-august",
+      "published_at": "2026-08-05",
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/28296002/pexels-photo-28296002.jpeg?auto=compress&fit=crop&crop=bottom&w=1200&h=750",
+        "alt": "Close-up of a fitted pink top and flared pink court skirt beside a pickleball paddle; silhouette context, not ELLE’s featured products",
+        "alt_zh": "粉色贴身上衣、粉色展开裙摆与匹克球拍的近景；轮廓主题配图，并非 ELLE 文中产品",
+        "creator": "Felix Young — pink court outfit",
+        "source_url": "https://www.pexels.com/es-es/foto/gente-mujer-verano-deporte-28296002/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "b91f38001034"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pexels.com/photo/ping-pong-paddle-and-ball-17299526/",
+      "checked_at": "2026-12-28",
+      "notes": "Read original Pexels photo page: Mason Tuttle — paddle and ball on a blue court, image 17299526, explicitly free under Pexels License. Downloaded exact image to /tmp and visually inspected subject and framing. Unique image ID checked against historical editions and photo registry. Context only; bilingual alt distinguishes the pictured equipment/outfit from the story subjects. Interface supplies context label, credit, license link and resizing/cropping notice."
+    },
+    {
+      "url": "https://www.pexels.com/photo/close-up-of-two-pickleball-paddles-outdoors-29775349/",
+      "checked_at": "2026-12-28",
+      "notes": "Read original Pexels photo page: LUXE Pickleball — two paddles held outdoors, image 29775349, explicitly free under Pexels License. Downloaded exact image to /tmp and visually inspected subject and framing. Unique image ID checked against historical editions and photo registry. Context only; bilingual alt distinguishes the pictured equipment/outfit from the story subjects. Interface supplies context label, credit, license link and resizing/cropping notice."
+    },
+    {
+      "url": "https://www.pexels.com/es-es/foto/gente-mujer-verano-deporte-28296002/",
+      "checked_at": "2026-12-28",
+      "notes": "Read original Pexels photo page: Felix Young — pink court outfit, image 28296002, explicitly free under Pexels License. Downloaded exact image to /tmp and visually inspected subject and framing. Unique image ID checked against historical editions and photo registry. Context only; bilingual alt distinguishes the pictured equipment/outfit from the story subjects. Interface supplies context label, credit, license link and resizing/cropping notice. Selected and visually checked a bottom-aligned 1200×750 CDN crop to keep the waist and skirt visible in the card."
+    },
+    {
+      "url": "https://cpxpickleball.com/pages/hyper-plus-update",
+      "checked_at": "2026-12-28",
+      "notes": "Read complete original public update and production-testing FAQ via direct HTML. Latest update explicitly Dec 23, 2026; distinguishes 16mm Hyper+ 2 approval from original Hyper+ and RIPSAW. Checked two batch-sampling gates and per-paddle serials; not every paddle tested, not a USAP replacement or tournament pass guarantee. Omitted promotional performance, price and shipping promises. New approval follow-up, distinct from November delisting coverage."
+    },
+    {
+      "url": "https://equipment.usapickleball.org/paddle-list/entry/14201/",
+      "checked_at": "2026-12-28",
+      "notes": "Opened official individual database entry through original approved list: CPX / Hyper+ 2 / Pass / Added 12-23-2026 / foam / measured depth 15.6MM / T700+HyperGrit. Manufacturer calls the version 16mm; retained that nominal name without changing the database measurement. Filtered direct request hit a challenge; unfiltered list and linked entry were accessible in research tool. No bypass used."
+    },
+    {
+      "url": "https://www.reddit.com/r/Pickleball/comments/1ycsv08/reviews_of_the_11six24_everyday_bag_and_revolin/",
+      "checked_at": "2026-12-28",
+      "notes": "Read accessible original post and visible replies, author u/gobluetwo. Verified Instagram giveaway disclosure, about 2 hours and 8-10 games, J2CR CBE comparison and drops/dinks/resets. Original displays relative timestamp; absolute publication date not established, so null/evergreen. Excluded speculative flax causation, health/compostability claims and unsupported durable-grit conclusions; no inference from votes or commenters. Forum perspective, not independent laboratory evidence."
+    },
+    {
+      "url": "https://www.elle.com.hk/fashion/pickleball-outfit-update-august",
+      "checked_at": "2026-12-28",
+      "notes": "Read complete original Chinese guide via web reader and direct HTML, Ella Belle byline and visible Aug 5, 2026 date. Checked outfits 3 and 4: fitted Alo top/lululemon pleated skirt, white lululemon dress/cropped Tommy Hilfiger jacket. Older styling reference labeled evergreen; omitted prices, availability, heat/health, fabric and shoe-performance claims. Final outfit/swing suggestion is Rally interpretation, not a source-tested result."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-28",
+      "notes": "Read original current Pexels license: free reuse and modification; no implied endorsement or offensive portrayal. Photos used as attributed contextual editorial illustrations, with creator, original page, license links and bilingual alt. No unaltered resale or endorsement claim."
+    }
+  ]
+}
