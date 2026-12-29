@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-29-141758-5b993d",
+  "date": "2026-12-29",
+  "created_at": "2026-12-29T14:17:58.587465+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Readers’ interest in major industry developments and leading paddle brands shapes this edition: Australian Open sponsorship, a retailer’s clearly bounded paddle rankings, and a Chinese-language styling idea about a neutral base and one bright accent. Sales popularity and playing performance remain distinct.",
+  "feedback_note_zh": "本期回应读者对重要行业动向与头部球拍品牌的关注：澳网匹克球赞助进展、标明数据边界的零售商球拍榜，再搭配中文指南中“基础色加一处亮色”的穿搭灵感。销量人气与实战性能分开呈现。",
+  "review_count": 31,
+  "stories": [
+    {
+      "title": "ANZ backs the Australian Open’s January pickleball showcase",
+      "title_zh": "ANZ 赞助澳网一月匹克球赛事",
+      "summary": "ANZ’s December 16 announcement says it will present the AO Pickleball Slam for the first time in 2027. The event returns to Melbourne Park for its third year, January 29–31 at ANZ Arena, with six teams and more than $100,000 in prize money. Spectators can watch with an Australian Open ground pass. NPL’s December 25 calendar separately confirms the dates, venue and ground-pass access.",
+      "summary_zh": "ANZ 在12月16日公告中表示，将于2027年首次担任 AO Pickleball Slam 的冠名呈现赞助商。赛事将第三年回到墨尔本公园，1月29日至31日在 ANZ Arena 举行，设六支队伍，奖金超过10万澳元。观众持澳网场地通票即可观看。NPL 12月25日的日程也确认了日期、场地与通票入场安排。",
+      "why": "A major tennis event is giving pickleball a sponsor-backed spectator platform; the announcement does not yet name the teams or players.",
+      "why_zh": "大型网球赛事继续为匹克球提供有赞助支持的观赛平台；公告尚未列出队伍或球员名单。",
+      "category": "News",
+      "source": "ANZ (sponsor announcement); National Pickleball League Australia",
+      "url": "https://www.anz.com.au/newsroom/media/2026/december/ao-pickleball-slam-presented-by-anz-to-bring-a-new-spin-to-the-australian-open/",
+      "published_at": "2026-12-16",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Show_Court_3_Melbourne_Park_2020.jpg",
+        "alt": "Show Court 3 at Melbourne Park during the 2020 Australian Open tennis tournament; archival venue context, not the 2027 pickleball event",
+        "alt_zh": "2020年澳网网球赛期间墨尔本公园三号表演场；场地历史配图，并非2027年匹克球赛事",
+        "creator": "Global-Cityzen — Show Court 3 Melbourne Park 2020",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Show_Court_3_Melbourne_Park_2020.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "contextual": true
+      },
+      "id": "517867f0d5d3"
+    },
+    {
+      "title": "A retailer’s year-end paddle rankings show demand, with limits",
+      "title_zh": "零售商年终球拍榜：看需求，也看数据边界",
+      "summary": "Writing on Pickleball.com, Pickleball Central names the Selkirk Labs Boomstik Elongated 16mm its most-ordered paddle of 2026, followed by JOOLA’s Ben Johns Perseus Pro V 16mm and the Six Zero Coral 16mm Hybrid. It also reports a strong late-year response to newer arrivals including RPM Jade Elongated. These are one retailer’s sales observations, not market-wide shares or comparative performance tests; the article provides no order totals.",
+      "summary_zh": "Pickleball Central 在 Pickleball.com 发文称，Selkirk Labs Boomstik Elongated 16mm 是其2026年订单最多的球拍，其后为 JOOLA Ben Johns Perseus Pro V 16mm 和 Six Zero Coral 16mm Hybrid。文章也提到，包括 RPM Jade Elongated 在内的新上架产品在年末反响良好。这是一家零售商对自身销售的观察，并非全市场份额或性能对比测试；原文未公布订单总量。",
+      "why": "Follow leading paddle brands through a concrete retail signal, while keeping popularity separate from the best fit for your game.",
+      "why_zh": "用具体零售信号跟踪头部球拍品牌，同时把销量人气与个人用拍适配分开看。",
+      "category": "Paddle knowledge",
+      "source": "Pickleball Central on Pickleball.com (retailer perspective)",
+      "url": "https://pickleball.com/blogs/2026-pickleball-gear-review-the-gear-players-picked",
+      "published_at": "2026-12-16",
+      "kind": "news",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/37349835/pexels-photo-37349835/free-photo-of-pickleball-equipment-on-court-with-gear.jpeg?auto=compress&fit=crop&w=1200&h=750",
+        "alt": "Two dark pickleball paddles, a green ball and drink containers on a yellow surface; gear context, not the ranked models or retailer inventory",
+        "alt_zh": "黄色表面上的两支深色匹克球拍、绿球和水杯；器材主题配图，并非榜单型号或该零售商库存",
+        "creator": "AnnRoth 20 — pickleball equipment flat lay",
+        "source_url": "https://www.pexels.com/photo/pickleball-equipment-on-court-with-gear-37349835/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "99fa691932b9"
+    },
+    {
+      "title": "A Chinese court-style guide’s useful formula: a neutral base and one bright accent",
+      "title_zh": "中文球场穿搭指南的实用公式：基础色打底，加一处亮色",
+      "summary": "UDN Women’s editor 周意轩 suggests a fitted cropped top with high-waisted sports shorts, a light zip jacket for before and after play, and a mostly neutral outfit with one bright accent. This September feature is an evergreen styling reference. Rally adaptation: try the color accent in a removable layer, as the context photo illustrates, and check the outfit through your usual court movements. The featured brands are optional inspiration.",
+      "summary_zh": "女子漾编辑周意轩建议，以合身短上衣搭高腰运动短裤，打球前后加轻薄拉链外套，并采用大面积基础色加一处亮色的配色。这篇九月文章在此作为常青穿搭参考。Rally 的延伸思路是：像主题配图那样，把亮色放在可脱卸外层，再穿着完成平常的球场动作，检查是否自在。原文品牌可作灵感，无需照单购买。",
+      "why": "A women’s styling idea centered on shorts and color placement; borrow the formula with pieces you already own.",
+      "why_zh": "从短裤造型与配色位置提炼女性穿搭思路，也能用已有衣物尝试。",
+      "category": "Style",
+      "source": "UDN 女子漾 / 周意軒",
+      "url": "https://woman.udn.com/woman/story/123163/9771129",
+      "published_at": "2026-09-23",
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/3007759/pexels-photo-3007759.jpeg?auto=compress&fit=crop&w=1200&h=750",
+        "alt": "A white cropped top and pleated skirt with a pink and iridescent jacket on a tennis court; color-and-layer context, not UDN’s featured products or shorts outfit",
+        "alt_zh": "网球场上白色短上衣、褶裙与粉色虹彩外套；配色与外层主题配图，并非原文产品或短裤造型",
+        "creator": "Roy Reyna — sports attire on a tennis court",
+        "source_url": "https://www.pexels.com/photo/photo-of-woman-wearing-sports-attire-3007759/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "3b8bcf360a00"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.anz.com.au/newsroom/media/2026/december/ao-pickleball-slam-presented-by-anz-to-bring-a-new-spin-to-the-australian-open/",
+      "checked_at": "2026-12-29",
+      "notes": "Read complete original sponsor release through web reader and downloaded public HTML. Visible banner and update both December 16, 2026. Checked first ANZ presenting sponsorship, third edition, January 29–31 2027, ANZ Arena (formerly Show Court 3), six teams, prize pool and ground-pass admission. Australian release uses local dollars. Omitted ambiguous wording about top two players/teams and did not claim round-robin format was unprecedented. No roster stated."
+    },
+    {
+      "url": "https://www.nplpickleball.com.au/news/whats-on-with-the-npl-january-2027",
+      "checked_at": "2026-12-29",
+      "notes": "Read original NPL Australia calendar dated December 25, 2026. Independently confirms AO Pickleball Slam January 29–31 at ANZ Arena, Melbourne Park, included with AO ground pass. Not presented as a small local-league recap."
+    },
+    {
+      "url": "https://pickleball.com/blogs/2026-pickleball-gear-review-the-gear-players-picked",
+      "checked_at": "2026-12-29",
+      "notes": "Read entire original December 16, 2026 article through web reader, including byline By Pickleball Central, paddle rankings, late-year arrivals, other equipment categories and outlook. First three paddles stated as most-ordered/second/third at this retailer; no unit counts or market-share denominator provided. Disclosed retailer perspective. Omitted customer performance testimonials, broad awards claims, forecasts and unverified secondary survey figures. This is a new retail-data angle, not a repeated launch or durability test."
+    },
+    {
+      "url": "https://woman.udn.com/woman/story/123163/9771129",
+      "checked_at": "2026-12-29",
+      "notes": "Read full original Chinese article (first article only, before infinite-scroll recommendations) through web reader and public HTML. Visible date September 23, 2026, editor 周意軒. Checked cropped-top/high-waist shorts/light zip jacket paragraph and neutral-base/bright-accent formula. Evergreen styling only; no recent launch, textile performance, medical or shoe-protection claims. Moving the accent to a removable layer and movement check explicitly Rally suggestions. Distinct color/shorts angle from prior ELLE proportions story."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Show_Court_3_Melbourne_Park_2020.jpg",
+      "checked_at": "2026-12-29",
+      "notes": "Read original Commons description and rights: own work by Global-Cityzen, January 22 2020, Sofia Kenin–Ann Li women’s second-round Australian Open tennis on Show Court 3. CC BY-SA 4.0. Downloaded exact original and visually checked venue, tennis court and stands. Unique URL checked against archive and photo registry. Archival venue context only, not 2027 event; full title/creator/source/license and bilingual alt supplied; UI discloses crop/resize."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked_at": "2026-12-29",
+      "notes": "Read original license deed: commercial sharing/adaptation allowed with attribution, license link and modification notice; adaptations under same license. Image credit supplies title/author/source/license; UI supplies context and resize/crop notice. No endorsement implied."
+    },
+    {
+      "url": "https://www.pexels.com/photo/pickleball-equipment-on-court-with-gear-37349835/",
+      "checked_at": "2026-12-29",
+      "notes": "Read original Pexels page: AnnRoth 20, image 37349835, free under Pexels License, May 1 2026. Downloaded exact selected 1200×750 CDN crop and visually checked two dark paddles, green ball and drink containers on yellow surface. Page description mentions shoes, but shoes are outside selected crop and not claimed in alt. Unused versus archive/registry. Context image, not any ranked model or shop inventory; bilingual alt and creator/source/license supplied."
+    },
+    {
+      "url": "https://www.pexels.com/photo/photo-of-woman-wearing-sports-attire-3007759/",
+      "checked_at": "2026-12-29",
+      "notes": "Read original Pexels page: Roy Reyna, image 3007759, free under Pexels License, September 30 2019, Austin. Downloaded exact selected 1200×750 CDN crop and visually inspected white cropped top/pleated skirt with pink and iridescent removable jacket. Used for neutral-base/color-layer concept, not exact shorts outfit, products or author. Unused versus archive/registry; full credit, contextual label, crop notice and bilingual alt."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-29",
+      "notes": "Read current original Pexels license allowing free website reuse and modification; no implied endorsement, offensive portrayal, unaltered resale or stock redistribution. Images used as attributed editorial context with original page and license links."
+    }
+  ]
+}
