@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-30-142025-b6e6b2",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30T14:20:25.443183+00:00",
+  "seed": false,
+  "research_method": "codex",
+  "feedback_note": "Today’s three reads connect equipment promises, club economics and a woman-founded organization’s mission. We check RPM’s exact warranty limits, draw a business-model lesson from a Chinese column, and explore who gets access to the relationships around play. All are clearly labeled reference pieces.",
+  "feedback_note_zh": "今天三篇从器材承诺、俱乐部商业模式和女性创办组织的使命切入：核对 RPM 的具体保修限制，借中文专栏理解球场之外的业务，并探问谁能参与打球带来的人际网络。三篇均明确标为常青参考。",
+  "review_count": 31,
+  "stories": [
+    {
+      "title": "RPM’s lifetime warranty has different claim limits for Jade, Q2 and Diesel",
+      "title_zh": "RPM 终身有限保修：Jade、Q2 与 Diesel 的索赔次数不同",
+      "summary": "RPM’s current policy lists three lifetime warranty claims per Jade paddle, including earlier purchases, versus one for Q2 and Diesel. Coverage concerns manufacturing defects; approval remains discretionary, and normal grit smoothing is excluded. It requires the original owner, proof of purchase and an authorized seller. Full coverage applies to U.S./Canadian orders; other countries are assessed individually. The undated policy is a reference, not a newly dated announcement.",
+      "summary_zh": "RPM 现行政策列明，每支 Jade 球拍终身可提出三次保修索赔，也适用于此前购买的球拍；Q2 和 Diesel 则各为一次。保修针对制造缺陷，是否批准仍由品牌审核决定，正常使用造成的拍面磨平不在保障内。申请须由原购买者提出，附购买凭证，且来自授权渠道。美国、加拿大订单享完整保障，其他国家逐案评估。该政策未标日期，此处作为条款参考，并非新发布公告。",
+      "why": "Check the exact model, seller and country terms before treating “lifetime” as unlimited replacement or a durability guarantee.",
+      "why_zh": "理解“终身”前，先核对型号、销售渠道和国家条款；它不等于无限换新或耐用性保证。",
+      "category": "Paddle knowledge",
+      "source": "RPM Pickleball (brand warranty policy)",
+      "url": "https://rpmpb.com/pages/warranty",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "brand",
+      "image": {
+        "src": "https://images.pexels.com/photos/39603001/pexels-photo-39603001/free-photo-of-giocatore-di-pickleball-con-racchetta-e-palla.jpeg?auto=compress&fit=crop&w=1200&h=750",
+        "alt": "Hands holding a dark paddle with a white rim and a white pickleball beside a net; equipment context, not an RPM model or warranty claim",
+        "alt_zh": "球网旁双手握着白边深色球拍和白色匹克球；器材主题配图，并非 RPM 型号或保修案例",
+        "creator": "Gunel Huseynova — paddle and ball by a net",
+        "source_url": "https://www.pexels.com/it-it/foto/giocatore-di-pickleball-con-racchetta-e-palla-39603001/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "8020d9bfd898"
+    },
+    {
+      "title": "Beyond court rental: a Chinese column examines Life Time’s club model",
+      "title_zh": "不只租球场：一篇中文专栏解读 Life Time 的俱乐部模式",
+      "summary": "Esquire HK’s November column by Trury Wong places pickleball inside Life Time’s broader club business: memberships, paid lessons, leagues, dining and spa services, alongside its own LT Pro 48 ball. The useful evergreen question is how repeat court visits connect with other services. This is the columnist’s business interpretation; it does not isolate pickleball’s contribution to profits or prove that playing causes members to renew.",
+      "summary_zh": "Esquire HK 黄智慧的十一月专栏，把匹克球放进 Life Time 更广泛的俱乐部业务中观察：会籍、付费课程、联赛、餐饮、水疗，以及自有 LT Pro 48 球。值得长期追问的是，反复到场打球如何与其他服务衔接。这是作者对商业模式的解读，文章没有单独拆出匹克球贡献的利润，也不能据此证明打球会促使会员续费。",
+      "why": "A wider industry lens: assess what a club offers around play, rather than using court counts alone to understand its business.",
+      "why_zh": "把视线放到整个行业：了解俱乐部围绕打球提供什么，比单看球场数量更能看清商业模式。",
+      "category": "Trends",
+      "source": "Esquire HK / Trury Wong 黄智慧 (business commentary)",
+      "url": "https://www.esquirehk.com/money-investment/pickleball-life-time",
+      "published_at": "2026-11-24",
+      "kind": "evergreen",
+      "source_language": "zh",
+      "source_type": "reporting",
+      "image": {
+        "src": "https://images.pexels.com/photos/32975182/pexels-photo-32975182/free-photo-of-woman-playing-pickleball-in-indoor-court.jpeg?auto=compress&fit=crop&w=1200&h=750",
+        "alt": "A woman reaching for a yellow pickleball on an indoor court with green walls; indoor-play context, not a Life Time venue or member",
+        "alt_zh": "一名女性在绿墙室内球场伸拍接黄色匹克球；室内打球主题配图，并非 Life Time 场馆或会员",
+        "creator": "HONG SON — woman playing pickleball indoors",
+        "source_url": "https://www.pexels.com/photo/woman-playing-pickleball-in-indoor-court-32975182/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "26a6121e61e0"
+    },
+    {
+      "title": "Organization profile: Black Pickleball & Co. connects access with opportunity",
+      "title_zh": "组织档案：Black Pickleball & Co. 用上场机会连接更多可能",
+      "summary": "Founder Kayla (Brooks) Lane describes Black Pickleball & Co. as a space for Black and minority players to learn and connect. It began as an Instagram page in 2023 after she noticed the lack of Black participants at a Charlotte facility. Its distinctive mission links access to the sport with connections across income groups, financial literacy and economic mobility. These are organizational aims, not demonstrated income outcomes.",
+      "summary_zh": "创办人 Kayla (Brooks) Lane 将 Black Pickleball & Co. 定位为让黑人及少数族裔球友学习、交流的空间。她注意到夏洛特一处场馆缺少黑人参与者后，于2023年先建立 Instagram 页面。这个组织的独特使命，是把运动参与机会与跨收入群体的人际连接、财务素养及经济流动性联系起来。这些是组织目标，并非已证实的收入改善成果。",
+      "why": "A woman-founded organization asks who gets to join the relationships forming around the court, as well as who gets to play.",
+      "why_zh": "这个由女性创办的组织既关注谁能上场，也关注谁能参与球场周围形成的人际网络。",
+      "category": "Community",
+      "format": "organization-profile",
+      "details": [
+        {
+          "label": "Founder",
+          "label_zh": "创办人",
+          "text": "Kayla’s background includes technology and user experience; the official page now names her Kayla (Brooks) Lane.",
+          "text_zh": "Kayla 的背景涉及科技与用户体验；官网目前使用 Kayla (Brooks) Lane 这一姓名。"
+        },
+        {
+          "label": "Why it began",
+          "label_zh": "为何创办",
+          "text": "Seeing little Black representation prompted an invitation to learn together. An earlier venue interview describes free sessions welcoming different backgrounds and skill levels.",
+          "text_zh": "黑人参与者不多，促使她邀请更多人一起学球。早期场馆访谈记述了欢迎不同背景、不同水平参与者的免费活动。"
+        },
+        {
+          "label": "What it hopes to change",
+          "label_zh": "希望实现什么",
+          "text": "The group wants accessible play and relationships beyond the court to create opportunities for minority communities. Its ambition extends beyond a local league.",
+          "text_zh": "组织希望以可参与的球局和延伸到场外的人际关系，为少数族裔社群创造机会；愿景不限于地方联赛。"
+        }
+      ],
+      "source": "Black Pickleball & Co.; Madeline Sims / Rally venue interview",
+      "url": "https://www.blackpickleball.org/aboutus",
+      "published_at": null,
+      "kind": "evergreen",
+      "source_language": "en",
+      "source_type": "official",
+      "image": {
+        "src": "https://images.pexels.com/photos/37661179/pexels-photo-37661179/free-photo-of-young-adults-enjoying-a-game-of-pickleball-outdoors.jpeg?auto=compress&fit=crop&w=1200&h=750",
+        "alt": "Recreational pickleball players on outdoor courts in Ohio, with a woman preparing to serve; general participation context, not Kayla or Black Pickleball & Co. members",
+        "alt_zh": "俄亥俄州户外球场上的休闲匹克球球友，一名女性准备发球；大众参与主题配图，并非 Kayla 或该组织成员",
+        "creator": "Keith Cassill — recreational pickleball in Ohio",
+        "source_url": "https://www.pexels.com/photo/young-adults-enjoying-a-game-of-pickleball-outdoors-37661179/",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "contextual": true
+      },
+      "id": "05a5e467627e"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rpmpb.com/pages/warranty",
+      "checked_at": "2026-12-30",
+      "notes": "Read complete current original warranty: model-specific limits, retroactive Jade coverage, discretionary approval, receipt/authorized-original-owner eligibility, country limits and normal-wear exclusions. Undated evergreen; no newly effective date, unlimited replacement or measured durability claim. Distinct from earlier launch/playing-feel coverage."
+    },
+    {
+      "url": "https://www.esquirehk.com/money-investment/pickleball-life-time",
+      "checked_at": "2026-12-30",
+      "notes": "Read complete Chinese original, visible November 24 2026 date and Trury Wong byline/黄智慧 signature. Checked club services, lessons/leagues, ancillary spending, own-brand ball and expansion-cost discussion. Evergreen business-model lens only; omitted stock recommendations, prices, forecasts and financial totals. Commentary does not isolate pickleball profits or establish renewal causation."
+    },
+    {
+      "url": "https://www.blackpickleball.org/aboutus",
+      "checked_at": "2026-12-30",
+      "notes": "Read founder, 2023 origin, mission and vision sections. Current name Kayla (Brooks) Lane; technology/UX background and cross-class connections/financial-literacy/economic-mobility goals. Excluded unverified demographic statistics, participant totals, health/causal claims and placeholder team biographies. Organization describes aims, not measured outcomes."
+    },
+    {
+      "url": "https://www.rallypickleball.com/therallynet/blackpickleballcollective",
+      "checked_at": "2026-12-30",
+      "notes": "Read full original Madeline Sims interview at the Charlotte venue (separate from this publication). Corroborates Kayla Brooks and friends, July 2023 introduction, Instagram beginnings, free sessions welcoming all backgrounds/skill levels and relationships beyond play. Visible Oct 2 lacks year; not assigned a full publication date. Omitted historical attendance totals."
+    },
+    {
+      "url": "https://www.blackpickleball.org/aboutus/charlotte-team",
+      "checked_at": "2026-12-30",
+      "notes": "Read official founder and chapter-leadership descriptions. Expansion to other cities is a vision, not a verified national chapter count; no nationwide operational reach claimed."
+    },
+    {
+      "url": "https://www.pexels.com/it-it/foto/giocatore-di-pickleball-con-racchetta-e-palla-39603001/",
+      "checked_at": "2026-12-30",
+      "notes": "Read original Pexels photo 39603001: Gunel Huseynova, September 19 2026, Baku; free under Pexels License. Downloaded exact selected crop to /tmp and visually checked hands, dark/white-rim paddle and white ball by net. Clearly not RPM equipment. Bilingual context alt, creator/source/license and UI crop notice; unused archive/registry ID."
+    },
+    {
+      "url": "https://www.pexels.com/photo/woman-playing-pickleball-in-indoor-court-32975182/",
+      "checked_at": "2026-12-30",
+      "notes": "Read original Pexels photo 32975182: HONG SON, July 12 2025, free Pexels License. Downloaded exact crop to /tmp; visually checked indoor woman reaching for yellow ball, green walls. Context only, not Life Time premises or member. Bilingual alt/full attribution/crop notice; unused archive/registry ID."
+    },
+    {
+      "url": "https://www.pexels.com/photo/young-adults-enjoying-a-game-of-pickleball-outdoors-37661179/",
+      "checked_at": "2026-12-30",
+      "notes": "Read original Pexels photo 37661179: Keith Cassill, May 18 2026, Ohio; free Pexels License. Downloaded exact crop to /tmp; visually checked outdoor recreational players, foreground woman about to serve. Explicitly not founder or organization members. Bilingual alt/full attribution/crop notice; unused archive/registry ID."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "checked_at": "2026-12-30",
+      "notes": "Read original current license: free website use and modification permitted; no implied endorsement, offensive portrayal, unaltered resale or stock redistribution. All three contextual photos carry photographer, source and license links."
+    }
+  ]
+}
